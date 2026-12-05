@@ -1,0 +1,11 @@
+State_Code,District_Code,State_Name_Census,District_Name_Census,GADM_District_ID,State_Name_GADM,District_Name_GADM,GID_2,crosswalk_type,match_method,verification_status,notes
+07,090,NCT OF DELHI,North West,,,,,Unmatched,none,NEEDS_MANUAL_REVIEW,No direct or verified variant match in GADM L2; review administrative boundary change.
+07,091,NCT OF DELHI,North,,,,,Unmatched,none,NEEDS_MANUAL_REVIEW,No direct or verified variant match in GADM L2; review administrative boundary change.
+07,092,NCT OF DELHI,North East,,,,,Unmatched,none,NEEDS_MANUAL_REVIEW,No direct or verified variant match in GADM L2; review administrative boundary change.
+07,093,NCT OF DELHI,East,,,,,Unmatched,none,NEEDS_MANUAL_REVIEW,No direct or verified variant match in GADM L2; review administrative boundary change.
+07,094,NCT OF DELHI,New Delhi,,,,,Unmatched,none,NEEDS_MANUAL_REVIEW,No direct or verified variant match in GADM L2; review administrative boundary change.
+07,095,NCT OF DELHI,Central,,,,,Unmatched,none,NEEDS_MANUAL_REVIEW,No direct or verified variant match in GADM L2; review administrative boundary change.
+07,097,NCT OF DELHI,South West,,,,,Unmatched,none,NEEDS_MANUAL_REVIEW,No direct or verified variant match in GADM L2; review administrative boundary change.
+07,098,NCT OF DELHI,South,,,,,Unmatched,none,NEEDS_MANUAL_REVIEW,No direct or verified variant match in GADM L2; review administrative boundary change.
+27,519,MAHARASHTRA,Mumbai,GADM2_357,Maharashtra,Mumbai City,IND.20.17_1,Many-to-One,explicit_verified_mapping,NEEDS_MANUAL_REVIEW,Census district spans 2 GADM districts; verify boundary/split allocation.
+27,519,MAHARASHTRA,Mumbai,GADM2_358,Maharashtra,Mumbai Suburban,IND.20.18_1,Many-to-One,explicit_verified_mapping,NEEDS_MANUAL_REVIEW,Census district spans 2 GADM districts; verify boundary/split allocation.

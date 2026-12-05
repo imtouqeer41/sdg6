@@ -1,0 +1,41 @@
+{
+  "processing_phase": "Phase 2 - Water Quality Index (WQI) & Bathing Compliance",
+  "processing_date_utc": "2026-11-26T10:44:46.841788+00:00",
+  "primary_station_years_evaluated": 5297,
+  "valid_wqi_station_years": 5014,
+  "district_year_rows": 1101,
+  "distinct_districts_in_panel": 402,
+  "state_year_rows": 95,
+  "national_longitudinal_summary": [
+    {
+      "year": 2019,
+      "primary_stations_listed": 1452,
+      "active_stations": 1452,
+      "valid_wqi_stations": 1350,
+      "national_mean_wqi": 75.32,
+      "national_median_wqi": 66.68,
+      "bathing_compliance_pct": 58.59,
+      "pct_poor_or_worse_wqi": 80.44
+    },
+    {
+      "year": 2022,
+      "primary_stations_listed": 1868,
+      "active_stations": 1867,
+      "valid_wqi_stations": 1770,
+      "national_mean_wqi": 73.78,
+      "national_median_wqi": 66.8,
+      "bathing_compliance_pct": 62.36,
+      "pct_poor_or_worse_wqi": 82.32
+    },
+    {
+      "year": 2024,
+      "primary_stations_listed": 1977,
+      "active_stations": 1977,
+      "valid_wqi_stations": 1894,
+      "national_mean_wqi": 74.63,
+      "national_median_wqi": 66.91,
+      "bathing_compliance_pct": 66.4,
+      "pct_poor_or_worse_wqi": 84.64
+    }
+  ]
+}

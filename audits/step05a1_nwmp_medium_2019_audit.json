@@ -1,0 +1,34 @@
+{
+  "output_name": "nwmp_medium_2019_clean.csv",
+  "processing_phase": "Phase 1 - Step 5a-1 (Single File: nwmp_medium_2019.xlsx)",
+  "source_file": "D:\\6sdg6\\data\\raw\\nwmp_excel\\nwmp_medium_2019.xlsx",
+  "processing_date_utc": "2026-11-22T06:33:55.549229+00:00",
+  "raw_sheet_rows": 390,
+  "skipped_non_data_rows": [
+    {
+      "excel_row_num": 1,
+      "preview": "Water Quality of Medium & Minor Rivers - 2019"
+    },
+    {
+      "excel_row_num": 2,
+      "preview": "Station code | Station Name | State Name | Temperature (\u00b0C)"
+    },
+    {
+      "excel_row_num": 3,
+      "preview": "Min | Max | Min | Max"
+    },
+    {
+      "excel_row_num": 390,
+      "preview": "Note: -Data as received from SPCB\u2019s / PCC\u2019s under NWMP."
+    }
+  ],
+  "clean_station_rows": 384,
+  "unique_station_codes": 384,
+  "quarantined_anomaly_rows": 2,
+  "saved_locations": {
+    "primary_csv": "D:\\6sdg6\\data\\interim\\nwmp_medium_2019_clean.csv",
+    "backup_csv": "D:\\6sdg6\\cleaned_datasets\\nwmp_medium_2019_clean.csv",
+    "quarantine_csv": "D:\\6sdg6\\audits\\step05a1_nwmp_medium_2019_quarantine.csv"
+  },
+  "completion_status": "PASSED_VERIFIED_ON_DISK"
+}

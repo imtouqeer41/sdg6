@@ -1,0 +1,71 @@
+=== STEP 0 VERIFICATION REPORT: D:\6sdg6 ===
+
+1. Checking folder structure...
+  [PASS] data/raw/nwmp_excel
+  [PASS] data/raw/nwmp_pdf
+  [PASS] data/raw/census
+  [PASS] data/raw/gadm
+  [PASS] data/raw/phase3_risk
+  [PASS] data/interim
+  [PASS] data/crosswalks
+  [PASS] data/processed/phase01
+  [PASS] audits
+  [PASS] src/phase01
+  [PASS] src/config.py (223 bytes)
+  [PASS] requirements.txt (1,449 bytes)
+
+2. Checking raw datasets...
+  NWMP Excel files (6/6):
+    - nwmp_major_2019.xlsx (194,565 bytes)
+    - nwmp_major_2022.xlsx (317,291 bytes)
+    - nwmp_major_2024.xlsx (263,895 bytes)
+    - nwmp_medium_2019.xlsx (49,314 bytes)
+    - nwmp_medium_2022.xlsx (51,505 bytes)
+    - nwmp_medium_2024.xlsx (50,447 bytes)
+  NWMP PDF files (6/6):
+    - Water_Quality_data_of_Med_Min_River_2022.pdf
+    - Water_Quality_data_of_Med_Min_River_2024.pdf
+    - Water_Quality_data_of_River_2019 Med_Min.pdf
+    - WQuality_River-Data-2019.pdf
+    - WQuality_River-Data-2022.pdf
+    - WQuality_River-Data-2024.pdf
+  Census files (2):
+    - 2011-IndiaStateDistSbDistTwn-0000.xlsx (16,044,425 bytes)
+    - DDW_PCA0000_2011_Indiastatedist.xlsx (1,284,539 bytes)
+  GADM files (2):
+    - gadm41_IND_2.json (5,118,236 bytes)
+    - gadm41_IND_3.json (8,806,268 bytes)
+  Phase 3 Risk files (6):
+    - CPCB Annual Report 2022–23 — CEPI section.pdf
+    - CPCB — Final Document on Revised CEPI Version 2016.pdf
+    - CPCB — Performance Audit Report 2020 (CEPI 2017–18 assessment).pdf
+    - CPCB — Polluted River Stretches for Restoration of Water Quality – 2022.pdf
+    - POLLUTED RIVER STRETCHES FOR RESTORATION OF WATER QUALITY- 2022.pdf
+    - POLLUTED RIVER STRETCHES IN INDIA.pdf
+
+3. Scanning for out-of-scope or temporary files...
+
+4. Checking Phase 1 Python packages & Projected CRS...
+  Python: 3.14.0
+  [PASS] pandas == 3.0.3
+  [PASS] numpy == 2.4.6
+  [PASS] openpyxl == 3.1.5
+  [PASS] pyarrow == 24.0.0
+  [PASS] geopandas == 1.2.0
+  [PASS] shapely == 2.2.0
+  [PASS] pyproj == 3.8.0
+  [PASS] pdfplumber == 0.11.11
+  [PASS] CRS EPSG:7755 -> WGS 84 / India NSF LCC
+
+5. Smoke-testing raw file readability (read-only)...
+  [PASS] nwmp_major_2019.xlsx: 35 sheet(s)
+  [PASS] nwmp_major_2022.xlsx: 41 sheet(s)
+  [PASS] nwmp_major_2024.xlsx: 39 sheet(s)
+  [PASS] nwmp_medium_2019.xlsx: 1 sheet(s)
+  [PASS] nwmp_medium_2022.xlsx: 2 sheet(s)
+  [PASS] nwmp_medium_2024.xlsx: 2 sheet(s)
+  [PASS] GADM L2 (gadm41_IND_2.json): 676 features (expected 676)
+  [PASS] GADM L3 (gadm41_IND_3.json): 2347 features (expected 2347)
+
+============================================================
+VERDICT: ALL STEP 0 CHECKS PASSED! Ready for Step 1 (Census PCA Normalization).

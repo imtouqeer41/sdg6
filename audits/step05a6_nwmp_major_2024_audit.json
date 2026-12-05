@@ -1,0 +1,19 @@
+{
+  "output_name": "nwmp_major_2024_clean.csv",
+  "processing_phase": "Phase 1 - Step 5a-6 (Single File: nwmp_major_2024.xlsx)",
+  "source_file": "D:\\6sdg6\\data\\raw\\nwmp_excel\\nwmp_major_2024.xlsx",
+  "processing_date_utc": "2026-11-22T10:14:13.017629+00:00",
+  "sheets_processed": 39,
+  "raw_sheet_rows_total": 1838,
+  "skipped_non_data_rows": 223,
+  "empty_rows_count": 0,
+  "clean_station_rows": 1593,
+  "unique_station_codes": 1592,
+  "quarantined_anomaly_rows": 22,
+  "saved_locations": {
+    "primary_csv": "D:\\6sdg6\\data\\interim\\nwmp_major_2024_clean.csv",
+    "backup_csv": "D:\\6sdg6\\cleaned_datasets\\nwmp_major_2024_clean.csv",
+    "quarantine_csv": "D:\\6sdg6\\audits\\step05a6_nwmp_major_2024_quarantine.csv"
+  },
+  "completion_status": "PASSED_VERIFIED_ON_DISK"
+}

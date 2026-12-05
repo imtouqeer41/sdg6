@@ -1,0 +1,44 @@
+{
+  "output_name": "nwmp_medium_2024_clean.csv",
+  "processing_phase": "Phase 1 - Step 5a-3 (Single File: nwmp_medium_2024.xlsx)",
+  "source_file": "D:\\6sdg6\\data\\raw\\nwmp_excel\\nwmp_medium_2024.xlsx",
+  "processing_date_utc": "2026-11-22T07:18:39.756484+00:00",
+  "raw_sheet_rows_total": 370,
+  "empty_rows_count": 1,
+  "skipped_non_data_rows": [
+    {
+      "sheet_name": "Table 1",
+      "excel_row_num": 1,
+      "preview": "Water Quality data of Medium & Minor River Monitored Under NWMP-2024"
+    },
+    {
+      "sheet_name": "Table 1",
+      "excel_row_num": 3,
+      "preview": "STN Code | Monitoring Location | River | State Name | Temperature (\u00b0C)"
+    },
+    {
+      "sheet_name": "Table 1",
+      "excel_row_num": 4,
+      "preview": "Min | Max | Min | Max | Min"
+    },
+    {
+      "sheet_name": "Table 2",
+      "excel_row_num": 1,
+      "preview": "STN Code | Monitoring Location | River | State Name | Temperature (\u00b0C)"
+    },
+    {
+      "sheet_name": "Table 2",
+      "excel_row_num": 2,
+      "preview": "Min | Max | Min | Max | Min"
+    }
+  ],
+  "clean_station_rows": 364,
+  "unique_station_codes": 364,
+  "quarantined_anomaly_rows": 0,
+  "saved_locations": {
+    "primary_csv": "D:\\6sdg6\\data\\interim\\nwmp_medium_2024_clean.csv",
+    "backup_csv": "D:\\6sdg6\\cleaned_datasets\\nwmp_medium_2024_clean.csv",
+    "quarantine_csv": "D:\\6sdg6\\audits\\step05a3_nwmp_medium_2024_quarantine.csv"
+  },
+  "completion_status": "PASSED_VERIFIED_ON_DISK"
+}

@@ -1,0 +1,2191 @@
+GADM_District_ID,State_Name_GADM,District_Name_GADM,Subdistrict_Name_GADM,Varname_3_Clean,GID_3,GID_2,GADM_Subdistrict_Raw,ENGTYPE_3
+GADM2_004,Andhra Pradesh,Anantapur,Anantapur,,IND.2.1.1_1,IND.2.1_1,Anantapur,Taluk
+GADM2_004,Andhra Pradesh,Anantapur,Dharmavaram,,IND.2.1.2_1,IND.2.1_1,Dharmavaram,Taluk
+GADM2_004,Andhra Pradesh,Anantapur,Gooty,,IND.2.1.3_1,IND.2.1_1,Gooty,Taluk
+GADM2_004,Andhra Pradesh,Anantapur,Hindupur,,IND.2.1.4_1,IND.2.1_1,Hindupur,Taluk
+GADM2_004,Andhra Pradesh,Anantapur,Kadiri,,IND.2.1.5_1,IND.2.1_1,Kadiri,Taluk
+GADM2_004,Andhra Pradesh,Anantapur,Kalyandurg,,IND.2.1.6_1,IND.2.1_1,Kalyandurg,Taluk
+GADM2_004,Andhra Pradesh,Anantapur,Madakasira,,IND.2.1.7_1,IND.2.1_1,Madakasira,Taluk
+GADM2_004,Andhra Pradesh,Anantapur,Penukonda,,IND.2.1.8_1,IND.2.1_1,Penukonda,Taluk
+GADM2_004,Andhra Pradesh,Anantapur,Rayadurg,,IND.2.1.9_1,IND.2.1_1,Rayadurg,Taluk
+GADM2_004,Andhra Pradesh,Anantapur,Tadpatri,,IND.2.1.10_1,IND.2.1_1,Tadpatri,Taluk
+GADM2_005,Andhra Pradesh,Chittoor,Chandragiri,,IND.2.2.1_1,IND.2.2_1,Chandragiri,Taluk
+GADM2_005,Andhra Pradesh,Chittoor,Chittoor,,IND.2.2.2_1,IND.2.2_1,Chittoor,Taluk
+GADM2_005,Andhra Pradesh,Chittoor,Kuppam,,IND.2.2.3_1,IND.2.2_1,Kuppam,Taluk
+GADM2_005,Andhra Pradesh,Chittoor,Madanapalle,,IND.2.2.4_1,IND.2.2_1,Madanapalle,Taluk
+GADM2_005,Andhra Pradesh,Chittoor,Palmaner,,IND.2.2.5_1,IND.2.2_1,Palmaner,Taluk
+GADM2_005,Andhra Pradesh,Chittoor,Punganuru,,IND.2.2.6_1,IND.2.2_1,Punganuru,Taluk
+GADM2_005,Andhra Pradesh,Chittoor,Puttur,,IND.2.2.7_1,IND.2.2_1,Puttur,Taluk
+GADM2_005,Andhra Pradesh,Chittoor,Satyavedu,,IND.2.2.8_1,IND.2.2_1,Satyavedu,Taluk
+GADM2_005,Andhra Pradesh,Chittoor,Sri Kalahasti,,IND.2.2.9_1,IND.2.2_1,SriKalahasti,Taluk
+GADM2_005,Andhra Pradesh,Chittoor,Vayalipad,Vayalpad,IND.2.2.10_1,IND.2.2_1,Vayalipad,Taluk
+GADM2_006,Andhra Pradesh,East Godavari,Addatigala,Ellavaram,IND.2.3.1_1,IND.2.3_1,Addatigala,Taluk
+GADM2_006,Andhra Pradesh,East Godavari,Amalapuram,,IND.2.3.2_1,IND.2.3_1,Amalapuram,Taluk
+GADM2_006,Andhra Pradesh,East Godavari,Kakinada,,IND.2.3.3_1,IND.2.3_1,Kakinada,Taluk
+GADM2_006,Andhra Pradesh,East Godavari,Kottapeta,,IND.2.3.4_1,IND.2.3_1,Kottapeta,Taluk
+GADM2_006,Andhra Pradesh,East Godavari,Mummidivaram,,IND.2.3.5_1,IND.2.3_1,Mummidivaram,Taluk
+GADM2_006,Andhra Pradesh,East Godavari,Peddapuram,,IND.2.3.6_1,IND.2.3_1,Peddapuram,Taluk
+GADM2_006,Andhra Pradesh,East Godavari,Pithapuram,,IND.2.3.7_1,IND.2.3_1,Pithapuram,Taluk
+GADM2_006,Andhra Pradesh,East Godavari,Prathipadu,,IND.2.3.8_1,IND.2.3_1,Prathipadu,Taluk
+GADM2_006,Andhra Pradesh,East Godavari,Rajahmundry,,IND.2.3.9_1,IND.2.3_1,Rajahmundry,Taluk
+GADM2_006,Andhra Pradesh,East Godavari,Ramachandrapuram,,IND.2.3.10_1,IND.2.3_1,Ramachandrapuram,Taluk
+GADM2_006,Andhra Pradesh,East Godavari,Rampa Chodavaram,,IND.2.3.11_1,IND.2.3_1,RampaChodavaram,Taluk
+GADM2_006,Andhra Pradesh,East Godavari,Razole,,IND.2.3.12_1,IND.2.3_1,Razole,Taluk
+GADM2_006,Andhra Pradesh,East Godavari,Tuni,,IND.2.3.13_1,IND.2.3_1,Tuni,Taluk
+GADM2_007,Andhra Pradesh,Guntur,Bapatla,,IND.2.4.1_1,IND.2.4_1,Bapatla,Taluk
+GADM2_007,Andhra Pradesh,Guntur,Guntur,,IND.2.4.2_1,IND.2.4_1,Guntur,Taluk
+GADM2_007,Andhra Pradesh,Guntur,Guruzala,,IND.2.4.3_1,IND.2.4_1,Guruzala,Taluk
+GADM2_007,Andhra Pradesh,Guntur,Narasaraopet,,IND.2.4.4_1,IND.2.4_1,Narasaraopet,Taluk
+GADM2_007,Andhra Pradesh,Guntur,Repalle,,IND.2.4.5_1,IND.2.4_1,Repalle,Taluk
+GADM2_007,Andhra Pradesh,Guntur,Sattenapalle,,IND.2.4.6_1,IND.2.4_1,Sattenapalle,Taluk
+GADM2_007,Andhra Pradesh,Guntur,Tenali,,IND.2.4.7_1,IND.2.4_1,Tenali,Taluk
+GADM2_007,Andhra Pradesh,Guntur,Vinukonda,,IND.2.4.8_1,IND.2.4_1,Vinukonda,Taluk
+GADM2_008,Andhra Pradesh,Krishna,Avanigadda,,IND.2.5.1_1,IND.2.5_1,Avanigadda,Taluk
+GADM2_008,Andhra Pradesh,Krishna,Gannavaram,,IND.2.5.2_1,IND.2.5_1,Gannavaram,Taluk
+GADM2_008,Andhra Pradesh,Krishna,Gudivada,,IND.2.5.3_1,IND.2.5_1,Gudivada,Taluk
+GADM2_008,Andhra Pradesh,Krishna,Jaggayyapeta,,IND.2.5.4_1,IND.2.5_1,Jaggayyapeta,Taluk
+GADM2_008,Andhra Pradesh,Krishna,Kaikalur,,IND.2.5.5_1,IND.2.5_1,Kaikalur,Taluk
+GADM2_008,Andhra Pradesh,Krishna,Machilipatnam,,IND.2.5.6_1,IND.2.5_1,Machilipatnam,Taluk
+GADM2_008,Andhra Pradesh,Krishna,Nandigama,,IND.2.5.7_1,IND.2.5_1,Nandigama,Taluk
+GADM2_008,Andhra Pradesh,Krishna,Nuzvid,,IND.2.5.8_1,IND.2.5_1,Nuzvid,Taluk
+GADM2_008,Andhra Pradesh,Krishna,Tiruvuru,,IND.2.5.9_1,IND.2.5_1,Tiruvuru,Taluk
+GADM2_008,Andhra Pradesh,Krishna,Vijayawada,,IND.2.5.10_1,IND.2.5_1,Vijayawada,Taluk
+GADM2_009,Andhra Pradesh,Kurnool,Adoni,Emmiganuru,IND.2.6.1_1,IND.2.6_1,Adoni,Taluk
+GADM2_009,Andhra Pradesh,Kurnool,Allagadda,,IND.2.6.2_1,IND.2.6_1,Allagadda,Taluk
+GADM2_009,Andhra Pradesh,Kurnool,Alur,,IND.2.6.3_1,IND.2.6_1,Alur,Taluk
+GADM2_009,Andhra Pradesh,Kurnool,Atmakur,,IND.2.6.4_1,IND.2.6_1,Atmakur,Taluk
+GADM2_009,Andhra Pradesh,Kurnool,Banganapalli,Banganapalle,IND.2.6.5_1,IND.2.6_1,Banganapalli,Taluk
+GADM2_009,Andhra Pradesh,Kurnool,Dhone,,IND.2.6.6_1,IND.2.6_1,Dhone,Taluk
+GADM2_009,Andhra Pradesh,Kurnool,Koilkuntla,,IND.2.6.7_1,IND.2.6_1,Koilkuntla,Taluk
+GADM2_009,Andhra Pradesh,Kurnool,Kurnool,,IND.2.6.8_1,IND.2.6_1,Kurnool,Taluk
+GADM2_009,Andhra Pradesh,Kurnool,Nandikotkur,,IND.2.6.9_1,IND.2.6_1,Nandikotkur,Taluk
+GADM2_009,Andhra Pradesh,Kurnool,Nandyal,,IND.2.6.10_1,IND.2.6_1,Nandyal,Taluk
+GADM2_009,Andhra Pradesh,Kurnool,Pattikonda,,IND.2.6.11_1,IND.2.6_1,Pattikonda,Taluk
+GADM2_010,Andhra Pradesh,Nellore,Atmakur,,IND.2.7.1_1,IND.2.7_1,Atmakur,Taluk
+GADM2_010,Andhra Pradesh,Nellore,Gudur,,IND.2.7.2_1,IND.2.7_1,Gudur,Taluk
+GADM2_010,Andhra Pradesh,Nellore,Kavali,,IND.2.7.3_1,IND.2.7_1,Kavali,Taluk
+GADM2_010,Andhra Pradesh,Nellore,Kovvur,,IND.2.7.4_1,IND.2.7_1,Kovvur,Taluk
+GADM2_010,Andhra Pradesh,Nellore,Nellore,,IND.2.7.14_1,IND.2.7_1,Nellore,Taluk
+GADM2_010,Andhra Pradesh,Nellore,Rapur,,IND.2.7.15_1,IND.2.7_1,Rapur,Taluk
+GADM2_010,Andhra Pradesh,Nellore,Suluru,Sulurpet,IND.2.7.16_1,IND.2.7_1,Suluru,Taluk
+GADM2_010,Andhra Pradesh,Nellore,Udayagiri,,IND.2.7.17_1,IND.2.7_1,Udayagiri,Taluk
+GADM2_010,Andhra Pradesh,Nellore,Venkatagiri,,IND.2.7.18_1,IND.2.7_1,Venkatagiri,Taluk
+GADM2_011,Andhra Pradesh,Prakasam,Addanki,,IND.2.8.1_1,IND.2.8_1,Addanki,Taluk
+GADM2_011,Andhra Pradesh,Prakasam,Chirala,,IND.2.8.2_1,IND.2.8_1,Chirala,Taluk
+GADM2_011,Andhra Pradesh,Prakasam,Darsi,,IND.2.8.3_1,IND.2.8_1,Darsi,Taluk
+GADM2_011,Andhra Pradesh,Prakasam,Giddalur,,IND.2.8.4_1,IND.2.8_1,Giddalur,Taluk
+GADM2_011,Andhra Pradesh,Prakasam,Kandukur,,IND.2.8.5_1,IND.2.8_1,Kandukur,Taluk
+GADM2_011,Andhra Pradesh,Prakasam,Kanigiri,,IND.2.8.6_1,IND.2.8_1,Kanigiri,Taluk
+GADM2_011,Andhra Pradesh,Prakasam,Markapur,,IND.2.8.7_1,IND.2.8_1,Markapur,Taluk
+GADM2_011,Andhra Pradesh,Prakasam,Ongole,,IND.2.8.8_1,IND.2.8_1,Ongole,Taluk
+GADM2_011,Andhra Pradesh,Prakasam,Podili,,IND.2.8.9_1,IND.2.8_1,Podili,Taluk
+GADM2_012,Andhra Pradesh,Srikakulam,Chipurupalle,,IND.2.9.1_1,IND.2.9_1,Chipurupalle,Taluk
+GADM2_012,Andhra Pradesh,Srikakulam,Ichchapuram,,IND.2.9.2_1,IND.2.9_1,Ichchapuram,Taluk
+GADM2_012,Andhra Pradesh,Srikakulam,Narsannapeta,,IND.2.9.3_1,IND.2.9_1,Narsannapeta,Taluk
+GADM2_012,Andhra Pradesh,Srikakulam,Palakonda,,IND.2.9.4_1,IND.2.9_1,Palakonda,Taluk
+GADM2_012,Andhra Pradesh,Srikakulam,Pathapatnam,,IND.2.9.5_1,IND.2.9_1,Pathapatnam,Taluk
+GADM2_012,Andhra Pradesh,Srikakulam,Sompeta,,IND.2.9.6_1,IND.2.9_1,Sompeta,Taluk
+GADM2_012,Andhra Pradesh,Srikakulam,Srikakulam,,IND.2.9.7_1,IND.2.9_1,Srikakulam,Taluk
+GADM2_012,Andhra Pradesh,Srikakulam,Tekkali,,IND.2.9.8_1,IND.2.9_1,Tekkali,Taluk
+GADM2_013,Andhra Pradesh,Visakhapatnam,Anakapalli,,IND.2.10.1_1,IND.2.10_1,Anakapalli,Taluk
+GADM2_013,Andhra Pradesh,Visakhapatnam,Bhimunipatnam,,IND.2.10.2_1,IND.2.10_1,Bhimunipatnam,Taluk
+GADM2_013,Andhra Pradesh,Visakhapatnam,Chintapalle,,IND.2.10.3_1,IND.2.10_1,Chintapalle,Taluk
+GADM2_013,Andhra Pradesh,Visakhapatnam,Chodavaram,,IND.2.10.4_1,IND.2.10_1,Chodavaram,Taluk
+GADM2_013,Andhra Pradesh,Visakhapatnam,Narsipatnam,,IND.2.10.6_1,IND.2.10_1,Narsipatnam,Taluk
+GADM2_013,Andhra Pradesh,Visakhapatnam,Paderu,,IND.2.10.7_1,IND.2.10_1,Paderu,Taluk
+GADM2_013,Andhra Pradesh,Visakhapatnam,Vishakhapatnam,,IND.2.10.8_1,IND.2.10_1,Vishakhapatnam,Taluk
+GADM2_013,Andhra Pradesh,Visakhapatnam,Yellamanchili,,IND.2.10.9_1,IND.2.10_1,Yellamanchili,Taluk
+GADM2_014,Andhra Pradesh,Vizianagaram,Bobbili,,IND.2.11.1_1,IND.2.11_1,Bobbili,Taluk
+GADM2_014,Andhra Pradesh,Vizianagaram,Gajapatinagaram,,IND.2.11.2_1,IND.2.11_1,Gajapatinagaram,Taluk
+GADM2_014,Andhra Pradesh,Vizianagaram,Parvathipuram,,IND.2.11.4_1,IND.2.11_1,Parvathipuram,Taluk
+GADM2_014,Andhra Pradesh,Vizianagaram,Puspatirega,,IND.2.11.5_1,IND.2.11_1,Puspatirega,Taluk
+GADM2_014,Andhra Pradesh,Vizianagaram,Salur,,IND.2.11.6_1,IND.2.11_1,Salur,Taluk
+GADM2_014,Andhra Pradesh,Vizianagaram,Srungavarapukota,,IND.2.11.7_1,IND.2.11_1,Srungavarapukota,Taluk
+GADM2_014,Andhra Pradesh,Vizianagaram,Vizianagaram,,IND.2.11.8_1,IND.2.11_1,Vizianagaram,Taluk
+GADM2_015,Andhra Pradesh,West Godavari,Bhimavaram,,IND.2.12.1_1,IND.2.12_1,Bhimavaram,Taluk
+GADM2_015,Andhra Pradesh,West Godavari,Chintalapudi,,IND.2.12.2_1,IND.2.12_1,Chintalapudi,Taluk
+GADM2_015,Andhra Pradesh,West Godavari,Eluru,,IND.2.12.3_1,IND.2.12_1,Eluru,Taluk
+GADM2_015,Andhra Pradesh,West Godavari,Kovvur,,IND.2.12.4_1,IND.2.12_1,Kovvur,Taluk
+GADM2_015,Andhra Pradesh,West Godavari,Narsapur,,IND.2.12.5_1,IND.2.12_1,Narsapur,Taluk
+GADM2_015,Andhra Pradesh,West Godavari,Polavaram,,IND.2.12.6_1,IND.2.12_1,Polavaram,Taluk
+GADM2_015,Andhra Pradesh,West Godavari,Tadepallegudem,,IND.2.12.7_1,IND.2.12_1,Tadepallegudem,Taluk
+GADM2_015,Andhra Pradesh,West Godavari,Tanuku,,IND.2.12.8_1,IND.2.12_1,Tanuku,Taluk
+GADM2_016,Andhra Pradesh,Y.S.R.,Badvel,,IND.2.13.1_1,IND.2.13_1,Badvel,Taluk
+GADM2_016,Andhra Pradesh,Y.S.R.,Cuddapah,,IND.2.13.2_1,IND.2.13_1,Cuddapah,Taluk
+GADM2_016,Andhra Pradesh,Y.S.R.,Jammalamadugu,,IND.2.13.3_1,IND.2.13_1,Jammalamadugu,Taluk
+GADM2_016,Andhra Pradesh,Y.S.R.,Kamalapuram,,IND.2.13.4_1,IND.2.13_1,Kamalapuram,Taluk
+GADM2_016,Andhra Pradesh,Y.S.R.,Proddatur,,IND.2.13.5_1,IND.2.13_1,Proddatur,Taluk
+GADM2_016,Andhra Pradesh,Y.S.R.,Pulivendla,,IND.2.13.6_1,IND.2.13_1,Pulivendla,Taluk
+GADM2_016,Andhra Pradesh,Y.S.R.,Rajampet,,IND.2.13.7_1,IND.2.13_1,Rajampet,Taluk
+GADM2_016,Andhra Pradesh,Y.S.R.,Rayachoti,,IND.2.13.8_1,IND.2.13_1,Rayachoti,Taluk
+GADM2_016,Andhra Pradesh,Y.S.R.,Sidhout,,IND.2.13.9_1,IND.2.13_1,Sidhout,Taluk
+GADM2_017,Arunachal Pradesh,Anjaw,Tezu,Lohit,IND.3.1.1_1; Z07.3.1.1_1,IND.3.1_1; Z07.3.1_1,Tezu,Taluk
+GADM2_019,Arunachal Pradesh,Dibang Valley,Amini,Dibangvalley,Z07.3.3.1_1,Z07.3.3_1,Amini,Taluk
+GADM2_020,Arunachal Pradesh,East Kameng,Seepa,Eastkameng,Z07.3.4.1_1,Z07.3.4_1,Seepa,Taluk
+GADM2_021,Arunachal Pradesh,East Siang,Pasighat,Eastsiang,IND.3.5.1_1; Z07.3.5.1_1,IND.3.5_1; Z07.3.5_1,Pasighat,Taluk
+GADM2_022,Arunachal Pradesh,Kurung Kumey,Itanagar,Lowersubansiri,Z07.3.6.1_1,Z07.3.6_1,Itanagar,Taluk
+GADM2_023,Arunachal Pradesh,Lohit,Tezu,Lohit,IND.3.7.1_1; Z07.3.7.1_1,IND.3.7_1; Z07.3.7_1,Tezu,Taluk
+GADM2_024,Arunachal Pradesh,Longding,Tirap,,IND.3.8.1_1,IND.3.8_1,Tirap,Taluk
+GADM2_025,Arunachal Pradesh,Lower Dibang Valley,Amini,Dibangvalley,IND.3.9.1_1; Z07.3.9.1_1,IND.3.9_1; Z07.3.9_1,Amini,Taluk
+GADM2_026,Arunachal Pradesh,Lower Subansiri,Itanagar,Lowersubansiri,Z07.3.10.1_1,Z07.3.10_1,Itanagar,Taluk
+GADM2_027,Arunachal Pradesh,Namsai,Tezu,Lohit,IND.3.11.1_1,IND.3.11_1,Tezu,Taluk
+GADM2_028,Arunachal Pradesh,Papum Pare,Itanagar,Lowersubansiri,Z07.3.12.1_1,Z07.3.12_1,Itanagar,Taluk
+GADM2_029,Arunachal Pradesh,Tawang,Tawang,,Z07.3.13.1_1,Z07.3.13_1,Tawang,Taluk
+GADM2_030,Arunachal Pradesh,Tirap,Tirap,,IND.3.14.1_1,IND.3.14_1,Tirap,Taluk
+GADM2_031,Arunachal Pradesh,Upper Siang,Along,Westsiang,Z07.3.15.1_1,Z07.3.15_1,Along,Taluk
+GADM2_032,Arunachal Pradesh,Upper Subansiri,Daporijo,Uppersubansiri,Z07.3.16.1_1,Z07.3.16_1,Daporijo,Taluk
+GADM2_033,Arunachal Pradesh,West Kameng,Bomdila,Westkameng,Z07.3.17.1_1,Z07.3.17_1,Bomdila,Taluk
+GADM2_034,Arunachal Pradesh,West Siang,Along,Westsiang,Z07.3.18.1_1,Z07.3.18_1,Along,Taluk
+GADM2_035,Assam,Baksa,Berpeta,Barpeta,IND.4.1.1_1,IND.4.1_1,Berpeta,Taluk
+GADM2_035,Assam,Baksa,Guwahati,Kamrup,IND.4.1.2_1,IND.4.1_1,Guwahati,Taluk
+GADM2_035,Assam,Baksa,Nalbari,,IND.4.1.3_1,IND.4.1_1,Nalbari,Taluk
+GADM2_036,Assam,Barpeta,Berpeta,Barpeta,IND.4.2.1_1,IND.4.2_1,Berpeta,Taluk
+GADM2_037,Assam,Bongaigaon,Kokrajhar,,IND.4.3.1_1,IND.4.3_1,Kokrajhar,Taluk
+GADM2_038,Assam,Cachar,Silchar,,IND.4.4.1_1,IND.4.4_1,Silchar,Taluk
+GADM2_039,Assam,Chirang,Kokrajhar,,IND.4.5.1_1,IND.4.5_1,Kokrajhar,Taluk
+GADM2_040,Assam,Darrang,Mangaldai,Darrang,IND.4.6.1_1,IND.4.6_1,Mangaldai,Taluk
+GADM2_041,Assam,Dhemaji,Dhemaji,,IND.4.7.1_1,IND.4.7_1,Dhemaji,Taluk
+GADM2_042,Assam,Dhubri,Gauripur,Dhuburi,IND.4.8.1_1,IND.4.8_1,Gauripur,Taluk
+GADM2_043,Assam,Dibrugarh,Dibrugarh,,IND.4.9.1_1,IND.4.9_1,Dibrugarh,Taluk
+GADM2_044,Assam,Dima Hasao,Haflong,Northcacharhills,IND.4.10.1_1,IND.4.10_1,Haflong,Taluk
+GADM2_045,Assam,Goalpara,Goalpara,,IND.4.11.1_1,IND.4.11_1,Goalpara,Taluk
+GADM2_046,Assam,Golaghat,Golaghat,,IND.4.12.1_1,IND.4.12_1,Golaghat,Taluk
+GADM2_047,Assam,Hailakandi,Hailakandi,,IND.4.13.1_1,IND.4.13_1,Hailakandi,Taluk
+GADM2_048,Assam,Jorhat,Jorhat,,IND.4.14.1_1,IND.4.14_1,Jorhat,Taluk
+GADM2_049,Assam,Kamrup,Guwahati,Kamrup,IND.4.16.1_1,IND.4.16_1,Guwahati,Taluk
+GADM2_050,Assam,Kamrup Metropolitan,Guwahati,Kamrup,IND.4.15.1_1,IND.4.15_1,Guwahati,Taluk
+GADM2_051,Assam,Karbi Anglong,Diphu,,IND.4.17.1_1,IND.4.17_1,Diphu,Taluk
+GADM2_052,Assam,Karimganj,Karimganj,,IND.4.18.1_1,IND.4.18_1,Karimganj,Taluk
+GADM2_053,Assam,Kokrajhar,Kokrajhar,,IND.4.19.1_1,IND.4.19_1,Kokrajhar,Taluk
+GADM2_054,Assam,Lakhimpur,Lakhimpur,Northlakhimpur,IND.4.20.1_1,IND.4.20_1,Lakhimpur,Taluk
+GADM2_055,Assam,Morigaon,Nagaon,,IND.4.21.1_1,IND.4.21_1,Nagaon,Taluk
+GADM2_056,Assam,Nagaon,Nagaon,,IND.4.22.1_1,IND.4.22_1,Nagaon,Taluk
+GADM2_057,Assam,Nalbari,Nalbari,,IND.4.23.1_1,IND.4.23_1,Nalbari,Taluk
+GADM2_058,Assam,Sivasagar,Sibsagar,,IND.4.24.1_1,IND.4.24_1,Sibsagar,Taluk
+GADM2_059,Assam,Sonitpur,Tezpur,Sonitpur,IND.4.25.1_1,IND.4.25_1,Tezpur,Taluk
+GADM2_060,Assam,Tinsukia,Chapakhowa,Sadiya,IND.4.26.1_1,IND.4.26_1,Chapakhowa,Taluk
+GADM2_060,Assam,Tinsukia,Tinsukia,,IND.4.26.2_1,IND.4.26_1,Tinsukia,Taluk
+GADM2_061,Assam,Udalguri,Mangaldai,Darrang,IND.4.27.1_1,IND.4.27_1,Mangaldai,Taluk
+GADM2_062,Bihar,Araria,Araria,,IND.5.1.1_1,IND.5.1_1,Araria,Taluk
+GADM2_063,Bihar,Arwal,Jahanabad,,IND.5.2.1_1,IND.5.2_1,Jahanabad,Taluk
+GADM2_064,Bihar,Aurangabad,Aurangabad,,IND.5.3.1_1,IND.5.3_1,Aurangabad,Taluk
+GADM2_065,Bihar,Banka,Banka,,IND.5.4.1_1,IND.5.4_1,Banka,Taluk
+GADM2_066,Bihar,Begusarai,Begusarai,,IND.5.5.1_1,IND.5.5_1,Begusarai,Taluk
+GADM2_067,Bihar,Bhagalpur,Bhagalpur,,IND.5.6.1_1,IND.5.6_1,Bhagalpur,Taluk
+GADM2_067,Bihar,Bhagalpur,Naugachhia,,IND.5.6.2_1,IND.5.6_1,Naugachhia,Taluk
+GADM2_068,Bihar,Bhojpur,Ara,,IND.5.7.1_1,IND.5.7_1,Ara,Taluk
+GADM2_069,Bihar,Buxar,Buxar,,IND.5.8.1_1,IND.5.8_1,Buxar,Taluk
+GADM2_070,Bihar,Darbhanga,Benipur,,IND.5.9.1_1,IND.5.9_1,Benipur,Taluk
+GADM2_070,Bihar,Darbhanga,Darbhanga,,IND.5.9.2_1,IND.5.9_1,Darbhanga,Taluk
+GADM2_071,Bihar,Gaya,Gaya,,IND.5.10.1_1,IND.5.10_1,Gaya,Taluk
+GADM2_072,Bihar,Gopalganj,Gopalganj,,IND.5.11.1_1,IND.5.11_1,Gopalganj,Taluk
+GADM2_073,Bihar,Jamui,Jamui,,IND.5.12.1_1,IND.5.12_1,Jamui,Taluk
+GADM2_074,Bihar,Jehanabad,Jahanabad,,IND.5.13.1_1,IND.5.13_1,Jahanabad,Taluk
+GADM2_075,Bihar,Kaimur,Bhabua,Bhabhua,IND.5.14.1_1,IND.5.14_1,Bhabua,Taluk
+GADM2_076,Bihar,Katihar,Katihar,,IND.5.15.1_1,IND.5.15_1,Katihar,Taluk
+GADM2_077,Bihar,Khagaria,Khagaria,,IND.5.16.1_1,IND.5.16_1,Khagaria,Taluk
+GADM2_078,Bihar,Kishanganj,Kishanganj,,IND.5.17.1_1,IND.5.17_1,Kishanganj,Taluk
+GADM2_079,Bihar,Lakhisarai,Lakhisarai,,IND.5.18.1_1,IND.5.18_1,Lakhisarai,Taluk
+GADM2_080,Bihar,Madhepura,Kishanganj,Udakishanganj,IND.5.19.1_1,IND.5.19_1,Kishanganj,Taluk
+GADM2_080,Bihar,Madhepura,Madhepura,,IND.5.19.2_1,IND.5.19_1,Madhepura,Taluk
+GADM2_081,Bihar,Madhubani,Benipatti,,IND.5.20.1_1,IND.5.20_1,Benipatti,Taluk
+GADM2_081,Bihar,Madhubani,Jhanjharpur,,IND.5.20.2_1,IND.5.20_1,Jhanjharpur,Taluk
+GADM2_081,Bihar,Madhubani,Madhubani,,IND.5.20.3_1,IND.5.20_1,Madhubani,Taluk
+GADM2_082,Bihar,Munger,Munger,,IND.5.21.1_1,IND.5.21_1,Munger,Taluk
+GADM2_083,Bihar,Muzaffarpur,Muzaffarpur,Purbamuzaffarpur,IND.5.22.1_1,IND.5.22_1,Muzaffarpur,Taluk
+GADM2_084,Bihar,Nalanda,Bihar Sharif,,IND.5.23.1_1,IND.5.23_1,BiharSharif,Taluk
+GADM2_084,Bihar,Nalanda,Hilsa,,IND.5.23.2_1,IND.5.23_1,Hilsa,Taluk
+GADM2_085,Bihar,Nawada,Nawada,,IND.5.24.1_1,IND.5.24_1,Nawada,Taluk
+GADM2_086,Bihar,Pashchim Champaran,Bettiah,,IND.5.25.1_1,IND.5.25_1,Bettiah,Taluk
+GADM2_087,Bihar,Patna,Barh,,IND.5.26.1_1,IND.5.26_1,Barh,Taluk
+GADM2_087,Bihar,Patna,Danapur,,IND.5.26.2_1,IND.5.26_1,Danapur,Taluk
+GADM2_087,Bihar,Patna,Masaurhi,,IND.5.26.3_1,IND.5.26_1,Masaurhi,Taluk
+GADM2_088,Bihar,Purba Champaran,Dhaka,Sikarahana,IND.5.27.1_1,IND.5.27_1,Dhaka,Taluk
+GADM2_088,Bihar,Purba Champaran,Motihari,,IND.5.27.2_1,IND.5.27_1,Motihari,Taluk
+GADM2_089,Bihar,Purnia,Purnia,,IND.5.28.1_1,IND.5.28_1,Purnia,Taluk
+GADM2_090,Bihar,Rohtas,Sasaram,,IND.5.29.1_1,IND.5.29_1,Sasaram,Taluk
+GADM2_091,Bihar,Saharsa,Saharsa,,IND.5.30.1_1,IND.5.30_1,Saharsa,Taluk
+GADM2_092,Bihar,Samastipur,Dalsing Sarai,,IND.5.31.1_1,IND.5.31_1,DalsingSarai,Taluk
+GADM2_092,Bihar,Samastipur,Rusera,,IND.5.31.2_1,IND.5.31_1,Rusera,Taluk
+GADM2_092,Bihar,Samastipur,Samastipur,,IND.5.31.3_1,IND.5.31_1,Samastipur,Taluk
+GADM2_093,Bihar,Saran,Chhapra,,IND.5.32.1_1,IND.5.32_1,Chhapra,Taluk
+GADM2_094,Bihar,Sheikhpura,Sheikhpura,,IND.5.33.1_1,IND.5.33_1,Sheikhpura,Taluk
+GADM2_095,Bihar,Sheohar,Sheohar,,IND.5.34.1_1,IND.5.34_1,Sheohar,Taluk
+GADM2_096,Bihar,Sitamarhi,Sitamarhi,Paschimsitamarhi,IND.5.35.2_1,IND.5.35_1,Sitamarhi,Taluk
+GADM2_097,Bihar,Siwan,Siwan,,IND.5.36.1_1,IND.5.36_1,Siwan,Taluk
+GADM2_098,Bihar,Supaul,Birpur,,IND.5.37.1_1,IND.5.37_1,Birpur,Taluk
+GADM2_098,Bihar,Supaul,Supaul,,IND.5.37.2_1,IND.5.37_1,Supaul,Taluk
+GADM2_099,Bihar,Vaishali,Hajipur,,IND.5.38.1_1,IND.5.38_1,Hajipur,Taluk
+GADM2_100,Chandigarh,Chandigarh,Chandigarh,,IND.6.1.1_1,IND.6.1_1,Chandigarh,Taluk
+GADM2_101,Chhattisgarh,Balod,Balod,,IND.7.2.1_1,IND.7.2_1,Balod,Taluk
+GADM2_102,Chhattisgarh,Baloda Bazar,Baloda Bazar,,IND.7.1.1_1,IND.7.1_1,BalodaBazar,Taluk
+GADM2_102,Chhattisgarh,Baloda Bazar,Bhatapara,,IND.7.1.2_1,IND.7.1_1,Bhatapara,Taluk
+GADM2_102,Chhattisgarh,Baloda Bazar,Bilaigarh,,IND.7.1.3_1,IND.7.1_1,Bilaigarh,Taluk
+GADM2_102,Chhattisgarh,Baloda Bazar,Kasdol,,IND.7.1.4_1,IND.7.1_1,Kasdol,Taluk
+GADM2_102,Chhattisgarh,Baloda Bazar,Simga,,IND.7.1.5_1,IND.7.1_1,Simga,Taluk
+GADM2_103,Chhattisgarh,Balrampur,Ambikapur,,IND.7.3.1_1,IND.7.3_1,Ambikapur,Taluk
+GADM2_103,Chhattisgarh,Balrampur,Kusmi,Samri,IND.7.3.2_1,IND.7.3_1,Kusmi,Taluk
+GADM2_103,Chhattisgarh,Balrampur,Ramanuj Ganj,Pal,IND.7.3.3_1,IND.7.3_1,RamanujGanj,Taluk
+GADM2_104,Chhattisgarh,Bastar,Jagdalpur,,IND.7.4.1_1,IND.7.4_1,Jagdalpur,Taluk
+GADM2_105,Chhattisgarh,Bemetara,Bemetara,,IND.7.5.1_1,IND.7.5_1,Bemetara,Taluk
+GADM2_106,Chhattisgarh,Bijapur,Bijapur,,IND.7.6.1_1,IND.7.6_1,Bijapur,Taluk
+GADM2_107,Chhattisgarh,Bilaspur,Bilaspur,,IND.7.7.1_1,IND.7.7_1,Bilaspur,Taluk
+GADM2_107,Chhattisgarh,Bilaspur,Kota,,IND.7.7.2_1,IND.7.7_1,Kota,Taluk
+GADM2_107,Chhattisgarh,Bilaspur,Pendra Road,,IND.7.7.4_1,IND.7.7_1,PendraRoad,Taluk
+GADM2_107,Chhattisgarh,Bilaspur,Takhatpur,,IND.7.7.5_1,IND.7.7_1,Takhatpur,Taluk
+GADM2_108,Chhattisgarh,Dantewada,Dantewara,,IND.7.8.1_1,IND.7.8_1,Dantewara,Taluk
+GADM2_109,Chhattisgarh,Dhamtari,Dhamtari,,IND.7.9.1_1,IND.7.9_1,Dhamtari,Taluk
+GADM2_110,Chhattisgarh,Durg,Durg,,IND.7.10.1_1,IND.7.10_1,Durg,Taluk
+GADM2_111,Chhattisgarh,Gariaband,Bindra Nawagarh,,IND.7.11.1_1,IND.7.11_1,BindraNawagarh,Taluk
+GADM2_112,Chhattisgarh,Janjgir-Champa,Champa,,IND.7.12.1_1,IND.7.12_1,Champa,Taluk
+GADM2_112,Chhattisgarh,Janjgir-Champa,Janjgir,,IND.7.12.2_1,IND.7.12_1,Janjgir,Taluk
+GADM2_112,Chhattisgarh,Janjgir-Champa,Sakti,,IND.7.12.3_1,IND.7.12_1,Sakti,Taluk
+GADM2_113,Chhattisgarh,Jashpur,Bagicha,,IND.7.13.1_1,IND.7.13_1,Bagicha,Taluk
+GADM2_113,Chhattisgarh,Jashpur,Jashpurnagar,Jashpur,IND.7.13.2_1,IND.7.13_1,Jashpurnagar,Taluk
+GADM2_113,Chhattisgarh,Jashpur,Pathalgaon,,IND.7.13.3_1,IND.7.13_1,Pathalgaon,Taluk
+GADM2_114,Chhattisgarh,Kabeerdham,Kawardha,,IND.7.14.1_1,IND.7.14_1,Kawardha,Taluk
+GADM2_114,Chhattisgarh,Kabeerdham,Pandaria,,IND.7.14.2_1,IND.7.14_1,Pandaria,Taluk
+GADM2_115,Chhattisgarh,Kondagaon,Kondagaon,,IND.7.15.1_1,IND.7.15_1,Kondagaon,Taluk
+GADM2_116,Chhattisgarh,Korba,Katghora,,IND.7.16.1_1,IND.7.16_1,Katghora,Taluk
+GADM2_116,Chhattisgarh,Korba,Korba,,IND.7.16.2_1,IND.7.16_1,Korba,Taluk
+GADM2_117,Chhattisgarh,Koriya,Baikunthpur,,IND.7.17.1_1,IND.7.17_1,Baikunthpur,Taluk
+GADM2_117,Chhattisgarh,Koriya,Bharatpur,,IND.7.17.2_1,IND.7.17_1,Bharatpur,Taluk
+GADM2_117,Chhattisgarh,Koriya,Manendragarh,,IND.7.17.3_1,IND.7.17_1,Manendragarh,Taluk
+GADM2_118,Chhattisgarh,Mahasamund,Mahasamund,,IND.7.18.1_1,IND.7.18_1,Mahasamund,Taluk
+GADM2_118,Chhattisgarh,Mahasamund,Seraipali,,IND.7.18.2_1,IND.7.18_1,Seraipali,Taluk
+GADM2_119,Chhattisgarh,Mungeli,Mungeli,,IND.7.19.1_1,IND.7.19_1,Mungeli,Taluk
+GADM2_120,Chhattisgarh,Narayanpur,Narainpur,,IND.7.20.1_1,IND.7.20_1,Narainpur,Taluk
+GADM2_121,Chhattisgarh,Raigarh,Dharmjaygarh,,IND.7.21.1_1,IND.7.21_1,Dharmjaygarh,Taluk
+GADM2_121,Chhattisgarh,Raigarh,Gharghoda,,IND.7.21.2_1,IND.7.21_1,Gharghoda,Taluk
+GADM2_121,Chhattisgarh,Raigarh,Raigarh,,IND.7.21.4_1,IND.7.21_1,Raigarh,Taluk
+GADM2_121,Chhattisgarh,Raigarh,Sarangarh,,IND.7.21.5_1,IND.7.21_1,Sarangarh,Taluk
+GADM2_122,Chhattisgarh,Raipur,Raipur,,IND.7.22.1_1,IND.7.22_1,Raipur,Taluk
+GADM2_122,Chhattisgarh,Raipur,Rajim,,IND.7.22.2_1,IND.7.22_1,Rajim,Taluk
+GADM2_123,Chhattisgarh,Rajnandgaon,Chhuikhadan,,IND.7.23.1_1,IND.7.23_1,Chhuikhadan,Taluk
+GADM2_123,Chhattisgarh,Rajnandgaon,Dongargarh,,IND.7.23.2_1,IND.7.23_1,Dongargarh,Taluk
+GADM2_123,Chhattisgarh,Rajnandgaon,Khairagarh,,IND.7.23.3_1,IND.7.23_1,Khairagarh,Taluk
+GADM2_123,Chhattisgarh,Rajnandgaon,Raj Nandgaon,,IND.7.23.4_1,IND.7.23_1,RajNandgaon,Taluk
+GADM2_124,Chhattisgarh,Sukma,Konta,,IND.7.24.1_1,IND.7.24_1,Konta,Taluk
+GADM2_125,Chhattisgarh,Surajpur,Partabpur,,IND.7.25.1_1,IND.7.25_1,Partabpur,Taluk
+GADM2_125,Chhattisgarh,Surajpur,Surajpur,,IND.7.25.2_1,IND.7.25_1,Surajpur,Taluk
+GADM2_126,Chhattisgarh,Surguja,Ambikapur,,IND.7.26.1_1,IND.7.26_1,Ambikapur,Taluk
+GADM2_126,Chhattisgarh,Surguja,Lundra,,IND.7.26.2_1,IND.7.26_1,Lundra,Taluk
+GADM2_126,Chhattisgarh,Surguja,Sitapur,,IND.7.26.3_1,IND.7.26_1,Sitapur,Taluk
+GADM2_127,Chhattisgarh,Uttar Bastar Kanker,Bhanupratappur,,IND.7.27.1_1,IND.7.27_1,Bhanupratappur,Taluk
+GADM2_127,Chhattisgarh,Uttar Bastar Kanker,Kanker,,IND.7.27.2_1,IND.7.27_1,Kanker,Taluk
+GADM2_127,Chhattisgarh,Uttar Bastar Kanker,Pakhanjur,,IND.7.27.4_1,IND.7.27_1,Pakhanjur,Taluk
+GADM2_128,Dadra and Nagar Haveli,Dadra and Nagar Haveli,Silvassa,,IND.8.1.1_1,IND.8.1_1,Silvassa,Taluk
+GADM2_129,Daman and Diu,Daman,Daman,,IND.9.1.1_1,IND.9.1_1,Daman,Taluk
+GADM2_130,Daman and Diu,Diu,Diu,,IND.9.2.1_1,IND.9.2_1,Diu,Taluk
+GADM2_131,Goa,North Goa,Dicholi,,IND.10.1.1_1,IND.10.1_1,Dicholi,Taluk
+GADM2_131,Goa,North Goa,Mapuca,Bardes,IND.10.1.2_1,IND.10.1_1,Mapuca,Taluk
+GADM2_131,Goa,North Goa,Panaji,Goa,IND.10.1.4_1,IND.10.1_1,Panaji,Taluk
+GADM2_131,Goa,North Goa,Pernem,,IND.10.1.5_1,IND.10.1_1,Pernem,Taluk
+GADM2_131,Goa,North Goa,Ponda,,IND.10.1.6_1,IND.10.1_1,Ponda,Taluk
+GADM2_131,Goa,North Goa,Valpoy,Satari,IND.10.1.7_1,IND.10.1_1,Valpoy,Taluk
+GADM2_132,Goa,South Goa,Chauri,Kankon,IND.10.2.1_1,IND.10.2_1,Chauri,Taluk
+GADM2_132,Goa,South Goa,Madgaon,Sasashti,IND.10.2.2_1,IND.10.2_1,Madgaon,Taluk
+GADM2_132,Goa,South Goa,Quepem,,IND.10.2.3_1,IND.10.2_1,Quepem,Taluk
+GADM2_132,Goa,South Goa,Sambaji,Marmagao,IND.10.2.4_1,IND.10.2_1,Sambaji,Taluk
+GADM2_132,Goa,South Goa,Sanguem,,IND.10.2.5_1,IND.10.2_1,Sanguem,Taluk
+GADM2_133,Gujarat,Ahmadabad,Ahmadabad,Ahmadabadcity,IND.11.1.1_1,IND.11.1_1,Ahmadabad,Taluk
+GADM2_133,Gujarat,Ahmadabad,Dhandhuka,,IND.11.1.2_1,IND.11.1_1,Dhandhuka,Taluk
+GADM2_133,Gujarat,Ahmadabad,Dholka,,IND.11.1.3_1,IND.11.1_1,Dholka,Taluk
+GADM2_133,Gujarat,Ahmadabad,Sanand,,IND.11.1.4_1,IND.11.1_1,Sanand,Taluk
+GADM2_133,Gujarat,Ahmadabad,Viramgam,,IND.11.1.5_1,IND.11.1_1,Viramgam,Taluk
+GADM2_134,Gujarat,Amreli,Amreli,,IND.11.2.1_1,IND.11.2_1,Amreli,Taluk
+GADM2_134,Gujarat,Amreli,Babra,,IND.11.2.2_1,IND.11.2_1,Babra,Taluk
+GADM2_134,Gujarat,Amreli,Dhari,Dharimahal,IND.11.2.3_1,IND.11.2_1,Dhari,Taluk
+GADM2_134,Gujarat,Amreli,Jafarabad,Jafarabadmahal,IND.11.2.4_1,IND.11.2_1,Jafarabad,Taluk
+GADM2_134,Gujarat,Amreli,Khambha,Khambhamahal,IND.11.2.5_1,IND.11.2_1,Khambha,Taluk
+GADM2_134,Gujarat,Amreli,Kundla,,IND.11.2.6_1,IND.11.2_1,Kundla,Taluk
+GADM2_134,Gujarat,Amreli,Lathi,Lathidamnagar,IND.11.2.7_1,IND.11.2_1,Lathi,Taluk
+GADM2_134,Gujarat,Amreli,Lilia,Liliamahal,IND.11.2.8_1,IND.11.2_1,Lilia,Taluk
+GADM2_134,Gujarat,Amreli,Rajula,,IND.11.2.12_1,IND.11.2_1,Rajula,Taluk
+GADM2_134,Gujarat,Amreli,Vadia,Kunkavavvadia,IND.11.2.13_1,IND.11.2_1,Vadia,Taluk
+GADM2_135,Gujarat,Anand,Anand,,IND.11.3.1_1,IND.11.3_1,Anand,Taluk
+GADM2_135,Gujarat,Anand,Borsad,,IND.11.3.2_1,IND.11.3_1,Borsad,Taluk
+GADM2_135,Gujarat,Anand,Khambhat,,IND.11.3.3_1,IND.11.3_1,Khambhat,Taluk
+GADM2_135,Gujarat,Anand,Petlad,,IND.11.3.4_1,IND.11.3_1,Petlad,Taluk
+GADM2_136,Gujarat,Aravalli,Bayad,,IND.11.4.1_1,IND.11.4_1,Bayad,Taluk
+GADM2_136,Gujarat,Aravalli,Bhiloda,,IND.11.4.2_1,IND.11.4_1,Bhiloda,Taluk
+GADM2_136,Gujarat,Aravalli,Meghraj,,IND.11.4.3_1,IND.11.4_1,Meghraj,Taluk
+GADM2_136,Gujarat,Aravalli,Modasa,,IND.11.4.4_1,IND.11.4_1,Modasa,Taluk
+GADM2_137,Gujarat,Banas Kantha,Danta,,IND.11.5.1_1,IND.11.5_1,Danta,Taluk
+GADM2_137,Gujarat,Banas Kantha,Dhanera,,IND.11.5.2_1,IND.11.5_1,Dhanera,Taluk
+GADM2_137,Gujarat,Banas Kantha,Disa,,IND.11.5.3_1,IND.11.5_1,Disa,Taluk
+GADM2_137,Gujarat,Banas Kantha,Diyodar,,IND.11.5.4_1,IND.11.5_1,Diyodar,Taluk
+GADM2_137,Gujarat,Banas Kantha,Kankrej,,IND.11.5.5_1,IND.11.5_1,Kankrej,Taluk
+GADM2_137,Gujarat,Banas Kantha,Palanpur,,IND.11.5.6_1,IND.11.5_1,Palanpur,Taluk
+GADM2_137,Gujarat,Banas Kantha,Tharad,,IND.11.5.7_1,IND.11.5_1,Tharad,Taluk
+GADM2_137,Gujarat,Banas Kantha,Vadgam,,IND.11.5.8_1,IND.11.5_1,Vadgam,Taluk
+GADM2_137,Gujarat,Banas Kantha,Vav,,IND.11.5.9_1,IND.11.5_1,Vav,Taluk
+GADM2_138,Gujarat,Bharuch,Amod,,IND.11.6.1_1,IND.11.6_1,Amod,Taluk
+GADM2_138,Gujarat,Bharuch,Ankleshwar,,IND.11.6.2_1,IND.11.6_1,Ankleshwar,Taluk
+GADM2_138,Gujarat,Bharuch,Bharuch,,IND.11.6.3_1,IND.11.6_1,Bharuch,Taluk
+GADM2_138,Gujarat,Bharuch,Hansot Mahal,,IND.11.6.4_1,IND.11.6_1,HansotMahal,Taluk
+GADM2_138,Gujarat,Bharuch,Jambusar,,IND.11.6.5_1,IND.11.6_1,Jambusar,Taluk
+GADM2_138,Gujarat,Bharuch,Jhagadia,,IND.11.6.6_1,IND.11.6_1,Jhagadia,Taluk
+GADM2_138,Gujarat,Bharuch,Vagra,,IND.11.6.7_1,IND.11.6_1,Vagra,Taluk
+GADM2_138,Gujarat,Bharuch,Valia,,IND.11.6.8_1,IND.11.6_1,Valia,Taluk
+GADM2_139,Gujarat,Bhavnagar,Bhavnagar,,IND.11.7.1_1,IND.11.7_1,Bhavnagar,Taluk
+GADM2_139,Gujarat,Bhavnagar,Gariyadhar,,IND.11.7.2_1,IND.11.7_1,Gariyadhar,Taluk
+GADM2_139,Gujarat,Bhavnagar,Ghogha,Ghoghamahal,IND.11.7.3_1,IND.11.7_1,Ghogha,Taluk
+GADM2_139,Gujarat,Bhavnagar,Mahuva,,IND.11.7.4_1,IND.11.7_1,Mahuva,Taluk
+GADM2_139,Gujarat,Bhavnagar,Palitana,,IND.11.7.10_1,IND.11.7_1,Palitana,Taluk
+GADM2_139,Gujarat,Bhavnagar,Sihor,,IND.11.7.11_1,IND.11.7_1,Sihor,Taluk
+GADM2_139,Gujarat,Bhavnagar,Talaja,,IND.11.7.12_1,IND.11.7_1,Talaja,Taluk
+GADM2_139,Gujarat,Bhavnagar,Umrala,,IND.11.7.13_1,IND.11.7_1,Umrala,Taluk
+GADM2_139,Gujarat,Bhavnagar,Valabhipur,Valabhipurmahal,IND.11.7.14_1,IND.11.7_1,Valabhipur,Taluk
+GADM2_140,Gujarat,Botad,Botad,,IND.11.8.1_1,IND.11.8_1,Botad,Taluk
+GADM2_140,Gujarat,Botad,Gadhada,,IND.11.8.2_1,IND.11.8_1,Gadhada,Taluk
+GADM2_141,Gujarat,Chhota Udaipur,Chhota Udaipur,,IND.11.9.1_1,IND.11.9_1,ChhotaUdaipur,Taluk
+GADM2_141,Gujarat,Chhota Udaipur,Jetpur Pavi,,IND.11.9.2_1,IND.11.9_1,JetpurPavi,Taluk
+GADM2_141,Gujarat,Chhota Udaipur,Naswadi,,IND.11.9.3_1,IND.11.9_1,Naswadi,Taluk
+GADM2_141,Gujarat,Chhota Udaipur,Sankheda,,IND.11.9.4_1,IND.11.9_1,Sankheda,Taluk
+GADM2_141,Gujarat,Chhota Udaipur,Tilakwada,,IND.11.9.5_1,IND.11.9_1,Tilakwada,Taluk
+GADM2_142,Gujarat,Dahod,Dahod,,IND.11.10.1_1,IND.11.10_1,Dahod,Taluk
+GADM2_142,Gujarat,Dahod,Devgadh Bariya,,IND.11.10.2_1,IND.11.10_1,DevgadhBariya,Taluk
+GADM2_142,Gujarat,Dahod,Jhalod,,IND.11.10.3_1,IND.11.10_1,Jhalod,Taluk
+GADM2_142,Gujarat,Dahod,Limkheda,,IND.11.10.4_1,IND.11.10_1,Limkheda,Taluk
+GADM2_143,Gujarat,Devbhumi Dwarka,Bhanvad,,IND.11.11.1_1,IND.11.11_1,Bhanvad,Taluk
+GADM2_143,Gujarat,Devbhumi Dwarka,Dwarka,Okhamandal,IND.11.11.2_1,IND.11.11_1,Dwarka,Taluk
+GADM2_143,Gujarat,Devbhumi Dwarka,Kalyanpur,,IND.11.11.3_1,IND.11.11_1,Kalyanpur,Taluk
+GADM2_143,Gujarat,Devbhumi Dwarka,Khambhaliya,,IND.11.11.4_1,IND.11.11_1,Khambhaliya,Taluk
+GADM2_144,Gujarat,Gandhinagar,Dahegam,,IND.11.12.1_1,IND.11.12_1,Dahegam,Taluk
+GADM2_144,Gujarat,Gandhinagar,Gandhinagar,,IND.11.12.2_1,IND.11.12_1,Gandhinagar,Taluk
+GADM2_144,Gujarat,Gandhinagar,Kalol,,IND.11.12.3_1,IND.11.12_1,Kalol,Taluk
+GADM2_145,Gujarat,Gir Somnath,Kodinar,,IND.11.13.1_1,IND.11.13_1,Kodinar,Taluk
+GADM2_145,Gujarat,Gir Somnath,Talala,,IND.11.13.2_1,IND.11.13_1,Talala,Taluk
+GADM2_145,Gujarat,Gir Somnath,Veraval,,IND.11.13.3_1,IND.11.13_1,Veraval,Taluk
+GADM2_146,Gujarat,Jamnagar,Dhrol,,IND.11.14.1_1,IND.11.14_1,Dhrol,Taluk
+GADM2_146,Gujarat,Jamnagar,Jam Jodhpur,,IND.11.14.2_1,IND.11.14_1,JamJodhpur,Taluk
+GADM2_146,Gujarat,Jamnagar,Jamnagar,,IND.11.14.3_1,IND.11.14_1,Jamnagar,Taluk
+GADM2_146,Gujarat,Jamnagar,Jodiya,,IND.11.14.4_1,IND.11.14_1,Jodiya,Taluk
+GADM2_146,Gujarat,Jamnagar,Kalavad,,IND.11.14.5_1,IND.11.14_1,Kalavad,Taluk
+GADM2_146,Gujarat,Jamnagar,Lalpur,,IND.11.14.6_1,IND.11.14_1,Lalpur,Taluk
+GADM2_147,Gujarat,Junagadh,Bhesan,Bhesanmahal,IND.11.15.1_1,IND.11.15_1,Bhesan,Taluk
+GADM2_147,Gujarat,Junagadh,Junagadh,,IND.11.15.2_1,IND.11.15_1,Junagadh,Taluk
+GADM2_147,Gujarat,Junagadh,Keshod,,IND.11.15.3_1,IND.11.15_1,Keshod,Taluk
+GADM2_147,Gujarat,Junagadh,Maliya,Maliyahatina,IND.11.15.4_1,IND.11.15_1,Maliya,Taluk
+GADM2_147,Gujarat,Junagadh,Manavadar,,IND.11.15.5_1,IND.11.15_1,Manavadar,Taluk
+GADM2_147,Gujarat,Junagadh,Mangrol,,IND.11.15.6_1,IND.11.15_1,Mangrol,Taluk
+GADM2_147,Gujarat,Junagadh,Mendarda,Mendardamahal,IND.11.15.7_1,IND.11.15_1,Mendarda,Taluk
+GADM2_147,Gujarat,Junagadh,Una,,IND.11.15.10_1,IND.11.15_1,Una,Taluk
+GADM2_147,Gujarat,Junagadh,Vanthli,,IND.11.15.11_1,IND.11.15_1,Vanthli,Taluk
+GADM2_147,Gujarat,Junagadh,Visavadar,,IND.11.15.12_1,IND.11.15_1,Visavadar,Taluk
+GADM2_148,Gujarat,Kachchh,Anjar,,IND.11.16.1_1,IND.11.16_1,Anjar,Taluk
+GADM2_148,Gujarat,Kachchh,Bhachau,,IND.11.16.2_1,IND.11.16_1,Bhachau,Taluk
+GADM2_148,Gujarat,Kachchh,Bhuj,,IND.11.16.3_1,IND.11.16_1,Bhuj,Taluk
+GADM2_148,Gujarat,Kachchh,Lakhpat,,IND.11.16.4_1,IND.11.16_1,Lakhpat,Taluk
+GADM2_148,Gujarat,Kachchh,Mandvi,,IND.11.16.5_1,IND.11.16_1,Mandvi,Taluk
+GADM2_148,Gujarat,Kachchh,Mundra,,IND.11.16.6_1,IND.11.16_1,Mundra,Taluk
+GADM2_148,Gujarat,Kachchh,Nakhtarana,,IND.11.16.11_1,IND.11.16_1,Nakhtarana,Taluk
+GADM2_148,Gujarat,Kachchh,Naliya,Abdasa,IND.11.16.12_1,IND.11.16_1,Naliya,Taluk
+GADM2_148,Gujarat,Kachchh,Rapar,,IND.11.16.13_1,IND.11.16_1,Rapar,Taluk
+GADM2_149,Gujarat,Kheda,Kapadvanj,,IND.11.17.1_1,IND.11.17_1,Kapadvanj,Taluk
+GADM2_149,Gujarat,Kheda,Mahemdavad,,IND.11.17.2_1,IND.11.17_1,Mahemdavad,Taluk
+GADM2_149,Gujarat,Kheda,Matar,,IND.11.17.3_1,IND.11.17_1,Matar,Taluk
+GADM2_149,Gujarat,Kheda,Nadiad,,IND.11.17.4_1,IND.11.17_1,Nadiad,Taluk
+GADM2_149,Gujarat,Kheda,Thasra,,IND.11.17.5_1,IND.11.17_1,Thasra,Taluk
+GADM2_149,Gujarat,Kheda,Vadasinor,,IND.11.17.6_1,IND.11.17_1,Vadasinor,Taluk
+GADM2_150,Gujarat,Mahesana,Chanasma,,IND.11.18.1_1,IND.11.18_1,Chanasma,Taluk
+GADM2_150,Gujarat,Mahesana,Kadi,,IND.11.18.2_1,IND.11.18_1,Kadi,Taluk
+GADM2_150,Gujarat,Mahesana,Kheralu,,IND.11.18.3_1,IND.11.18_1,Kheralu,Taluk
+GADM2_150,Gujarat,Mahesana,Mahesana,,IND.11.18.4_1,IND.11.18_1,Mahesana,Taluk
+GADM2_150,Gujarat,Mahesana,Vijapur,,IND.11.18.5_1,IND.11.18_1,Vijapur,Taluk
+GADM2_150,Gujarat,Mahesana,Visnagar,,IND.11.18.6_1,IND.11.18_1,Visnagar,Taluk
+GADM2_151,Gujarat,Mahisagar,Lunavada,,IND.11.19.1_1,IND.11.19_1,Lunavada,Taluk
+GADM2_151,Gujarat,Mahisagar,Santrampur,,IND.11.19.2_1,IND.11.19_1,Santrampur,Taluk
+GADM2_152,Gujarat,Morbi,Halvad,,IND.11.20.1_1,IND.11.20_1,Halvad,Taluk
+GADM2_152,Gujarat,Morbi,Maliya Miyana,,IND.11.20.2_1,IND.11.20_1,MaliyaMiyana,Taluk
+GADM2_152,Gujarat,Morbi,Morbi,,IND.11.20.3_1,IND.11.20_1,Morbi,Taluk
+GADM2_152,Gujarat,Morbi,Wankaner,,IND.11.20.4_1,IND.11.20_1,Wankaner,Taluk
+GADM2_153,Gujarat,Narmada,Dediapada,,IND.11.21.1_1,IND.11.21_1,Dediapada,Taluk
+GADM2_153,Gujarat,Narmada,Rajpipla,,IND.11.21.2_1,IND.11.21_1,Rajpipla,Taluk
+GADM2_153,Gujarat,Narmada,Sagbara,,IND.11.21.3_1,IND.11.21_1,Sagbara,Taluk
+GADM2_154,Gujarat,Navsari,Chikhli,,IND.11.22.1_1,IND.11.22_1,Chikhli,Taluk
+GADM2_154,Gujarat,Navsari,Gandevi,,IND.11.22.2_1,IND.11.22_1,Gandevi,Taluk
+GADM2_154,Gujarat,Navsari,Navsari,,IND.11.22.3_1,IND.11.22_1,Navsari,Taluk
+GADM2_154,Gujarat,Navsari,Vansada,,IND.11.22.4_1,IND.11.22_1,Vansada,Taluk
+GADM2_155,Gujarat,Panch Mahals,Godhra,,IND.11.23.1_1,IND.11.23_1,Godhra,Taluk
+GADM2_155,Gujarat,Panch Mahals,Halol,,IND.11.23.2_1,IND.11.23_1,Halol,Taluk
+GADM2_155,Gujarat,Panch Mahals,Jambughoda,,IND.11.23.3_1,IND.11.23_1,Jambughoda,Taluk
+GADM2_155,Gujarat,Panch Mahals,Kalol,,IND.11.23.4_1,IND.11.23_1,Kalol,Taluk
+GADM2_155,Gujarat,Panch Mahals,Shehera,,IND.11.23.5_1,IND.11.23_1,Shehera,Taluk
+GADM2_156,Gujarat,Patan,Harij,,IND.11.24.1_1,IND.11.24_1,Harij,Taluk
+GADM2_156,Gujarat,Patan,Patan,,IND.11.24.4_1,IND.11.24_1,Patan,Taluk
+GADM2_156,Gujarat,Patan,Radhanpur,,IND.11.24.5_1,IND.11.24_1,Radhanpur,Taluk
+GADM2_156,Gujarat,Patan,Sami,,IND.11.24.6_1,IND.11.24_1,Sami,Taluk
+GADM2_156,Gujarat,Patan,Santalpur,,IND.11.24.7_1,IND.11.24_1,Santalpur,Taluk
+GADM2_156,Gujarat,Patan,Siddhapur,,IND.11.24.8_1,IND.11.24_1,Siddhapur,Taluk
+GADM2_157,Gujarat,Porbandar,Kutiyana,,IND.11.25.1_1,IND.11.25_1,Kutiyana,Taluk
+GADM2_157,Gujarat,Porbandar,Porbandar,,IND.11.25.2_1,IND.11.25_1,Porbandar,Taluk
+GADM2_157,Gujarat,Porbandar,Ranavav,,IND.11.25.3_1,IND.11.25_1,Ranavav,Taluk
+GADM2_158,Gujarat,Rajkot,Dhoraji,,IND.11.26.1_1,IND.11.26_1,Dhoraji,Taluk
+GADM2_158,Gujarat,Rajkot,Gondal,,IND.11.26.2_1,IND.11.26_1,Gondal,Taluk
+GADM2_158,Gujarat,Rajkot,Jam Kandorna,,IND.11.26.3_1,IND.11.26_1,JamKandorna,Taluk
+GADM2_158,Gujarat,Rajkot,Jasdan,,IND.11.26.4_1,IND.11.26_1,Jasdan,Taluk
+GADM2_158,Gujarat,Rajkot,Jetpur,,IND.11.26.5_1,IND.11.26_1,Jetpur,Taluk
+GADM2_158,Gujarat,Rajkot,Kotda Sangani,,IND.11.26.6_1,IND.11.26_1,KotdaSangani,Taluk
+GADM2_158,Gujarat,Rajkot,Lodhika Mahal,,IND.11.26.7_1,IND.11.26_1,LodhikaMahal,Taluk
+GADM2_158,Gujarat,Rajkot,Padadhari,,IND.11.26.10_1,IND.11.26_1,Padadhari,Taluk
+GADM2_158,Gujarat,Rajkot,Rajkot,,IND.11.26.11_1,IND.11.26_1,Rajkot,Taluk
+GADM2_158,Gujarat,Rajkot,Upleta,,IND.11.26.12_1,IND.11.26_1,Upleta,Taluk
+GADM2_159,Gujarat,Sabar Kantha,Himatnagar,,IND.11.27.1_1,IND.11.27_1,Himatnagar,Taluk
+GADM2_159,Gujarat,Sabar Kantha,Idar,,IND.11.27.2_1,IND.11.27_1,Idar,Taluk
+GADM2_159,Gujarat,Sabar Kantha,Khed Brahma,,IND.11.27.3_1,IND.11.27_1,KhedBrahma,Taluk
+GADM2_159,Gujarat,Sabar Kantha,Prantij,,IND.11.27.4_1,IND.11.27_1,Prantij,Taluk
+GADM2_159,Gujarat,Sabar Kantha,Vijayanagar,Vijayanagarmahal,IND.11.27.5_1,IND.11.27_1,Vijayanagar,Taluk
+GADM2_160,Gujarat,Surat,Bardoli,,IND.11.28.1_1,IND.11.28_1,Bardoli,Taluk
+GADM2_160,Gujarat,Surat,Chorasi,,IND.11.28.2_1,IND.11.28_1,Chorasi,Taluk
+GADM2_160,Gujarat,Surat,Kamrej,,IND.11.28.3_1,IND.11.28_1,Kamrej,Taluk
+GADM2_160,Gujarat,Surat,Mahuva,,IND.11.28.4_1,IND.11.28_1,Mahuva,Taluk
+GADM2_160,Gujarat,Surat,Mandvi,,IND.11.28.5_1,IND.11.28_1,Mandvi,Taluk
+GADM2_160,Gujarat,Surat,Mangrol,,IND.11.28.6_1,IND.11.28_1,Mangrol,Taluk
+GADM2_160,Gujarat,Surat,Olpad,,IND.11.28.13_1,IND.11.28_1,Olpad,Taluk
+GADM2_160,Gujarat,Surat,Palsana,,IND.11.28.14_1,IND.11.28_1,Palsana,Taluk
+GADM2_161,Gujarat,Surendranagar,Chotila,,IND.11.29.1_1,IND.11.29_1,Chotila,Taluk
+GADM2_161,Gujarat,Surendranagar,Dasada,,IND.11.29.2_1,IND.11.29_1,Dasada,Taluk
+GADM2_161,Gujarat,Surendranagar,Dhrangadhra,,IND.11.29.3_1,IND.11.29_1,Dhrangadhra,Taluk
+GADM2_161,Gujarat,Surendranagar,Lakhtar,,IND.11.29.4_1,IND.11.29_1,Lakhtar,Taluk
+GADM2_161,Gujarat,Surendranagar,Limbdi,,IND.11.29.5_1,IND.11.29_1,Limbdi,Taluk
+GADM2_161,Gujarat,Surendranagar,Muli,,IND.11.29.6_1,IND.11.29_1,Muli,Taluk
+GADM2_161,Gujarat,Surendranagar,Sayla,,IND.11.29.7_1,IND.11.29_1,Sayla,Taluk
+GADM2_161,Gujarat,Surendranagar,Wadhwan,,IND.11.29.8_1,IND.11.29_1,Wadhwan,Taluk
+GADM2_162,Gujarat,Tapi,Nijhar,,IND.11.30.1_1,IND.11.30_1,Nijhar,Taluk
+GADM2_162,Gujarat,Tapi,Songadh,,IND.11.30.2_1,IND.11.30_1,Songadh,Taluk
+GADM2_162,Gujarat,Tapi,Uchchhal,,IND.11.30.3_1,IND.11.30_1,Uchchhal,Taluk
+GADM2_162,Gujarat,Tapi,Valod,,IND.11.30.4_1,IND.11.30_1,Valod,Taluk
+GADM2_162,Gujarat,Tapi,Vyara,,IND.11.30.5_1,IND.11.30_1,Vyara,Taluk
+GADM2_163,Gujarat,The Dangs,Ahwa,Thedangs,IND.11.31.1_1,IND.11.31_1,Ahwa,Taluk
+GADM2_164,Gujarat,Vadodara,Dabhoi,,IND.11.32.1_1,IND.11.32_1,Dabhoi,Taluk
+GADM2_164,Gujarat,Vadodara,Karjan,,IND.11.32.2_1,IND.11.32_1,Karjan,Taluk
+GADM2_164,Gujarat,Vadodara,Padra,,IND.11.32.3_1,IND.11.32_1,Padra,Taluk
+GADM2_164,Gujarat,Vadodara,Savli,,IND.11.32.4_1,IND.11.32_1,Savli,Taluk
+GADM2_164,Gujarat,Vadodara,Sinor,,IND.11.32.5_1,IND.11.32_1,Sinor,Taluk
+GADM2_164,Gujarat,Vadodara,Vadodara,,IND.11.32.6_1,IND.11.32_1,Vadodara,Taluk
+GADM2_164,Gujarat,Vadodara,Waghoriya,,IND.11.32.7_1,IND.11.32_1,Waghoriya,Taluk
+GADM2_165,Gujarat,Valsad,Dharampur,,IND.11.33.1_1,IND.11.33_1,Dharampur,Taluk
+GADM2_165,Gujarat,Valsad,Pardi,,IND.11.33.2_1,IND.11.33_1,Pardi,Taluk
+GADM2_165,Gujarat,Valsad,Umargam,,IND.11.33.3_1,IND.11.33_1,Umargam,Taluk
+GADM2_165,Gujarat,Valsad,Valsad,,IND.11.33.4_1,IND.11.33_1,Valsad,Taluk
+GADM2_166,Haryana,Ambala,Ambala,,IND.12.1.1_1,IND.12.1_1,Ambala,Taluk
+GADM2_166,Haryana,Ambala,Narayangarh,,IND.12.1.2_1,IND.12.1_1,Narayangarh,Taluk
+GADM2_167,Haryana,Bhiwani,Bawani Khera,,IND.12.2.1_1,IND.12.2_1,BawaniKhera,Taluk
+GADM2_167,Haryana,Bhiwani,Bhiwani,,IND.12.2.2_1,IND.12.2_1,Bhiwani,Taluk
+GADM2_167,Haryana,Bhiwani,Dadri,,IND.12.2.3_1,IND.12.2_1,Dadri,Taluk
+GADM2_167,Haryana,Bhiwani,Loharu,,IND.12.2.4_1,IND.12.2_1,Loharu,Taluk
+GADM2_167,Haryana,Bhiwani,Siwani,,IND.12.2.5_1,IND.12.2_1,Siwani,Taluk
+GADM2_168,Haryana,Faridabad,Faridabad,Ballabgarh,IND.12.3.1_1,IND.12.3_1,Faridabad,Taluk
+GADM2_168,Haryana,Faridabad,Hathin,,IND.12.3.2_1,IND.12.3_1,Hathin,Taluk
+GADM2_169,Haryana,Fatehabad,Fatehabad,,IND.12.4.1_1,IND.12.4_1,Fatehabad,Taluk
+GADM2_169,Haryana,Fatehabad,Ratia,,IND.12.4.2_1,IND.12.4_1,Ratia,Taluk
+GADM2_169,Haryana,Fatehabad,Tohana,,IND.12.4.3_1,IND.12.4_1,Tohana,Taluk
+GADM2_170,Haryana,Gurgaon,Gurgaon,,IND.12.5.1_1,IND.12.5_1,Gurgaon,Taluk
+GADM2_170,Haryana,Gurgaon,Pataudi,,IND.12.5.2_1,IND.12.5_1,Pataudi,Taluk
+GADM2_171,Haryana,Hisar,Hansi,,IND.12.6.1_1,IND.12.6_1,Hansi,Taluk
+GADM2_171,Haryana,Hisar,Hisar,,IND.12.6.2_1,IND.12.6_1,Hisar,Taluk
+GADM2_172,Haryana,Jhajjar,Bahadurgarh,,IND.12.7.1_1,IND.12.7_1,Bahadurgarh,Taluk
+GADM2_172,Haryana,Jhajjar,Jhajjar,,IND.12.7.2_1,IND.12.7_1,Jhajjar,Taluk
+GADM2_172,Haryana,Jhajjar,Kosli,,IND.12.7.3_1,IND.12.7_1,Kosli,Taluk
+GADM2_173,Haryana,Jind,Jind,,IND.12.8.1_1,IND.12.8_1,Jind,Taluk
+GADM2_173,Haryana,Jind,Narwana,,IND.12.8.2_1,IND.12.8_1,Narwana,Taluk
+GADM2_173,Haryana,Jind,Safidon,,IND.12.8.3_1,IND.12.8_1,Safidon,Taluk
+GADM2_174,Haryana,Kaithal,Gulha,,IND.12.9.1_1,IND.12.9_1,Gulha,Taluk
+GADM2_174,Haryana,Kaithal,Kaithal,,IND.12.9.2_1,IND.12.9_1,Kaithal,Taluk
+GADM2_175,Haryana,Karnal,Asandh,,IND.12.10.1_1,IND.12.10_1,Asandh,Taluk
+GADM2_175,Haryana,Karnal,Karnal,,IND.12.10.2_1,IND.12.10_1,Karnal,Taluk
+GADM2_176,Haryana,Kurukshetra,Pehowa,,IND.12.11.1_1,IND.12.11_1,Pehowa,Taluk
+GADM2_176,Haryana,Kurukshetra,Thanesar,,IND.12.11.2_1,IND.12.11_1,Thanesar,Taluk
+GADM2_177,Haryana,Mahendragarh,Mahendragarh,,IND.12.12.1_1,IND.12.12_1,Mahendragarh,Taluk
+GADM2_177,Haryana,Mahendragarh,Narnaul,,IND.12.12.2_1,IND.12.12_1,Narnaul,Taluk
+GADM2_178,Haryana,Mewat,Firozpur Jhirka,,IND.12.13.1_1,IND.12.13_1,FirozpurJhirka,Taluk
+GADM2_178,Haryana,Mewat,Nuh,,IND.12.13.2_1,IND.12.13_1,Nuh,Taluk
+GADM2_179,Haryana,Palwal,Palwal,,IND.12.14.1_1,IND.12.14_1,Palwal,Taluk
+GADM2_180,Haryana,Panchkula,Kalka,,IND.12.15.1_1,IND.12.15_1,Kalka,Taluk
+GADM2_181,Haryana,Panipat,Panipat,,IND.12.16.1_1,IND.12.16_1,Panipat,Taluk
+GADM2_182,Haryana,Rewari,Bawal,,IND.12.17.1_1,IND.12.17_1,Bawal,Taluk
+GADM2_182,Haryana,Rewari,Rewari,,IND.12.17.2_1,IND.12.17_1,Rewari,Taluk
+GADM2_183,Haryana,Rohtak,Maham,,IND.12.18.1_1,IND.12.18_1,Maham,Taluk
+GADM2_183,Haryana,Rohtak,Rohtak,,IND.12.18.2_1,IND.12.18_1,Rohtak,Taluk
+GADM2_184,Haryana,Sirsa,Dabwali,,IND.12.19.1_1,IND.12.19_1,Dabwali,Taluk
+GADM2_184,Haryana,Sirsa,Sirsa,,IND.12.19.2_1,IND.12.19_1,Sirsa,Taluk
+GADM2_185,Haryana,Sonipat,Ganaur,,IND.12.20.1_1,IND.12.20_1,Ganaur,Taluk
+GADM2_185,Haryana,Sonipat,Gohana,,IND.12.20.2_1,IND.12.20_1,Gohana,Taluk
+GADM2_185,Haryana,Sonipat,Sonipat,,IND.12.20.3_1,IND.12.20_1,Sonipat,Taluk
+GADM2_186,Haryana,Yamunanagar,Jagadhri,,IND.12.21.1_1,IND.12.21_1,Jagadhri,Taluk
+GADM2_187,Himachal Pradesh,Bilaspur,Bilaspur,,IND.13.1.1_1,IND.13.1_1,Bilaspur,Taluk
+GADM2_187,Himachal Pradesh,Bilaspur,Ghumarwin,,IND.13.1.2_1,IND.13.1_1,Ghumarwin,Taluk
+GADM2_188,Himachal Pradesh,Chamba,Brahmaur,,IND.13.2.1_1,IND.13.2_1,Brahmaur,Taluk
+GADM2_188,Himachal Pradesh,Chamba,Chamba,,IND.13.2.2_1,IND.13.2_1,Chamba,Taluk
+GADM2_188,Himachal Pradesh,Chamba,Chaurah,,IND.13.2.3_1,IND.13.2_1,Chaurah,Taluk
+GADM2_188,Himachal Pradesh,Chamba,Dalhousie,Bhattiyat,IND.13.2.4_1,IND.13.2_1,Dalhousie,Taluk
+GADM2_188,Himachal Pradesh,Chamba,Pangi,,IND.13.2.5_1,IND.13.2_1,Pangi,Taluk
+GADM2_188,Himachal Pradesh,Chamba,Saluni,,IND.13.2.6_1,IND.13.2_1,Saluni,Taluk
+GADM2_189,Himachal Pradesh,Hamirpur,Barsar,,IND.13.3.1_1,IND.13.3_1,Barsar,Taluk
+GADM2_189,Himachal Pradesh,Hamirpur,Bhoranj,,IND.13.3.2_1,IND.13.3_1,Bhoranj,Taluk
+GADM2_189,Himachal Pradesh,Hamirpur,Hamirpur,,IND.13.3.3_1,IND.13.3_1,Hamirpur,Taluk
+GADM2_189,Himachal Pradesh,Hamirpur,Nadaun,,IND.13.3.4_1,IND.13.3_1,Nadaun,Taluk
+GADM2_190,Himachal Pradesh,Kangra,Baijnath,,IND.13.4.1_1,IND.13.4_1,Baijnath,Taluk
+GADM2_190,Himachal Pradesh,Kangra,Baroh,,IND.13.4.2_1,IND.13.4_1,Baroh,Taluk
+GADM2_190,Himachal Pradesh,Kangra,Dera Gopipur,,IND.13.4.3_1,IND.13.4_1,DeraGopipur,Taluk
+GADM2_190,Himachal Pradesh,Kangra,Dharmshala,,IND.13.4.4_1,IND.13.4_1,Dharmshala,Taluk
+GADM2_190,Himachal Pradesh,Kangra,Indora,,IND.13.4.5_1,IND.13.4_1,Indora,Taluk
+GADM2_190,Himachal Pradesh,Kangra,Jaisinghpur,,IND.13.4.6_1,IND.13.4_1,Jaisinghpur,Taluk
+GADM2_190,Himachal Pradesh,Kangra,Jawali,,IND.13.4.7_1,IND.13.4_1,Jawali,Taluk
+GADM2_190,Himachal Pradesh,Kangra,Kangra,,IND.13.4.8_1,IND.13.4_1,Kangra,Taluk
+GADM2_190,Himachal Pradesh,Kangra,Nurpur,,IND.13.4.10_1,IND.13.4_1,Nurpur,Taluk
+GADM2_190,Himachal Pradesh,Kangra,Palampur,,IND.13.4.11_1,IND.13.4_1,Palampur,Taluk
+GADM2_191,Himachal Pradesh,Kinnaur,Kalpa,,IND.13.5.1_1,IND.13.5_1,Kalpa,Taluk
+GADM2_191,Himachal Pradesh,Kinnaur,Morang,,IND.13.5.2_1; Z09.13.5.2_1,IND.13.5_1; Z09.13.5_1,Morang,Taluk
+GADM2_191,Himachal Pradesh,Kinnaur,Nichar,,IND.13.5.4_1,IND.13.5_1,Nichar,Taluk
+GADM2_191,Himachal Pradesh,Kinnaur,Puh,,IND.13.5.5_1,IND.13.5_1,Puh,Taluk
+GADM2_191,Himachal Pradesh,Kinnaur,Sangla,,IND.13.5.6_1; Z09.13.5.6_1,IND.13.5_1; Z09.13.5_1,Sangla,Taluk
+GADM2_192,Himachal Pradesh,Kullu,Ani,,IND.13.6.1_1,IND.13.6_1,Ani,Taluk
+GADM2_192,Himachal Pradesh,Kullu,Banjar,,IND.13.6.2_1,IND.13.6_1,Banjar,Taluk
+GADM2_192,Himachal Pradesh,Kullu,Kullu,,IND.13.6.3_1,IND.13.6_1,Kullu,Taluk
+GADM2_192,Himachal Pradesh,Kullu,Nermand,,IND.13.6.4_1,IND.13.6_1,Nermand,Taluk
+GADM2_193,Himachal Pradesh,Lahul & Spiti,Kyelang,Lahul,IND.13.7.1_1,IND.13.7_1,Kyelang,Taluk
+GADM2_193,Himachal Pradesh,Lahul & Spiti,Spiti,,IND.13.7.2_1; Z04.13.7.2_1,IND.13.7_1; Z04.13.7_1,Spiti,Taluk
+GADM2_194,Himachal Pradesh,Mandi,Chachyot,,IND.13.8.1_1,IND.13.8_1,Chachyot,Taluk
+GADM2_194,Himachal Pradesh,Mandi,Jogindarnagar,,IND.13.8.2_1,IND.13.8_1,Jogindarnagar,Taluk
+GADM2_194,Himachal Pradesh,Mandi,Karsog,,IND.13.8.3_1,IND.13.8_1,Karsog,Taluk
+GADM2_194,Himachal Pradesh,Mandi,Mandi,,IND.13.8.4_1,IND.13.8_1,Mandi,Taluk
+GADM2_194,Himachal Pradesh,Mandi,Sarkaghat,,IND.13.8.5_1,IND.13.8_1,Sarkaghat,Taluk
+GADM2_194,Himachal Pradesh,Mandi,Sundarnagar,Sundarnagar,IND.13.8.6_1,IND.13.8_1,Sundarnagar,Taluk
+GADM2_194,Himachal Pradesh,Mandi,Thunag,,IND.13.8.7_1,IND.13.8_1,Thunag,Taluk
+GADM2_195,Himachal Pradesh,Shimla,Chaupal,,IND.13.9.1_1,IND.13.9_1,Chaupal,Taluk
+GADM2_195,Himachal Pradesh,Shimla,Jubbal,,IND.13.9.2_1,IND.13.9_1,Jubbal,Taluk
+GADM2_195,Himachal Pradesh,Shimla,Kotkhai,,IND.13.9.3_1,IND.13.9_1,Kotkhai,Taluk
+GADM2_195,Himachal Pradesh,Shimla,Kumharsain,,IND.13.9.4_1,IND.13.9_1,Kumharsain,Taluk
+GADM2_195,Himachal Pradesh,Shimla,Rampur,,IND.13.9.7_1,IND.13.9_1,Rampur,Taluk
+GADM2_195,Himachal Pradesh,Shimla,Rohru,,IND.13.9.8_1,IND.13.9_1,Rohru,Taluk
+GADM2_195,Himachal Pradesh,Shimla,Shimla,Shimlaurban,IND.13.9.9_1,IND.13.9_1,Shimla,Taluk
+GADM2_195,Himachal Pradesh,Shimla,Suni,,IND.13.9.10_1,IND.13.9_1,Suni,Taluk
+GADM2_195,Himachal Pradesh,Shimla,Theog,,IND.13.9.11_1,IND.13.9_1,Theog,Taluk
+GADM2_196,Himachal Pradesh,Sirmaur,Nahan,,IND.13.10.1_1,IND.13.10_1,Nahan,Taluk
+GADM2_196,Himachal Pradesh,Sirmaur,Pachhad,,IND.13.10.2_1,IND.13.10_1,Pachhad,Taluk
+GADM2_196,Himachal Pradesh,Sirmaur,Paonta,,IND.13.10.3_1,IND.13.10_1,Paonta,Taluk
+GADM2_196,Himachal Pradesh,Sirmaur,Rajgarh,,IND.13.10.4_1,IND.13.10_1,Rajgarh,Taluk
+GADM2_196,Himachal Pradesh,Sirmaur,Renuka,,IND.13.10.5_1,IND.13.10_1,Renuka,Taluk
+GADM2_196,Himachal Pradesh,Sirmaur,Shilla,,IND.13.10.6_1,IND.13.10_1,Shilla,Taluk
+GADM2_197,Himachal Pradesh,Solan,Arki,,IND.13.11.1_1,IND.13.11_1,Arki,Taluk
+GADM2_197,Himachal Pradesh,Solan,Kandaghat,,IND.13.11.2_1,IND.13.11_1,Kandaghat,Taluk
+GADM2_197,Himachal Pradesh,Solan,Kasauli,,IND.13.11.3_1,IND.13.11_1,Kasauli,Taluk
+GADM2_197,Himachal Pradesh,Solan,Nalagarh,,IND.13.11.4_1,IND.13.11_1,Nalagarh,Taluk
+GADM2_197,Himachal Pradesh,Solan,Solan,,IND.13.11.5_1,IND.13.11_1,Solan,Taluk
+GADM2_198,Himachal Pradesh,Una,Amb,,IND.13.12.1_1,IND.13.12_1,Amb,Taluk
+GADM2_198,Himachal Pradesh,Una,Una,,IND.13.12.2_1,IND.13.12_1,Una,Taluk
+GADM2_221,Jharkhand,Bokaro,Bermo,,IND.15.1.1_1,IND.15.1_1,Bermo,Taluk
+GADM2_222,Jharkhand,Chatra,Chatra,,IND.15.2.1_1,IND.15.2_1,Chatra,Taluk
+GADM2_223,Jharkhand,Deoghar,Devghar,,IND.15.3.1_1,IND.15.3_1,Devghar,Taluk
+GADM2_224,Jharkhand,Dhanbad,Baghmara,,IND.15.4.1_1,IND.15.4_1,Baghmara,Taluk
+GADM2_224,Jharkhand,Dhanbad,Dhanbad,,IND.15.4.2_1,IND.15.4_1,Dhanbad,Taluk
+GADM2_225,Jharkhand,Dumka,Dumka,,IND.15.5.1_1,IND.15.5_1,Dumka,Taluk
+GADM2_226,Jharkhand,Garhwa,Garhwa,,IND.15.6.1_1,IND.15.6_1,Garhwa,Taluk
+GADM2_227,Jharkhand,Giridih,Giridih,,IND.15.7.1_1,IND.15.7_1,Giridih,Taluk
+GADM2_228,Jharkhand,Godda,Godda,,IND.15.8.1_1,IND.15.8_1,Godda,Taluk
+GADM2_229,Jharkhand,Gumla,Gumla,,IND.15.9.1_1,IND.15.9_1,Gumla,Taluk
+GADM2_230,Jharkhand,Hazaribagh,Hazaribag,,IND.15.10.1_1,IND.15.10_1,Hazaribag,Taluk
+GADM2_231,Jharkhand,Jamtara,Jamtara,,IND.15.11.1_1,IND.15.11_1,Jamtara,Taluk
+GADM2_232,Jharkhand,Khunti,Khunti,,IND.15.12.1_1,IND.15.12_1,Khunti,Taluk
+GADM2_233,Jharkhand,Kodarma,Kodarma,,IND.15.13.1_1,IND.15.13_1,Kodarma,Taluk
+GADM2_234,Jharkhand,Latehar,Latehar,,IND.15.14.1_1,IND.15.14_1,Latehar,Taluk
+GADM2_235,Jharkhand,Lohardaga,Lohardaga,,IND.15.15.1_1,IND.15.15_1,Lohardaga,Taluk
+GADM2_236,Jharkhand,Pakur,Pakaur,,IND.15.16.1_1,IND.15.16_1,Pakaur,Taluk
+GADM2_237,Jharkhand,Palamu,Daltenganj,,IND.15.17.1_1,IND.15.17_1,Daltenganj,Taluk
+GADM2_238,Jharkhand,Pashchimi Singhbhum,Chaibasa,,IND.15.18.1_1,IND.15.18_1,Chaibasa,Taluk
+GADM2_238,Jharkhand,Pashchimi Singhbhum,Chakradharpur,,IND.15.18.2_1,IND.15.18_1,Chakradharpur,Taluk
+GADM2_239,Jharkhand,Purbi Singhbhum,Jamshedpur,Dhalbhum,IND.15.19.1_1,IND.15.19_1,Jamshedpur,Taluk
+GADM2_240,Jharkhand,Ramgarh,Hazaribag,,IND.15.20.1_1,IND.15.20_1,Hazaribag,Taluk
+GADM2_241,Jharkhand,Ranchi,Khunti,,IND.15.21.1_1,IND.15.21_1,Khunti,Taluk
+GADM2_241,Jharkhand,Ranchi,Ranchi,,IND.15.21.2_1,IND.15.21_1,Ranchi,Taluk
+GADM2_242,Jharkhand,Sahibganj,Sahibganj,Rajmahal,IND.15.22.1_1,IND.15.22_1,Sahibganj,Taluk
+GADM2_243,Jharkhand,Saraikela-kharsawan,Saraikela,Saraikelakharsawan,IND.15.23.1_1,IND.15.23_1,Saraikela,Taluk
+GADM2_244,Jharkhand,Simdega,Simdega,,IND.15.24.1_1,IND.15.24_1,Simdega,Taluk
+GADM2_245,Karnataka,Bagalkot,Badami,,IND.16.1.1_1,IND.16.1_1,Badami,Taluk
+GADM2_245,Karnataka,Bagalkot,Bagalkot,,IND.16.1.2_1,IND.16.1_1,Bagalkot,Taluk
+GADM2_245,Karnataka,Bagalkot,Bilgi,,IND.16.1.3_1,IND.16.1_1,Bilgi,Taluk
+GADM2_245,Karnataka,Bagalkot,Hungund,,IND.16.1.4_1,IND.16.1_1,Hungund,Taluk
+GADM2_245,Karnataka,Bagalkot,Jamkhandi,,IND.16.1.5_1,IND.16.1_1,Jamkhandi,Taluk
+GADM2_245,Karnataka,Bagalkot,Mudhol,,IND.16.1.6_1,IND.16.1_1,Mudhol,Taluk
+GADM2_246,Karnataka,Bangalore,Anekal,,IND.16.3.1_1,IND.16.3_1,Anekal,Taluk
+GADM2_246,Karnataka,Bangalore,Bangalore,Bangalorenorth,IND.16.3.2_1,IND.16.3_1,Bangalore,Taluk
+GADM2_247,Karnataka,Bangalore Rural,Devanhalli,,IND.16.2.1_1,IND.16.2_1,Devanhalli,Taluk
+GADM2_247,Karnataka,Bangalore Rural,Dod Ballapur,,IND.16.2.2_1,IND.16.2_1,DodBallapur,Taluk
+GADM2_247,Karnataka,Bangalore Rural,Hoskote,,IND.16.2.3_1,IND.16.2_1,Hoskote,Taluk
+GADM2_247,Karnataka,Bangalore Rural,Nelamangala,,IND.16.2.4_1,IND.16.2_1,Nelamangala,Taluk
+GADM2_248,Karnataka,Belgaum,Athni,,IND.16.4.1_1,IND.16.4_1,Athni,Taluk
+GADM2_248,Karnataka,Belgaum,Bail Hongal,Sampgaon,IND.16.4.2_1,IND.16.4_1,BailHongal,Taluk
+GADM2_248,Karnataka,Belgaum,Belgaum,,IND.16.4.3_1,IND.16.4_1,Belgaum,Taluk
+GADM2_248,Karnataka,Belgaum,Chikodi,,IND.16.4.4_1,IND.16.4_1,Chikodi,Taluk
+GADM2_248,Karnataka,Belgaum,Gokak,,IND.16.4.5_1,IND.16.4_1,Gokak,Taluk
+GADM2_248,Karnataka,Belgaum,Hukeri,,IND.16.4.6_1,IND.16.4_1,Hukeri,Taluk
+GADM2_248,Karnataka,Belgaum,Khanapur,,IND.16.4.7_1,IND.16.4_1,Khanapur,Taluk
+GADM2_248,Karnataka,Belgaum,Ramdurg,,IND.16.4.8_1,IND.16.4_1,Ramdurg,Taluk
+GADM2_248,Karnataka,Belgaum,Raybag,,IND.16.4.9_1,IND.16.4_1,Raybag,Taluk
+GADM2_248,Karnataka,Belgaum,Saundatti,Parasgad,IND.16.4.10_1,IND.16.4_1,Saundatti,Taluk
+GADM2_249,Karnataka,Bellary,Bellary,,IND.16.5.1_1,IND.16.5_1,Bellary,Taluk
+GADM2_249,Karnataka,Bellary,Hagaribommanahalli,,IND.16.5.2_1,IND.16.5_1,Hagaribommanahalli,Taluk
+GADM2_249,Karnataka,Bellary,Hospet,,IND.16.5.3_1,IND.16.5_1,Hospet,Taluk
+GADM2_249,Karnataka,Bellary,Huvvinahadagalli,,IND.16.5.4_1,IND.16.5_1,Huvvinahadagalli,Taluk
+GADM2_249,Karnataka,Bellary,Kudligi,,IND.16.5.5_1,IND.16.5_1,Kudligi,Taluk
+GADM2_249,Karnataka,Bellary,Sandur,,IND.16.5.6_1,IND.16.5_1,Sandur,Taluk
+GADM2_249,Karnataka,Bellary,Siruguppa,,IND.16.5.7_1,IND.16.5_1,Siruguppa,Taluk
+GADM2_250,Karnataka,Bidar,Aurad,,IND.16.6.1_1,IND.16.6_1,Aurad,Taluk
+GADM2_250,Karnataka,Bidar,Basavakalyan,,IND.16.6.2_1,IND.16.6_1,Basavakalyan,Taluk
+GADM2_250,Karnataka,Bidar,Bhalki,,IND.16.6.3_1,IND.16.6_1,Bhalki,Taluk
+GADM2_250,Karnataka,Bidar,Bidar,,IND.16.6.4_1,IND.16.6_1,Bidar,Taluk
+GADM2_250,Karnataka,Bidar,Homnabad,,IND.16.6.5_1,IND.16.6_1,Homnabad,Taluk
+GADM2_251,Karnataka,Bijapur,Basavana Bagevadi,,IND.16.7.1_1,IND.16.7_1,BasavanaBagevadi,Taluk
+GADM2_251,Karnataka,Bijapur,Bijapur,,IND.16.7.2_1,IND.16.7_1,Bijapur,Taluk
+GADM2_251,Karnataka,Bijapur,Indi,,IND.16.7.3_1,IND.16.7_1,Indi,Taluk
+GADM2_251,Karnataka,Bijapur,Muddebihal,,IND.16.7.4_1,IND.16.7_1,Muddebihal,Taluk
+GADM2_251,Karnataka,Bijapur,Sindgi,,IND.16.7.5_1,IND.16.7_1,Sindgi,Taluk
+GADM2_252,Karnataka,Chamrajnagar,Chamrajnagar,,IND.16.8.1_1,IND.16.8_1,Chamrajnagar,Taluk
+GADM2_252,Karnataka,Chamrajnagar,Gundlupet,,IND.16.8.2_1,IND.16.8_1,Gundlupet,Taluk
+GADM2_252,Karnataka,Chamrajnagar,Kollegal,,IND.16.8.3_1,IND.16.8_1,Kollegal,Taluk
+GADM2_252,Karnataka,Chamrajnagar,Yelandur,,IND.16.8.4_1,IND.16.8_1,Yelandur,Taluk
+GADM2_253,Karnataka,Chikballapura,Bagepalli,,IND.16.9.1_1,IND.16.9_1,Bagepalli,Taluk
+GADM2_253,Karnataka,Chikballapura,Chik Ballapur,,IND.16.9.2_1,IND.16.9_1,ChikBallapur,Taluk
+GADM2_253,Karnataka,Chikballapura,Chintamani,,IND.16.9.3_1,IND.16.9_1,Chintamani,Taluk
+GADM2_253,Karnataka,Chikballapura,Gauribidanur,,IND.16.9.4_1,IND.16.9_1,Gauribidanur,Taluk
+GADM2_253,Karnataka,Chikballapura,Gudibanda,,IND.16.9.5_1,IND.16.9_1,Gudibanda,Taluk
+GADM2_253,Karnataka,Chikballapura,Sidlaghatta,,IND.16.9.6_1,IND.16.9_1,Sidlaghatta,Taluk
+GADM2_254,Karnataka,Chikmagalur,Chikmagalur,,IND.16.10.1_1,IND.16.10_1,Chikmagalur,Taluk
+GADM2_254,Karnataka,Chikmagalur,Kadur,,IND.16.10.2_1,IND.16.10_1,Kadur,Taluk
+GADM2_254,Karnataka,Chikmagalur,Koppa,,IND.16.10.3_1,IND.16.10_1,Koppa,Taluk
+GADM2_254,Karnataka,Chikmagalur,Mudigere,,IND.16.10.4_1,IND.16.10_1,Mudigere,Taluk
+GADM2_254,Karnataka,Chikmagalur,Narasimharajapura,,IND.16.10.5_1,IND.16.10_1,Narasimharajapura,Taluk
+GADM2_254,Karnataka,Chikmagalur,Sringeri,,IND.16.10.6_1,IND.16.10_1,Sringeri,Taluk
+GADM2_254,Karnataka,Chikmagalur,Tarikere,,IND.16.10.7_1,IND.16.10_1,Tarikere,Taluk
+GADM2_255,Karnataka,Chitradurga,Challakere,,IND.16.11.1_1,IND.16.11_1,Challakere,Taluk
+GADM2_255,Karnataka,Chitradurga,Chitradurga,,IND.16.11.2_1,IND.16.11_1,Chitradurga,Taluk
+GADM2_255,Karnataka,Chitradurga,Hiriyur,,IND.16.11.3_1,IND.16.11_1,Hiriyur,Taluk
+GADM2_255,Karnataka,Chitradurga,Holalkere,,IND.16.11.4_1,IND.16.11_1,Holalkere,Taluk
+GADM2_255,Karnataka,Chitradurga,Hosdurga,,IND.16.11.5_1,IND.16.11_1,Hosdurga,Taluk
+GADM2_255,Karnataka,Chitradurga,Molakalmuru,,IND.16.11.6_1,IND.16.11_1,Molakalmuru,Taluk
+GADM2_256,Karnataka,Dakshina Kannada,Bantval,,IND.16.12.1_1,IND.16.12_1,Bantval,Taluk
+GADM2_256,Karnataka,Dakshina Kannada,Beltangadi,,IND.16.12.2_1,IND.16.12_1,Beltangadi,Taluk
+GADM2_256,Karnataka,Dakshina Kannada,Mangalore,,IND.16.12.3_1,IND.16.12_1,Mangalore,Taluk
+GADM2_256,Karnataka,Dakshina Kannada,Puttur,,IND.16.12.4_1,IND.16.12_1,Puttur,Taluk
+GADM2_256,Karnataka,Dakshina Kannada,Sulya,,IND.16.12.5_1,IND.16.12_1,Sulya,Taluk
+GADM2_257,Karnataka,Davanagere,Bhadravati,,IND.16.13.1_1,IND.16.13_1,Bhadravati,Taluk
+GADM2_257,Karnataka,Davanagere,Channagiri,,IND.16.13.2_1,IND.16.13_1,Channagiri,Taluk
+GADM2_257,Karnataka,Davanagere,Davangere,,IND.16.13.3_1,IND.16.13_1,Davangere,Taluk
+GADM2_257,Karnataka,Davanagere,Harihar,,IND.16.13.4_1,IND.16.13_1,Harihar,Taluk
+GADM2_257,Karnataka,Davanagere,Harpanahalli,,IND.16.13.5_1,IND.16.13_1,Harpanahalli,Taluk
+GADM2_257,Karnataka,Davanagere,Honnali,,IND.16.13.6_1,IND.16.13_1,Honnali,Taluk
+GADM2_257,Karnataka,Davanagere,Jagalur,,IND.16.13.7_1,IND.16.13_1,Jagalur,Taluk
+GADM2_258,Karnataka,Dharwad,Dharwad,,IND.16.14.1_1,IND.16.14_1,Dharwad,Taluk
+GADM2_258,Karnataka,Dharwad,Hubli,,IND.16.14.2_1,IND.16.14_1,Hubli,Taluk
+GADM2_258,Karnataka,Dharwad,Kalghatgi,,IND.16.14.3_1,IND.16.14_1,Kalghatgi,Taluk
+GADM2_258,Karnataka,Dharwad,Kundgol,,IND.16.14.4_1,IND.16.14_1,Kundgol,Taluk
+GADM2_258,Karnataka,Dharwad,Navalgund,,IND.16.14.6_1,IND.16.14_1,Navalgund,Taluk
+GADM2_259,Karnataka,Gadag,Gadag,,IND.16.15.1_1,IND.16.15_1,Gadag,Taluk
+GADM2_259,Karnataka,Gadag,Mundargi,,IND.16.15.2_1,IND.16.15_1,Mundargi,Taluk
+GADM2_259,Karnataka,Gadag,Nargund,,IND.16.15.3_1,IND.16.15_1,Nargund,Taluk
+GADM2_259,Karnataka,Gadag,Ron,,IND.16.15.4_1,IND.16.15_1,Ron,Taluk
+GADM2_259,Karnataka,Gadag,Shirhatti,,IND.16.15.5_1,IND.16.15_1,Shirhatti,Taluk
+GADM2_260,Karnataka,Gulbarga,Afzalpur,,IND.16.16.1_1,IND.16.16_1,Afzalpur,Taluk
+GADM2_260,Karnataka,Gulbarga,Aland,,IND.16.16.2_1,IND.16.16_1,Aland,Taluk
+GADM2_260,Karnataka,Gulbarga,Chincholi,,IND.16.16.3_1,IND.16.16_1,Chincholi,Taluk
+GADM2_260,Karnataka,Gulbarga,Chitapur,,IND.16.16.4_1,IND.16.16_1,Chitapur,Taluk
+GADM2_260,Karnataka,Gulbarga,Gulbarga,,IND.16.16.5_1,IND.16.16_1,Gulbarga,Taluk
+GADM2_260,Karnataka,Gulbarga,Jevargi,,IND.16.16.6_1,IND.16.16_1,Jevargi,Taluk
+GADM2_260,Karnataka,Gulbarga,Seram,,IND.16.16.7_1,IND.16.16_1,Seram,Taluk
+GADM2_261,Karnataka,Hassan,Alur,,IND.16.17.1_1,IND.16.17_1,Alur,Taluk
+GADM2_261,Karnataka,Hassan,Arkalgud,,IND.16.17.2_1,IND.16.17_1,Arkalgud,Taluk
+GADM2_261,Karnataka,Hassan,Arsikere,,IND.16.17.3_1,IND.16.17_1,Arsikere,Taluk
+GADM2_261,Karnataka,Hassan,Belur,,IND.16.17.4_1,IND.16.17_1,Belur,Taluk
+GADM2_261,Karnataka,Hassan,Channarayapatna,,IND.16.17.5_1,IND.16.17_1,Channarayapatna,Taluk
+GADM2_261,Karnataka,Hassan,Hassan,,IND.16.17.6_1,IND.16.17_1,Hassan,Taluk
+GADM2_261,Karnataka,Hassan,Holenarsipur,,IND.16.17.7_1,IND.16.17_1,Holenarsipur,Taluk
+GADM2_261,Karnataka,Hassan,Sakleshpur,Manjarabad,IND.16.17.8_1,IND.16.17_1,Sakleshpur,Taluk
+GADM2_262,Karnataka,Haveri,Byadgi,,IND.16.18.1_1,IND.16.18_1,Byadgi,Taluk
+GADM2_262,Karnataka,Haveri,Hangal,,IND.16.18.2_1,IND.16.18_1,Hangal,Taluk
+GADM2_262,Karnataka,Haveri,Haveri,,IND.16.18.3_1,IND.16.18_1,Haveri,Taluk
+GADM2_262,Karnataka,Haveri,Hirekerur,,IND.16.18.4_1,IND.16.18_1,Hirekerur,Taluk
+GADM2_262,Karnataka,Haveri,Ranibennur,,IND.16.18.5_1,IND.16.18_1,Ranibennur,Taluk
+GADM2_262,Karnataka,Haveri,Savanur,,IND.16.18.6_1,IND.16.18_1,Savanur,Taluk
+GADM2_262,Karnataka,Haveri,Shiggaon,,IND.16.18.7_1,IND.16.18_1,Shiggaon,Taluk
+GADM2_263,Karnataka,Kodagu,Madikeri,,IND.16.19.1_1,IND.16.19_1,Madikeri,Taluk
+GADM2_263,Karnataka,Kodagu,Somvarpet,,IND.16.19.2_1,IND.16.19_1,Somvarpet,Taluk
+GADM2_263,Karnataka,Kodagu,Virarajendrapet,Virajpet,IND.16.19.3_1,IND.16.19_1,Virarajendrapet,Taluk
+GADM2_264,Karnataka,Kolar,Bangarapet,,IND.16.20.1_1,IND.16.20_1,Bangarapet,Taluk
+GADM2_264,Karnataka,Kolar,Kolar,,IND.16.20.2_1,IND.16.20_1,Kolar,Taluk
+GADM2_264,Karnataka,Kolar,Malur,,IND.16.20.3_1,IND.16.20_1,Malur,Taluk
+GADM2_264,Karnataka,Kolar,Mulbagal,,IND.16.20.4_1,IND.16.20_1,Mulbagal,Taluk
+GADM2_264,Karnataka,Kolar,Srinivaspur,Srintamani,IND.16.20.5_1,IND.16.20_1,Srinivaspur,Taluk
+GADM2_265,Karnataka,Koppal,Gangawati,,IND.16.21.1_1,IND.16.21_1,Gangawati,Taluk
+GADM2_265,Karnataka,Koppal,Koppal,,IND.16.21.2_1,IND.16.21_1,Koppal,Taluk
+GADM2_265,Karnataka,Koppal,Kushtagi,,IND.16.21.3_1,IND.16.21_1,Kushtagi,Taluk
+GADM2_265,Karnataka,Koppal,Yelbarga,,IND.16.21.4_1,IND.16.21_1,Yelbarga,Taluk
+GADM2_266,Karnataka,Mandya,Krishnarajpet,,IND.16.22.1_1,IND.16.22_1,Krishnarajpet,Taluk
+GADM2_266,Karnataka,Mandya,Maddur,,IND.16.22.2_1,IND.16.22_1,Maddur,Taluk
+GADM2_266,Karnataka,Mandya,Malavalli,,IND.16.22.3_1,IND.16.22_1,Malavalli,Taluk
+GADM2_266,Karnataka,Mandya,Mandya,,IND.16.22.4_1,IND.16.22_1,Mandya,Taluk
+GADM2_266,Karnataka,Mandya,Nagamangala,,IND.16.22.5_1,IND.16.22_1,Nagamangala,Taluk
+GADM2_266,Karnataka,Mandya,Pandavapura,,IND.16.22.6_1,IND.16.22_1,Pandavapura,Taluk
+GADM2_266,Karnataka,Mandya,Shrirangapattana,,IND.16.22.7_1,IND.16.22_1,Shrirangapattana,Taluk
+GADM2_267,Karnataka,Mysore,Heggadadevankote,,IND.16.23.1_1,IND.16.23_1,Heggadadevankote,Taluk
+GADM2_267,Karnataka,Mysore,Hunsur,,IND.16.23.2_1,IND.16.23_1,Hunsur,Taluk
+GADM2_267,Karnataka,Mysore,Krishnarajanagara,,IND.16.23.3_1,IND.16.23_1,Krishnarajanagara,Taluk
+GADM2_267,Karnataka,Mysore,Mysore,,IND.16.23.4_1,IND.16.23_1,Mysore,Taluk
+GADM2_267,Karnataka,Mysore,Nanjangud,,IND.16.23.5_1,IND.16.23_1,Nanjangud,Taluk
+GADM2_267,Karnataka,Mysore,Piriyapatna,,IND.16.23.6_1,IND.16.23_1,Piriyapatna,Taluk
+GADM2_267,Karnataka,Mysore,Tirumakudal Narsipur,,IND.16.23.7_1,IND.16.23_1,TirumakudalNarsipur,Taluk
+GADM2_268,Karnataka,Raichur,Deodrug,,IND.16.24.1_1,IND.16.24_1,Deodrug,Taluk
+GADM2_268,Karnataka,Raichur,Lingsugur,,IND.16.24.2_1,IND.16.24_1,Lingsugur,Taluk
+GADM2_268,Karnataka,Raichur,Manvi,,IND.16.24.3_1,IND.16.24_1,Manvi,Taluk
+GADM2_268,Karnataka,Raichur,Raichur,,IND.16.24.4_1,IND.16.24_1,Raichur,Taluk
+GADM2_268,Karnataka,Raichur,Sindhnur,,IND.16.24.5_1,IND.16.24_1,Sindhnur,Taluk
+GADM2_269,Karnataka,Ramanagara,Channapatna,,IND.16.25.1_1,IND.16.25_1,Channapatna,Taluk
+GADM2_269,Karnataka,Ramanagara,Kanakapura,,IND.16.25.2_1,IND.16.25_1,Kanakapura,Taluk
+GADM2_269,Karnataka,Ramanagara,Magadi,,IND.16.25.3_1,IND.16.25_1,Magadi,Taluk
+GADM2_269,Karnataka,Ramanagara,Ramanagaram,,IND.16.25.4_1,IND.16.25_1,Ramanagaram,Taluk
+GADM2_270,Karnataka,Shimoga,Hosanagara,,IND.16.26.1_1,IND.16.26_1,Hosanagara,Taluk
+GADM2_270,Karnataka,Shimoga,Sagar,,IND.16.26.2_1,IND.16.26_1,Sagar,Taluk
+GADM2_270,Karnataka,Shimoga,Shikarpur,,IND.16.26.3_1,IND.16.26_1,Shikarpur,Taluk
+GADM2_270,Karnataka,Shimoga,Shimoga,,IND.16.26.4_1,IND.16.26_1,Shimoga,Taluk
+GADM2_270,Karnataka,Shimoga,Sorab,,IND.16.26.5_1,IND.16.26_1,Sorab,Taluk
+GADM2_270,Karnataka,Shimoga,Tirthalli,Tirthahalli,IND.16.26.6_1,IND.16.26_1,Tirthalli,Taluk
+GADM2_271,Karnataka,Tumkur,Chiknayakanhalli,,IND.16.27.1_1,IND.16.27_1,Chiknayakanhalli,Taluk
+GADM2_271,Karnataka,Tumkur,Gubbi,,IND.16.27.2_1,IND.16.27_1,Gubbi,Taluk
+GADM2_271,Karnataka,Tumkur,Koratagere,,IND.16.27.3_1,IND.16.27_1,Koratagere,Taluk
+GADM2_271,Karnataka,Tumkur,Kunigal,,IND.16.27.4_1,IND.16.27_1,Kunigal,Taluk
+GADM2_271,Karnataka,Tumkur,Madhugiri,,IND.16.27.5_1,IND.16.27_1,Madhugiri,Taluk
+GADM2_271,Karnataka,Tumkur,Pavagada,,IND.16.27.6_1,IND.16.27_1,Pavagada,Taluk
+GADM2_271,Karnataka,Tumkur,Sira,,IND.16.27.7_1,IND.16.27_1,Sira,Taluk
+GADM2_271,Karnataka,Tumkur,Tiptur,,IND.16.27.8_1,IND.16.27_1,Tiptur,Taluk
+GADM2_271,Karnataka,Tumkur,Tumkur,,IND.16.27.9_1,IND.16.27_1,Tumkur,Taluk
+GADM2_271,Karnataka,Tumkur,Turuvekere,,IND.16.27.10_1,IND.16.27_1,Turuvekere,Taluk
+GADM2_272,Karnataka,Udupi,Karkal,,IND.16.28.1_1,IND.16.28_1,Karkal,Taluk
+GADM2_272,Karnataka,Udupi,Kundapura,,IND.16.28.2_1,IND.16.28_1,Kundapura,Taluk
+GADM2_272,Karnataka,Udupi,Udupi,,IND.16.28.3_1,IND.16.28_1,Udupi,Taluk
+GADM2_273,Karnataka,Uttara Kannada,Ankola,,IND.16.29.1_1,IND.16.29_1,Ankola,Taluk
+GADM2_273,Karnataka,Uttara Kannada,Bhatkal,,IND.16.29.2_1,IND.16.29_1,Bhatkal,Taluk
+GADM2_273,Karnataka,Uttara Kannada,Haliyal,,IND.16.29.3_1,IND.16.29_1,Haliyal,Taluk
+GADM2_273,Karnataka,Uttara Kannada,Honavar,,IND.16.29.4_1,IND.16.29_1,Honavar,Taluk
+GADM2_273,Karnataka,Uttara Kannada,Karwar,,IND.16.29.5_1,IND.16.29_1,Karwar,Taluk
+GADM2_273,Karnataka,Uttara Kannada,Kumta,,IND.16.29.6_1,IND.16.29_1,Kumta,Taluk
+GADM2_273,Karnataka,Uttara Kannada,Mundgod,,IND.16.29.7_1,IND.16.29_1,Mundgod,Taluk
+GADM2_273,Karnataka,Uttara Kannada,Siddapur,,IND.16.29.8_1,IND.16.29_1,Siddapur,Taluk
+GADM2_273,Karnataka,Uttara Kannada,Sirsi,,IND.16.29.9_1,IND.16.29_1,Sirsi,Taluk
+GADM2_273,Karnataka,Uttara Kannada,Supa,,IND.16.29.10_1,IND.16.29_1,Supa,Taluk
+GADM2_273,Karnataka,Uttara Kannada,Yellapur,,IND.16.29.11_1,IND.16.29_1,Yellapur,Taluk
+GADM2_274,Karnataka,Yadgir,Shahpur,,IND.16.30.1_1,IND.16.30_1,Shahpur,Taluk
+GADM2_274,Karnataka,Yadgir,Shorapur,,IND.16.30.2_1,IND.16.30_1,Shorapur,Taluk
+GADM2_274,Karnataka,Yadgir,Yadgir,,IND.16.30.3_1,IND.16.30_1,Yadgir,Taluk
+GADM2_275,Kerala,Alappuzha,Alleppey,,IND.17.1.1_1,IND.17.1_1,Alleppey,Taluk
+GADM2_275,Kerala,Alappuzha,Chengannur,,IND.17.1.2_1,IND.17.1_1,Chengannur,Taluk
+GADM2_275,Kerala,Alappuzha,Haripad,Kartikapalli,IND.17.1.3_1,IND.17.1_1,Haripad,Taluk
+GADM2_275,Kerala,Alappuzha,Mankombu,Kuttanad,IND.17.1.4_1,IND.17.1_1,Mankombu,Taluk
+GADM2_275,Kerala,Alappuzha,Mavelikara,,IND.17.1.5_1,IND.17.1_1,Mavelikara,Taluk
+GADM2_275,Kerala,Alappuzha,Shertallai,,IND.17.1.7_1,IND.17.1_1,Shertallai,Taluk
+GADM2_276,Kerala,Ernakulam,Alwaye,,IND.17.2.1_1,IND.17.2_1,Alwaye,Taluk
+GADM2_276,Kerala,Ernakulam,Cochin,,IND.17.2.2_1,IND.17.2_1,Cochin,Taluk
+GADM2_276,Kerala,Ernakulam,Ernakulam,Kanayannur,IND.17.2.3_1,IND.17.2_1,Ernakulam,Taluk
+GADM2_276,Kerala,Ernakulam,Kotamangalam,,IND.17.2.4_1,IND.17.2_1,Kotamangalam,Taluk
+GADM2_276,Kerala,Ernakulam,Muvattupula,,IND.17.2.5_1,IND.17.2_1,Muvattupula,Taluk
+GADM2_276,Kerala,Ernakulam,Parur,,IND.17.2.6_1,IND.17.2_1,Parur,Taluk
+GADM2_276,Kerala,Ernakulam,Perumbavur,Kunnatnad,IND.17.2.7_1,IND.17.2_1,Perumbavur,Taluk
+GADM2_277,Kerala,Idukki,Devikolam,,IND.17.3.1_1,IND.17.3_1,Devikolam,Taluk
+GADM2_277,Kerala,Idukki,Pirmed,,IND.17.3.2_1,IND.17.3_1,Pirmed,Taluk
+GADM2_277,Kerala,Idukki,Todupulai,,IND.17.3.3_1,IND.17.3_1,Todupulai,Taluk
+GADM2_277,Kerala,Idukki,Udumbanchola,,IND.17.3.4_1,IND.17.3_1,Udumbanchola,Taluk
+GADM2_278,Kerala,Kannur,Cannanore,,IND.17.4.1_1,IND.17.4_1,Cannanore,Taluk
+GADM2_278,Kerala,Kannur,Talipparamba,,IND.17.4.2_1,IND.17.4_1,Talipparamba,Taluk
+GADM2_278,Kerala,Kannur,Tellicherry,,IND.17.4.3_1,IND.17.4_1,Tellicherry,Taluk
+GADM2_279,Kerala,Kasaragod,Hosdurg,Hosdrug,IND.17.5.1_1,IND.17.5_1,Hosdurg,Taluk
+GADM2_279,Kerala,Kasaragod,Kasaragod,,IND.17.5.2_1,IND.17.5_1,Kasaragod,Taluk
+GADM2_280,Kerala,Kollam,Karunagapalli,,IND.17.6.1_1,IND.17.6_1,Karunagapalli,Taluk
+GADM2_280,Kerala,Kollam,Kottarakara,,IND.17.6.2_1,IND.17.6_1,Kottarakara,Taluk
+GADM2_280,Kerala,Kollam,Kunnattur,,IND.17.6.3_1,IND.17.6_1,Kunnattur,Taluk
+GADM2_280,Kerala,Kollam,Punalur,Pattanapuram,IND.17.6.4_1,IND.17.6_1,Punalur,Taluk
+GADM2_280,Kerala,Kollam,Quilon,,IND.17.6.5_1,IND.17.6_1,Quilon,Taluk
+GADM2_281,Kerala,Kottayam,Changanacheri,,IND.17.7.1_1,IND.17.7_1,Changanacheri,Taluk
+GADM2_281,Kerala,Kottayam,Kanjirapalli,,IND.17.7.2_1,IND.17.7_1,Kanjirapalli,Taluk
+GADM2_281,Kerala,Kottayam,Kottayam,,IND.17.7.3_1,IND.17.7_1,Kottayam,Taluk
+GADM2_281,Kerala,Kottayam,Pala(Lalam),Minachil,IND.17.7.4_1,IND.17.7_1,Pala(Lalam),Taluk
+GADM2_281,Kerala,Kottayam,Vaikam,,IND.17.7.5_1,IND.17.7_1,Vaikam,Taluk
+GADM2_282,Kerala,Kozhikode,Kozhikode,,IND.17.8.1_1,IND.17.8_1,Kozhikode,Taluk
+GADM2_282,Kerala,Kozhikode,Mahe,Badagara,IND.17.8.2_1,IND.17.8_1,Mahe,Taluk
+GADM2_282,Kerala,Kozhikode,Quilandi,,IND.17.8.3_1,IND.17.8_1,Quilandi,Taluk
+GADM2_283,Kerala,Malappuram,Malappuram,Ernad,IND.17.9.1_1,IND.17.9_1,Malappuram,Taluk
+GADM2_283,Kerala,Malappuram,Perintalmanna,,IND.17.9.2_1,IND.17.9_1,Perintalmanna,Taluk
+GADM2_283,Kerala,Malappuram,Ponnani,,IND.17.9.3_1,IND.17.9_1,Ponnani,Taluk
+GADM2_283,Kerala,Malappuram,Tirur,,IND.17.9.4_1,IND.17.9_1,Tirur,Taluk
+GADM2_284,Kerala,Palakkad,Alattur,,IND.17.10.1_1,IND.17.10_1,Alattur,Taluk
+GADM2_284,Kerala,Palakkad,Chittur,,IND.17.10.2_1,IND.17.10_1,Chittur,Taluk
+GADM2_284,Kerala,Palakkad,Mannarkkad,,IND.17.10.3_1,IND.17.10_1,Mannarkkad,Taluk
+GADM2_284,Kerala,Palakkad,Ottappalam,,IND.17.10.4_1,IND.17.10_1,Ottappalam,Taluk
+GADM2_284,Kerala,Palakkad,Palghat,,IND.17.10.5_1,IND.17.10_1,Palghat,Taluk
+GADM2_285,Kerala,Pathanamthitta,Adur,,IND.17.11.1_1,IND.17.11_1,Adur,Taluk
+GADM2_285,Kerala,Pathanamthitta,Mallapalli,,IND.17.11.2_1,IND.17.11_1,Mallapalli,Taluk
+GADM2_285,Kerala,Pathanamthitta,Rani,,IND.17.11.4_1,IND.17.11_1,Rani,Taluk
+GADM2_285,Kerala,Pathanamthitta,Tiruvalla,,IND.17.11.5_1,IND.17.11_1,Tiruvalla,Taluk
+GADM2_286,Kerala,Thiruvananthapuram,Chirayinkil,,IND.17.12.1_1,IND.17.12_1,Chirayinkil,Taluk
+GADM2_286,Kerala,Thiruvananthapuram,Nedumangad,,IND.17.12.2_1,IND.17.12_1,Nedumangad,Taluk
+GADM2_286,Kerala,Thiruvananthapuram,Neyyattinkara,,IND.17.12.3_1,IND.17.12_1,Neyyattinkara,Taluk
+GADM2_286,Kerala,Thiruvananthapuram,Trivandrum,,IND.17.12.4_1,IND.17.12_1,Trivandrum,Taluk
+GADM2_287,Kerala,Thrissur,Chavakkad,,IND.17.13.1_1,IND.17.13_1,Chavakkad,Taluk
+GADM2_287,Kerala,Thrissur,Irinjalakuda,Mukundapuram,IND.17.13.2_1,IND.17.13_1,Irinjalakuda,Taluk
+GADM2_287,Kerala,Thrissur,Kodungallur,,IND.17.13.3_1,IND.17.13_1,Kodungallur,Taluk
+GADM2_287,Kerala,Thrissur,Trichur,,IND.17.13.4_1,IND.17.13_1,Trichur,Taluk
+GADM2_287,Kerala,Thrissur,Vadakkancheri,Talappalli,IND.17.13.5_1,IND.17.13_1,Vadakkancheri,Taluk
+GADM2_288,Kerala,Wayanad,Manantavadi,,IND.17.14.1_1,IND.17.14_1,Manantavadi,Taluk
+GADM2_288,Kerala,Wayanad,Sultans Battery,,IND.17.14.2_1,IND.17.14_1,SultansBattery,Taluk
+GADM2_288,Kerala,Wayanad,Vayittiri,,IND.17.14.3_1,IND.17.14_1,Vayittiri,Taluk
+GADM2_289,Lakshadweep,Lakshadweep,Amini Island,Amini,IND.18.1.1_1,IND.18.1_1,AminiIsland,Taluk
+GADM2_289,Lakshadweep,Lakshadweep,Androth Island,Androth,IND.18.1.2_1,IND.18.1_1,AndrothIsland,Taluk
+GADM2_289,Lakshadweep,Lakshadweep,Kavaratti,,IND.18.1.3_1,IND.18.1_1,Kavaratti,Taluk
+GADM2_289,Lakshadweep,Lakshadweep,Minicoy Island,Minicoy,IND.18.1.4_1,IND.18.1_1,MinicoyIsland,Taluk
+GADM2_290,Madhya Pradesh,Agar Malwa,Agar,,IND.19.1.1_1,IND.19.1_1,Agar,Taluk
+GADM2_290,Madhya Pradesh,Agar Malwa,Susner,,IND.19.1.2_1,IND.19.1_1,Susner,Taluk
+GADM2_291,Madhya Pradesh,Alirajpur,Alirajpur,,IND.19.2.1_1,IND.19.2_1,Alirajpur,Taluk
+GADM2_291,Madhya Pradesh,Alirajpur,Jobat,,IND.19.2.2_1,IND.19.2_1,Jobat,Taluk
+GADM2_292,Madhya Pradesh,Anuppur,Anuppur,,IND.19.3.1_1,IND.19.3_1,Anuppur,Taluk
+GADM2_293,Madhya Pradesh,Ashoknagar,Ashoknagar,,IND.19.4.1_1,IND.19.4_1,Ashoknagar,Taluk
+GADM2_293,Madhya Pradesh,Ashoknagar,Chanderi,,IND.19.4.2_1,IND.19.4_1,Chanderi,Taluk
+GADM2_293,Madhya Pradesh,Ashoknagar,Mungaoli,,IND.19.4.3_1,IND.19.4_1,Mungaoli,Taluk
+GADM2_294,Madhya Pradesh,Balaghat,Baihar,,IND.19.5.1_1,IND.19.5_1,Baihar,Taluk
+GADM2_294,Madhya Pradesh,Balaghat,Balaghat,,IND.19.5.2_1,IND.19.5_1,Balaghat,Taluk
+GADM2_294,Madhya Pradesh,Balaghat,Lanji,,IND.19.5.3_1,IND.19.5_1,Lanji,Taluk
+GADM2_294,Madhya Pradesh,Balaghat,Waraseoni,,IND.19.5.4_1,IND.19.5_1,Waraseoni,Taluk
+GADM2_295,Madhya Pradesh,Barwani,Barwani,,IND.19.6.1_1,IND.19.6_1,Barwani,Taluk
+GADM2_295,Madhya Pradesh,Barwani,Pansemal,,IND.19.6.2_1,IND.19.6_1,Pansemal,Taluk
+GADM2_295,Madhya Pradesh,Barwani,Rajpur,,IND.19.6.3_1,IND.19.6_1,Rajpur,Taluk
+GADM2_295,Madhya Pradesh,Barwani,Sendhwa,,IND.19.6.4_1,IND.19.6_1,Sendhwa,Taluk
+GADM2_296,Madhya Pradesh,Betul,Betul,,IND.19.7.1_1,IND.19.7_1,Betul,Taluk
+GADM2_296,Madhya Pradesh,Betul,Bhainsdehi,,IND.19.7.2_1,IND.19.7_1,Bhainsdehi,Taluk
+GADM2_296,Madhya Pradesh,Betul,Multai,,IND.19.7.3_1,IND.19.7_1,Multai,Taluk
+GADM2_297,Madhya Pradesh,Bhind,Bhind,,IND.19.8.1_1,IND.19.8_1,Bhind,Taluk
+GADM2_297,Madhya Pradesh,Bhind,Gohad,,IND.19.8.2_1,IND.19.8_1,Gohad,Taluk
+GADM2_297,Madhya Pradesh,Bhind,Lahar,,IND.19.8.3_1,IND.19.8_1,Lahar,Taluk
+GADM2_297,Madhya Pradesh,Bhind,Mahgawan,,IND.19.8.4_1,IND.19.8_1,Mahgawan,Taluk
+GADM2_298,Madhya Pradesh,Bhopal,Berasia,,IND.19.9.1_1,IND.19.9_1,Berasia,Taluk
+GADM2_298,Madhya Pradesh,Bhopal,Bhopal,Huzur,IND.19.9.2_1,IND.19.9_1,Bhopal,Taluk
+GADM2_299,Madhya Pradesh,Burhanpur,Burhanpur,,IND.19.10.1_1,IND.19.10_1,Burhanpur,Taluk
+GADM2_300,Madhya Pradesh,Chhatarpur,Bijawar,,IND.19.11.1_1,IND.19.11_1,Bijawar,Taluk
+GADM2_300,Madhya Pradesh,Chhatarpur,Chhatarpur,,IND.19.11.2_1,IND.19.11_1,Chhatarpur,Taluk
+GADM2_300,Madhya Pradesh,Chhatarpur,Lauri,,IND.19.11.3_1,IND.19.11_1,Lauri,Taluk
+GADM2_301,Madhya Pradesh,Chhindwara,Amarwara,,IND.19.12.1_1,IND.19.12_1,Amarwara,Taluk
+GADM2_301,Madhya Pradesh,Chhindwara,Chhindwara,,IND.19.12.2_1,IND.19.12_1,Chhindwara,Taluk
+GADM2_301,Madhya Pradesh,Chhindwara,Parasia,,IND.19.12.3_1,IND.19.12_1,Parasia,Taluk
+GADM2_301,Madhya Pradesh,Chhindwara,Sausar,,IND.19.12.4_1,IND.19.12_1,Sausar,Taluk
+GADM2_302,Madhya Pradesh,Damoh,Damoh,,IND.19.13.1_1,IND.19.13_1,Damoh,Taluk
+GADM2_302,Madhya Pradesh,Damoh,Hatta,,IND.19.13.2_1,IND.19.13_1,Hatta,Taluk
+GADM2_303,Madhya Pradesh,Datia,Bhander,,IND.19.14.1_1,IND.19.14_1,Bhander,Taluk
+GADM2_303,Madhya Pradesh,Datia,Datia,,IND.19.14.2_1,IND.19.14_1,Datia,Taluk
+GADM2_303,Madhya Pradesh,Datia,Seondha,,IND.19.14.3_1,IND.19.14_1,Seondha,Taluk
+GADM2_304,Madhya Pradesh,Dewas,Bagli,,IND.19.15.1_1,IND.19.15_1,Bagli,Taluk
+GADM2_304,Madhya Pradesh,Dewas,Dewas,,IND.19.15.2_1,IND.19.15_1,Dewas,Taluk
+GADM2_304,Madhya Pradesh,Dewas,Kannod,,IND.19.15.3_1,IND.19.15_1,Kannod,Taluk
+GADM2_304,Madhya Pradesh,Dewas,Khategaon,,IND.19.15.4_1,IND.19.15_1,Khategaon,Taluk
+GADM2_304,Madhya Pradesh,Dewas,Sonkach,,IND.19.15.5_1,IND.19.15_1,Sonkach,Taluk
+GADM2_305,Madhya Pradesh,Dhar,Badnawar,,IND.19.16.1_1,IND.19.16_1,Badnawar,Taluk
+GADM2_305,Madhya Pradesh,Dhar,Dhar,,IND.19.16.2_1,IND.19.16_1,Dhar,Taluk
+GADM2_305,Madhya Pradesh,Dhar,Kukshi,,IND.19.16.3_1,IND.19.16_1,Kukshi,Taluk
+GADM2_305,Madhya Pradesh,Dhar,Manawar,,IND.19.16.4_1,IND.19.16_1,Manawar,Taluk
+GADM2_305,Madhya Pradesh,Dhar,Sardarpur,,IND.19.16.5_1,IND.19.16_1,Sardarpur,Taluk
+GADM2_306,Madhya Pradesh,Dindori,Dindori,,IND.19.17.1_1,IND.19.17_1,Dindori,Taluk
+GADM2_307,Madhya Pradesh,East Nimar,Harsud,,IND.19.18.1_1,IND.19.18_1,Harsud,Taluk
+GADM2_307,Madhya Pradesh,East Nimar,Khandwa,,IND.19.18.2_1,IND.19.18_1,Khandwa,Taluk
+GADM2_308,Madhya Pradesh,Guna,Chachaura,,IND.19.19.1_1,IND.19.19_1,Chachaura,Taluk
+GADM2_308,Madhya Pradesh,Guna,Guna,,IND.19.19.2_1,IND.19.19_1,Guna,Taluk
+GADM2_308,Madhya Pradesh,Guna,Raghogarh,,IND.19.19.3_1,IND.19.19_1,Raghogarh,Taluk
+GADM2_309,Madhya Pradesh,Gwalior,Dabra,,IND.19.20.1_1,IND.19.20_1,Dabra,Taluk
+GADM2_309,Madhya Pradesh,Gwalior,Gwalior,,IND.19.20.2_1,IND.19.20_1,Gwalior,Taluk
+GADM2_310,Madhya Pradesh,Harda,Harda,,IND.19.21.1_1,IND.19.21_1,Harda,Taluk
+GADM2_311,Madhya Pradesh,Hoshangabad,Babai,,IND.19.22.1_1,IND.19.22_1,Babai,Taluk
+GADM2_311,Madhya Pradesh,Hoshangabad,Hoshangabad,,IND.19.22.2_1,IND.19.22_1,Hoshangabad,Taluk
+GADM2_311,Madhya Pradesh,Hoshangabad,Itarsi,,IND.19.22.3_1,IND.19.22_1,Itarsi,Taluk
+GADM2_311,Madhya Pradesh,Hoshangabad,Piparia,,IND.19.22.4_1,IND.19.22_1,Piparia,Taluk
+GADM2_311,Madhya Pradesh,Hoshangabad,Seonimalwa,,IND.19.22.5_1,IND.19.22_1,Seonimalwa,Taluk
+GADM2_311,Madhya Pradesh,Hoshangabad,Sohagpur,,IND.19.22.6_1,IND.19.22_1,Sohagpur,Taluk
+GADM2_312,Madhya Pradesh,Indore,Depalpur,,IND.19.23.1_1,IND.19.23_1,Depalpur,Taluk
+GADM2_312,Madhya Pradesh,Indore,Indore,,IND.19.23.2_1,IND.19.23_1,Indore,Taluk
+GADM2_312,Madhya Pradesh,Indore,Mhow,,IND.19.23.3_1,IND.19.23_1,Mhow,Taluk
+GADM2_312,Madhya Pradesh,Indore,Sanwer,,IND.19.23.4_1,IND.19.23_1,Sanwer,Taluk
+GADM2_313,Madhya Pradesh,Jabalpur,Jabalpur,,IND.19.24.1_1,IND.19.24_1,Jabalpur,Taluk
+GADM2_313,Madhya Pradesh,Jabalpur,Patan,,IND.19.24.2_1,IND.19.24_1,Patan,Taluk
+GADM2_314,Madhya Pradesh,Jhabua,Jhabua,,IND.19.25.1_1,IND.19.25_1,Jhabua,Taluk
+GADM2_314,Madhya Pradesh,Jhabua,Petlawad,,IND.19.25.2_1,IND.19.25_1,Petlawad,Taluk
+GADM2_314,Madhya Pradesh,Jhabua,Thandla,,IND.19.25.3_1,IND.19.25_1,Thandla,Taluk
+GADM2_315,Madhya Pradesh,Katni,Murwara,,IND.19.26.1_1,IND.19.26_1,Murwara,Taluk
+GADM2_315,Madhya Pradesh,Katni,Sihora,,IND.19.26.2_1,IND.19.26_1,Sihora,Taluk
+GADM2_316,Madhya Pradesh,Mandla,Mandla,,IND.19.27.1_1,IND.19.27_1,Mandla,Taluk
+GADM2_316,Madhya Pradesh,Mandla,Niwas,,IND.19.27.2_1,IND.19.27_1,Niwas,Taluk
+GADM2_317,Madhya Pradesh,Mandsaur,Bhanpura,,IND.19.28.1_1,IND.19.28_1,Bhanpura,Taluk
+GADM2_317,Madhya Pradesh,Mandsaur,Garot,,IND.19.28.2_1,IND.19.28_1,Garot,Taluk
+GADM2_317,Madhya Pradesh,Mandsaur,Malhargarh,,IND.19.28.3_1,IND.19.28_1,Malhargarh,Taluk
+GADM2_317,Madhya Pradesh,Mandsaur,Mandsaur,,IND.19.28.4_1,IND.19.28_1,Mandsaur,Taluk
+GADM2_317,Madhya Pradesh,Mandsaur,Sitamau,,IND.19.28.5_1,IND.19.28_1,Sitamau,Taluk
+GADM2_318,Madhya Pradesh,Morena,Ambah,,IND.19.29.1_1,IND.19.29_1,Ambah,Taluk
+GADM2_318,Madhya Pradesh,Morena,Jora,,IND.19.29.2_1,IND.19.29_1,Jora,Taluk
+GADM2_318,Madhya Pradesh,Morena,Morena,,IND.19.29.3_1,IND.19.29_1,Morena,Taluk
+GADM2_318,Madhya Pradesh,Morena,Sabalgarh,,IND.19.29.4_1,IND.19.29_1,Sabalgarh,Taluk
+GADM2_319,Madhya Pradesh,Narsimhapur,Gadarwara,,IND.19.30.1_1,IND.19.30_1,Gadarwara,Taluk
+GADM2_319,Madhya Pradesh,Narsimhapur,Narsimhapur,,IND.19.30.2_1,IND.19.30_1,Narsimhapur,Taluk
+GADM2_320,Madhya Pradesh,Neemuch,Jawad,,IND.19.31.1_1,IND.19.31_1,Jawad,Taluk
+GADM2_320,Madhya Pradesh,Neemuch,Manasa,,IND.19.31.2_1,IND.19.31_1,Manasa,Taluk
+GADM2_320,Madhya Pradesh,Neemuch,Nimach,,IND.19.31.3_1,IND.19.31_1,Nimach,Taluk
+GADM2_321,Madhya Pradesh,Panna,Ajaigarh,,IND.19.32.1_1,IND.19.32_1,Ajaigarh,Taluk
+GADM2_321,Madhya Pradesh,Panna,Panna,,IND.19.32.2_1,IND.19.32_1,Panna,Taluk
+GADM2_321,Madhya Pradesh,Panna,Pawai,,IND.19.32.3_1,IND.19.32_1,Pawai,Taluk
+GADM2_322,Madhya Pradesh,Raisen,Bareli,,IND.19.33.1_1,IND.19.33_1,Bareli,Taluk
+GADM2_322,Madhya Pradesh,Raisen,Begamganj,,IND.19.33.2_1,IND.19.33_1,Begamganj,Taluk
+GADM2_322,Madhya Pradesh,Raisen,Gairatganj,,IND.19.33.3_1,IND.19.33_1,Gairatganj,Taluk
+GADM2_322,Madhya Pradesh,Raisen,Goharganj,,IND.19.33.4_1,IND.19.33_1,Goharganj,Taluk
+GADM2_322,Madhya Pradesh,Raisen,Raisen,,IND.19.33.5_1,IND.19.33_1,Raisen,Taluk
+GADM2_322,Madhya Pradesh,Raisen,Silvani,,IND.19.33.6_1,IND.19.33_1,Silvani,Taluk
+GADM2_322,Madhya Pradesh,Raisen,Udaipura,,IND.19.33.7_1,IND.19.33_1,Udaipura,Taluk
+GADM2_323,Madhya Pradesh,Rajgarh,Biaora,,IND.19.34.1_1,IND.19.34_1,Biaora,Taluk
+GADM2_323,Madhya Pradesh,Rajgarh,Khilchipur,,IND.19.34.2_1,IND.19.34_1,Khilchipur,Taluk
+GADM2_323,Madhya Pradesh,Rajgarh,Narsinghgarh,,IND.19.34.3_1,IND.19.34_1,Narsinghgarh,Taluk
+GADM2_323,Madhya Pradesh,Rajgarh,Rajgarh,,IND.19.34.4_1,IND.19.34_1,Rajgarh,Taluk
+GADM2_323,Madhya Pradesh,Rajgarh,Sarangpur,,IND.19.34.5_1,IND.19.34_1,Sarangpur,Taluk
+GADM2_324,Madhya Pradesh,Ratlam,Alot,,IND.19.35.1_1,IND.19.35_1,Alot,Taluk
+GADM2_324,Madhya Pradesh,Ratlam,Jaora,,IND.19.35.2_1,IND.19.35_1,Jaora,Taluk
+GADM2_324,Madhya Pradesh,Ratlam,Ratlam,,IND.19.35.3_1,IND.19.35_1,Ratlam,Taluk
+GADM2_324,Madhya Pradesh,Ratlam,Sailana,,IND.19.35.4_1,IND.19.35_1,Sailana,Taluk
+GADM2_325,Madhya Pradesh,Rewa,Mauganj,,IND.19.36.1_1,IND.19.36_1,Mauganj,Taluk
+GADM2_325,Madhya Pradesh,Rewa,Rewa,Huzur,IND.19.36.2_1,IND.19.36_1,Rewa,Taluk
+GADM2_325,Madhya Pradesh,Rewa,Sirmaur,,IND.19.36.3_1,IND.19.36_1,Sirmaur,Taluk
+GADM2_325,Madhya Pradesh,Rewa,Teonthar,,IND.19.36.4_1,IND.19.36_1,Teonthar,Taluk
+GADM2_326,Madhya Pradesh,Sagar,Banda,,IND.19.37.1_1,IND.19.37_1,Banda,Taluk
+GADM2_326,Madhya Pradesh,Sagar,Khurai,,IND.19.37.2_1,IND.19.37_1,Khurai,Taluk
+GADM2_326,Madhya Pradesh,Sagar,Rehli,,IND.19.37.3_1,IND.19.37_1,Rehli,Taluk
+GADM2_326,Madhya Pradesh,Sagar,Sagar,,IND.19.37.4_1,IND.19.37_1,Sagar,Taluk
+GADM2_327,Madhya Pradesh,Satna,Amarpatan,,IND.19.38.1_1,IND.19.38_1,Amarpatan,Taluk
+GADM2_327,Madhya Pradesh,Satna,Maihar,,IND.19.38.2_1,IND.19.38_1,Maihar,Taluk
+GADM2_327,Madhya Pradesh,Satna,Nagod,,IND.19.38.3_1,IND.19.38_1,Nagod,Taluk
+GADM2_327,Madhya Pradesh,Satna,Satna,Raghurajnagar,IND.19.38.4_1,IND.19.38_1,Satna,Taluk
+GADM2_328,Madhya Pradesh,Sehore,Ashta,,IND.19.39.1_1,IND.19.39_1,Ashta,Taluk
+GADM2_328,Madhya Pradesh,Sehore,Budhni,,IND.19.39.2_1,IND.19.39_1,Budhni,Taluk
+GADM2_328,Madhya Pradesh,Sehore,Ichhawar,,IND.19.39.3_1,IND.19.39_1,Ichhawar,Taluk
+GADM2_328,Madhya Pradesh,Sehore,Nasrullahganj,,IND.19.39.4_1,IND.19.39_1,Nasrullahganj,Taluk
+GADM2_328,Madhya Pradesh,Sehore,Sehore,,IND.19.39.5_1,IND.19.39_1,Sehore,Taluk
+GADM2_329,Madhya Pradesh,Seoni,Lakhnadon,,IND.19.40.1_1,IND.19.40_1,Lakhnadon,Taluk
+GADM2_329,Madhya Pradesh,Seoni,Seoni,,IND.19.40.2_1,IND.19.40_1,Seoni,Taluk
+GADM2_330,Madhya Pradesh,Shahdol,Beohari,,IND.19.41.1_1,IND.19.41_1,Beohari,Taluk
+GADM2_330,Madhya Pradesh,Shahdol,Jaisinghnagar,,IND.19.41.2_1,IND.19.41_1,Jaisinghnagar,Taluk
+GADM2_330,Madhya Pradesh,Shahdol,Rajendragram,Pushprajgarh,IND.19.41.3_1,IND.19.41_1,Rajendragram,Taluk
+GADM2_330,Madhya Pradesh,Shahdol,Shahdol,Sohagpur,IND.19.41.4_1,IND.19.41_1,Shahdol,Taluk
+GADM2_331,Madhya Pradesh,Shajapur,Shajapur,,IND.19.42.1_1,IND.19.42_1,Shajapur,Taluk
+GADM2_331,Madhya Pradesh,Shajapur,Shujalpur,,IND.19.42.2_1,IND.19.42_1,Shujalpur,Taluk
+GADM2_332,Madhya Pradesh,Sheopur,Bijaipur,,IND.19.43.1_1,IND.19.43_1,Bijaipur,Taluk
+GADM2_332,Madhya Pradesh,Sheopur,Sheopur,,IND.19.43.2_1,IND.19.43_1,Sheopur,Taluk
+GADM2_333,Madhya Pradesh,Shivpuri,Karera,,IND.19.44.1_1,IND.19.44_1,Karera,Taluk
+GADM2_333,Madhya Pradesh,Shivpuri,Kolaras,,IND.19.44.2_1,IND.19.44_1,Kolaras,Taluk
+GADM2_333,Madhya Pradesh,Shivpuri,Pichor,,IND.19.44.3_1,IND.19.44_1,Pichor,Taluk
+GADM2_333,Madhya Pradesh,Shivpuri,Pohri,,IND.19.44.4_1,IND.19.44_1,Pohri,Taluk
+GADM2_333,Madhya Pradesh,Shivpuri,Shivpuri,,IND.19.44.5_1,IND.19.44_1,Shivpuri,Taluk
+GADM2_334,Madhya Pradesh,Sidhi,Sidhi,Gopadbanas,IND.19.45.1_1,IND.19.45_1,Sidhi,Taluk
+GADM2_335,Madhya Pradesh,Singrauli,Devsar,,IND.19.46.1_1,IND.19.46_1,Devsar,Taluk
+GADM2_335,Madhya Pradesh,Singrauli,Singrauli,,IND.19.46.2_1,IND.19.46_1,Singrauli,Taluk
+GADM2_336,Madhya Pradesh,Tikamgarh,Jatara,,IND.19.47.1_1,IND.19.47_1,Jatara,Taluk
+GADM2_336,Madhya Pradesh,Tikamgarh,Nivari,,IND.19.47.2_1,IND.19.47_1,Nivari,Taluk
+GADM2_336,Madhya Pradesh,Tikamgarh,Tikamgarh,,IND.19.47.3_1,IND.19.47_1,Tikamgarh,Taluk
+GADM2_337,Madhya Pradesh,Ujjain,Barnagar,,IND.19.48.1_1,IND.19.48_1,Barnagar,Taluk
+GADM2_337,Madhya Pradesh,Ujjain,Khachrod,,IND.19.48.2_1,IND.19.48_1,Khachrod,Taluk
+GADM2_337,Madhya Pradesh,Ujjain,Mehidpur,,IND.19.48.3_1,IND.19.48_1,Mehidpur,Taluk
+GADM2_337,Madhya Pradesh,Ujjain,Tarana,,IND.19.48.4_1,IND.19.48_1,Tarana,Taluk
+GADM2_337,Madhya Pradesh,Ujjain,Ujjain,,IND.19.48.5_1,IND.19.48_1,Ujjain,Taluk
+GADM2_338,Madhya Pradesh,Umaria,Bandhogarh,,IND.19.49.1_1,IND.19.49_1,Bandhogarh,Taluk
+GADM2_339,Madhya Pradesh,Vidisha,Basoda,,IND.19.50.1_1,IND.19.50_1,Basoda,Taluk
+GADM2_339,Madhya Pradesh,Vidisha,Korwai,,IND.19.50.2_1,IND.19.50_1,Korwai,Taluk
+GADM2_339,Madhya Pradesh,Vidisha,Leteri,,IND.19.50.3_1,IND.19.50_1,Leteri,Taluk
+GADM2_339,Madhya Pradesh,Vidisha,Sironj,,IND.19.50.4_1,IND.19.50_1,Sironj,Taluk
+GADM2_339,Madhya Pradesh,Vidisha,Vidisha,,IND.19.50.5_1,IND.19.50_1,Vidisha,Taluk
+GADM2_340,Madhya Pradesh,West Nimar,Barwah,,IND.19.51.1_1,IND.19.51_1,Barwah,Taluk
+GADM2_340,Madhya Pradesh,West Nimar,Bhagwanpur,,IND.19.51.2_1,IND.19.51_1,Bhagwanpur,Taluk
+GADM2_340,Madhya Pradesh,West Nimar,Bhikangaon,,IND.19.51.3_1,IND.19.51_1,Bhikangaon,Taluk
+GADM2_340,Madhya Pradesh,West Nimar,Jhirnia,,IND.19.51.4_1,IND.19.51_1,Jhirnia,Taluk
+GADM2_340,Madhya Pradesh,West Nimar,Kasrawad,,IND.19.51.5_1,IND.19.51_1,Kasrawad,Taluk
+GADM2_340,Madhya Pradesh,West Nimar,Khargon,,IND.19.51.6_1,IND.19.51_1,Khargon,Taluk
+GADM2_340,Madhya Pradesh,West Nimar,Maheshwar,,IND.19.51.7_1,IND.19.51_1,Maheshwar,Taluk
+GADM2_340,Madhya Pradesh,West Nimar,Segaon,,IND.19.51.8_1,IND.19.51_1,Segaon,Taluk
+GADM2_341,Maharashtra,Ahmadnagar,Ahmadnagar,,IND.20.1.1_1,IND.20.1_1,Ahmadnagar,Taluk
+GADM2_341,Maharashtra,Ahmadnagar,Akola,,IND.20.1.2_1,IND.20.1_1,Akola,Taluk
+GADM2_341,Maharashtra,Ahmadnagar,Karjat,,IND.20.1.3_1,IND.20.1_1,Karjat,Taluk
+GADM2_341,Maharashtra,Ahmadnagar,Kopargaon,,IND.20.1.4_1,IND.20.1_1,Kopargaon,Taluk
+GADM2_341,Maharashtra,Ahmadnagar,Nevasa,,IND.20.1.5_1,IND.20.1_1,Nevasa,Taluk
+GADM2_341,Maharashtra,Ahmadnagar,Parner,,IND.20.1.6_1,IND.20.1_1,Parner,Taluk
+GADM2_341,Maharashtra,Ahmadnagar,Pathardi,,IND.20.1.7_1,IND.20.1_1,Pathardi,Taluk
+GADM2_341,Maharashtra,Ahmadnagar,Rahuri,,IND.20.1.8_1,IND.20.1_1,Rahuri,Taluk
+GADM2_341,Maharashtra,Ahmadnagar,Sangamner,,IND.20.1.9_1,IND.20.1_1,Sangamner,Taluk
+GADM2_341,Maharashtra,Ahmadnagar,Shevgaon,,IND.20.1.10_1,IND.20.1_1,Shevgaon,Taluk
+GADM2_341,Maharashtra,Ahmadnagar,Shrigonda,,IND.20.1.11_1,IND.20.1_1,Shrigonda,Taluk
+GADM2_341,Maharashtra,Ahmadnagar,Shrirampur,,IND.20.1.12_1,IND.20.1_1,Shrirampur,Taluk
+GADM2_342,Maharashtra,Akola,Akola,,IND.20.2.1_1,IND.20.2_1,Akola,Taluk
+GADM2_342,Maharashtra,Akola,Akot,,IND.20.2.2_1,IND.20.2_1,Akot,Taluk
+GADM2_342,Maharashtra,Akola,Barsi Takli,,IND.20.2.3_1,IND.20.2_1,BarsiTakli,Taluk
+GADM2_342,Maharashtra,Akola,Murtajapur,,IND.20.2.4_1,IND.20.2_1,Murtajapur,Taluk
+GADM2_342,Maharashtra,Akola,Patur,,IND.20.2.5_1,IND.20.2_1,Patur,Taluk
+GADM2_342,Maharashtra,Akola,Telhara,,IND.20.2.6_1,IND.20.2_1,Telhara,Taluk
+GADM2_343,Maharashtra,Amravati,Achalpur,,IND.20.3.1_1,IND.20.3_1,Achalpur,Taluk
+GADM2_343,Maharashtra,Amravati,Amravati,,IND.20.3.2_1,IND.20.3_1,Amravati,Taluk
+GADM2_343,Maharashtra,Amravati,Anjangaon,,IND.20.3.3_1,IND.20.3_1,Anjangaon,Taluk
+GADM2_343,Maharashtra,Amravati,Bhatkuli Jain,Bhatkuli,IND.20.3.4_1,IND.20.3_1,BhatkuliJain,Taluk
+GADM2_343,Maharashtra,Amravati,Chandur,Chandurrailway,IND.20.3.5_1,IND.20.3_1,Chandur,Taluk
+GADM2_343,Maharashtra,Amravati,Chandur Bazar,,IND.20.3.6_1,IND.20.3_1,ChandurBazar,Taluk
+GADM2_343,Maharashtra,Amravati,Chikhaldara,,IND.20.3.7_1,IND.20.3_1,Chikhaldara,Taluk
+GADM2_343,Maharashtra,Amravati,Daryapur,,IND.20.3.8_1,IND.20.3_1,Daryapur,Taluk
+GADM2_343,Maharashtra,Amravati,Dharni,Melghat,IND.20.3.9_1,IND.20.3_1,Dharni,Taluk
+GADM2_343,Maharashtra,Amravati,Morshi,,IND.20.3.10_1,IND.20.3_1,Morshi,Taluk
+GADM2_343,Maharashtra,Amravati,Nandgaon Khandeshwar,,IND.20.3.11_1,IND.20.3_1,NandgaonKhandeshwar,Taluk
+GADM2_343,Maharashtra,Amravati,Tivsa,,IND.20.3.12_1,IND.20.3_1,Tivsa,Taluk
+GADM2_343,Maharashtra,Amravati,Warud,,IND.20.3.13_1,IND.20.3_1,Warud,Taluk
+GADM2_344,Maharashtra,Aurangabad,Aurangabad,,IND.20.4.1_1,IND.20.4_1,Aurangabad,Taluk
+GADM2_344,Maharashtra,Aurangabad,Gangapur,,IND.20.4.2_1,IND.20.4_1,Gangapur,Taluk
+GADM2_344,Maharashtra,Aurangabad,Kannad,,IND.20.4.3_1,IND.20.4_1,Kannad,Taluk
+GADM2_344,Maharashtra,Aurangabad,Khuldabad,,IND.20.4.4_1,IND.20.4_1,Khuldabad,Taluk
+GADM2_344,Maharashtra,Aurangabad,Paithan,,IND.20.4.5_1,IND.20.4_1,Paithan,Taluk
+GADM2_344,Maharashtra,Aurangabad,Sillod,,IND.20.4.6_1,IND.20.4_1,Sillod,Taluk
+GADM2_344,Maharashtra,Aurangabad,Soygaon,,IND.20.4.7_1,IND.20.4_1,Soygaon,Taluk
+GADM2_344,Maharashtra,Aurangabad,Vaijapur,,IND.20.4.8_1,IND.20.4_1,Vaijapur,Taluk
+GADM2_345,Maharashtra,Bhandara,Amgaon,,IND.20.5.1_1,IND.20.5_1,Amgaon,Taluk
+GADM2_345,Maharashtra,Bhandara,Bhandara,,IND.20.5.2_1,IND.20.5_1,Bhandara,Taluk
+GADM2_345,Maharashtra,Bhandara,Lakhandur,,IND.20.5.3_1,IND.20.5_1,Lakhandur,Taluk
+GADM2_345,Maharashtra,Bhandara,Mohari,,IND.20.5.4_1,IND.20.5_1,Mohari,Taluk
+GADM2_345,Maharashtra,Bhandara,Pawni,,IND.20.5.5_1,IND.20.5_1,Pawni,Taluk
+GADM2_345,Maharashtra,Bhandara,Sakoli,,IND.20.5.6_1,IND.20.5_1,Sakoli,Taluk
+GADM2_345,Maharashtra,Bhandara,Salekasa,,IND.20.5.7_1,IND.20.5_1,Salekasa,Taluk
+GADM2_345,Maharashtra,Bhandara,Tumsar,,IND.20.5.8_1,IND.20.5_1,Tumsar,Taluk
+GADM2_346,Maharashtra,Bid,Ambajogai,,IND.20.6.1_1,IND.20.6_1,Ambajogai,Taluk
+GADM2_346,Maharashtra,Bid,Ashti,,IND.20.6.2_1,IND.20.6_1,Ashti,Taluk
+GADM2_346,Maharashtra,Bid,Bid,,IND.20.6.3_1,IND.20.6_1,Bid,Taluk
+GADM2_346,Maharashtra,Bid,Gevrai,,IND.20.6.4_1,IND.20.6_1,Gevrai,Taluk
+GADM2_346,Maharashtra,Bid,Jamkhed,Mahal,IND.20.6.5_1,IND.20.6_1,Jamkhed,Taluk
+GADM2_346,Maharashtra,Bid,Kaij,,IND.20.6.6_1,IND.20.6_1,Kaij,Taluk
+GADM2_346,Maharashtra,Bid,Majalgaon,,IND.20.6.7_1,IND.20.6_1,Majalgaon,Taluk
+GADM2_346,Maharashtra,Bid,Patoda,,IND.20.6.8_1,IND.20.6_1,Patoda,Taluk
+GADM2_347,Maharashtra,Buldana,Chikhli,,IND.20.7.1_1,IND.20.7_1,Chikhli,Taluk
+GADM2_347,Maharashtra,Buldana,Jalgaon,,IND.20.7.2_1,IND.20.7_1,Jalgaon,Taluk
+GADM2_347,Maharashtra,Buldana,Lonar,,IND.20.7.3_1,IND.20.7_1,Lonar,Taluk
+GADM2_347,Maharashtra,Buldana,Malkapur,,IND.20.7.4_1,IND.20.7_1,Malkapur,Taluk
+GADM2_347,Maharashtra,Buldana,Nandura,Nandurabudruk,IND.20.7.6_1,IND.20.7_1,Nandura,Taluk
+GADM2_347,Maharashtra,Buldana,Sangrampur,,IND.20.7.7_1,IND.20.7_1,Sangrampur,Taluk
+GADM2_347,Maharashtra,Buldana,Sindkhed Raja,,IND.20.7.8_1,IND.20.7_1,SindkhedRaja,Taluk
+GADM2_348,Maharashtra,Chandrapur,Bhadravathi,,IND.20.8.1_1,IND.20.8_1,Bhadravathi,Taluk
+GADM2_348,Maharashtra,Chandrapur,Bramhapuri,,IND.20.8.2_1,IND.20.8_1,Bramhapuri,Taluk
+GADM2_348,Maharashtra,Chandrapur,Chandrapur,,IND.20.8.3_1,IND.20.8_1,Chandrapur,Taluk
+GADM2_348,Maharashtra,Chandrapur,Chimur,,IND.20.8.4_1,IND.20.8_1,Chimur,Taluk
+GADM2_348,Maharashtra,Chandrapur,Gond Pipri,,IND.20.8.5_1,IND.20.8_1,GondPipri,Taluk
+GADM2_348,Maharashtra,Chandrapur,Mul,,IND.20.8.6_1,IND.20.8_1,Mul,Taluk
+GADM2_348,Maharashtra,Chandrapur,Nagbhir,,IND.20.8.7_1,IND.20.8_1,Nagbhir,Taluk
+GADM2_348,Maharashtra,Chandrapur,Rajura,,IND.20.8.8_1,IND.20.8_1,Rajura,Taluk
+GADM2_348,Maharashtra,Chandrapur,Sindewahi,,IND.20.8.9_1,IND.20.8_1,Sindewahi,Taluk
+GADM2_348,Maharashtra,Chandrapur,Warora,,IND.20.8.10_1,IND.20.8_1,Warora,Taluk
+GADM2_349,Maharashtra,Dhule,Dhule,,IND.20.9.1_1,IND.20.9_1,Dhule,Taluk
+GADM2_349,Maharashtra,Dhule,Sakri,,IND.20.9.2_1,IND.20.9_1,Sakri,Taluk
+GADM2_349,Maharashtra,Dhule,Shirpur,,IND.20.9.3_1,IND.20.9_1,Shirpur,Taluk
+GADM2_349,Maharashtra,Dhule,Sindkheda,,IND.20.9.4_1,IND.20.9_1,Sindkheda,Taluk
+GADM2_350,Maharashtra,Garhchiroli,Ahiri,,IND.20.10.1_1,IND.20.10_1,Ahiri,Taluk
+GADM2_350,Maharashtra,Garhchiroli,Armori,,IND.20.10.2_1,IND.20.10_1,Armori,Taluk
+GADM2_350,Maharashtra,Garhchiroli,Chamursi,,IND.20.10.3_1,IND.20.10_1,Chamursi,Taluk
+GADM2_350,Maharashtra,Garhchiroli,Dhanora,,IND.20.10.4_1,IND.20.10_1,Dhanora,Taluk
+GADM2_350,Maharashtra,Garhchiroli,Garhchiroli,,IND.20.10.5_1,IND.20.10_1,Garhchiroli,Taluk
+GADM2_350,Maharashtra,Garhchiroli,Itapalli,,IND.20.10.6_1,IND.20.10_1,Itapalli,Taluk
+GADM2_350,Maharashtra,Garhchiroli,Kurkheda,,IND.20.10.7_1,IND.20.10_1,Kurkheda,Taluk
+GADM2_350,Maharashtra,Garhchiroli,Sironcha,,IND.20.10.8_1,IND.20.10_1,Sironcha,Taluk
+GADM2_351,Maharashtra,Gondiya,Arjuni Morgaon,,IND.20.11.1_1,IND.20.11_1,ArjuniMorgaon,Taluk
+GADM2_351,Maharashtra,Gondiya,Deori,,IND.20.11.2_1,IND.20.11_1,Deori,Taluk
+GADM2_351,Maharashtra,Gondiya,Gondia,,IND.20.11.3_1,IND.20.11_1,Gondia,Taluk
+GADM2_351,Maharashtra,Gondiya,Goregaon,,IND.20.11.4_1,IND.20.11_1,Goregaon,Taluk
+GADM2_351,Maharashtra,Gondiya,Tirora,,IND.20.11.5_1,IND.20.11_1,Tirora,Taluk
+GADM2_352,Maharashtra,Hingoli,Basmat,,IND.20.12.1_1,IND.20.12_1,Basmat,Taluk
+GADM2_352,Maharashtra,Hingoli,Hingoli,,IND.20.12.2_1,IND.20.12_1,Hingoli,Taluk
+GADM2_352,Maharashtra,Hingoli,Kalamnuri,,IND.20.12.3_1,IND.20.12_1,Kalamnuri,Taluk
+GADM2_353,Maharashtra,Jalgaon,Amalner,,IND.20.13.1_1,IND.20.13_1,Amalner,Taluk
+GADM2_353,Maharashtra,Jalgaon,Bhadgaon,Bhadgaonmahal,IND.20.13.2_1,IND.20.13_1,Bhadgaon,Taluk
+GADM2_353,Maharashtra,Jalgaon,Bhusawal,,IND.20.13.3_1,IND.20.13_1,Bhusawal,Taluk
+GADM2_353,Maharashtra,Jalgaon,Chalisgaon,,IND.20.13.4_1,IND.20.13_1,Chalisgaon,Taluk
+GADM2_353,Maharashtra,Jalgaon,Chopda,,IND.20.13.5_1,IND.20.13_1,Chopda,Taluk
+GADM2_353,Maharashtra,Jalgaon,Edalabad,,IND.20.13.6_1,IND.20.13_1,Edalabad,Taluk
+GADM2_353,Maharashtra,Jalgaon,Erandol,,IND.20.13.7_1,IND.20.13_1,Erandol,Taluk
+GADM2_353,Maharashtra,Jalgaon,Jalgaon,,IND.20.13.8_1,IND.20.13_1,Jalgaon,Taluk
+GADM2_353,Maharashtra,Jalgaon,Jamner,,IND.20.13.9_1,IND.20.13_1,Jamner,Taluk
+GADM2_353,Maharashtra,Jalgaon,Pachora,,IND.20.13.10_1,IND.20.13_1,Pachora,Taluk
+GADM2_353,Maharashtra,Jalgaon,Parola,,IND.20.13.11_1,IND.20.13_1,Parola,Taluk
+GADM2_353,Maharashtra,Jalgaon,Raver,,IND.20.13.12_1,IND.20.13_1,Raver,Taluk
+GADM2_353,Maharashtra,Jalgaon,Yaval,,IND.20.13.13_1,IND.20.13_1,Yaval,Taluk
+GADM2_354,Maharashtra,Jalna,Ambad,,IND.20.14.1_1,IND.20.14_1,Ambad,Taluk
+GADM2_354,Maharashtra,Jalna,Bhokardan,,IND.20.14.2_1,IND.20.14_1,Bhokardan,Taluk
+GADM2_354,Maharashtra,Jalna,Jalna,,IND.20.14.3_1,IND.20.14_1,Jalna,Taluk
+GADM2_354,Maharashtra,Jalna,Partur,,IND.20.14.5_1,IND.20.14_1,Partur,Taluk
+GADM2_355,Maharashtra,Kolhapur,Ajra,Ajramahal,IND.20.15.1_1,IND.20.15_1,Ajra,Taluk
+GADM2_355,Maharashtra,Kolhapur,Bavda,Gaganbavda,IND.20.15.2_1,IND.20.15_1,Bavda,Taluk
+GADM2_355,Maharashtra,Kolhapur,Chandgad,,IND.20.15.3_1,IND.20.15_1,Chandgad,Taluk
+GADM2_355,Maharashtra,Kolhapur,Gadhinglaj,,IND.20.15.4_1,IND.20.15_1,Gadhinglaj,Taluk
+GADM2_355,Maharashtra,Kolhapur,Gargoti,Bhudhargarh,IND.20.15.5_1,IND.20.15_1,Gargoti,Taluk
+GADM2_355,Maharashtra,Kolhapur,Hatkalangda,,IND.20.15.6_1,IND.20.15_1,Hatkalangda,Taluk
+GADM2_355,Maharashtra,Kolhapur,Kagal,,IND.20.15.7_1,IND.20.15_1,Kagal,Taluk
+GADM2_355,Maharashtra,Kolhapur,Kolhapur,Karvir,IND.20.15.8_1,IND.20.15_1,Kolhapur,Taluk
+GADM2_355,Maharashtra,Kolhapur,Panhala,,IND.20.15.9_1,IND.20.15_1,Panhala,Taluk
+GADM2_355,Maharashtra,Kolhapur,Radhanagari,,IND.20.15.10_1,IND.20.15_1,Radhanagari,Taluk
+GADM2_355,Maharashtra,Kolhapur,Shahuwadi,,IND.20.15.11_1,IND.20.15_1,Shahuwadi,Taluk
+GADM2_355,Maharashtra,Kolhapur,Shirol,,IND.20.15.12_1,IND.20.15_1,Shirol,Taluk
+GADM2_356,Maharashtra,Latur,Ahmadpur,,IND.20.16.1_1,IND.20.16_1,Ahmadpur,Taluk
+GADM2_356,Maharashtra,Latur,Ausa,,IND.20.16.2_1,IND.20.16_1,Ausa,Taluk
+GADM2_356,Maharashtra,Latur,Latur,,IND.20.16.3_1,IND.20.16_1,Latur,Taluk
+GADM2_356,Maharashtra,Latur,Nilanga,,IND.20.16.4_1,IND.20.16_1,Nilanga,Taluk
+GADM2_356,Maharashtra,Latur,Udgir,,IND.20.16.5_1,IND.20.16_1,Udgir,Taluk
+GADM2_357,Maharashtra,Mumbai City,Bombay,Bombaycity,IND.20.17.1_1,IND.20.17_1,Bombay,Taluk
+GADM2_359,Maharashtra,Nagpur,Bhiwapur,,IND.20.19.1_1,IND.20.19_1,Bhiwapur,Taluk
+GADM2_359,Maharashtra,Nagpur,Hingana,,IND.20.19.2_1,IND.20.19_1,Hingana,Taluk
+GADM2_359,Maharashtra,Nagpur,Kalmeshwar,,IND.20.19.3_1,IND.20.19_1,Kalmeshwar,Taluk
+GADM2_359,Maharashtra,Nagpur,Kamthi,,IND.20.19.4_1,IND.20.19_1,Kamthi,Taluk
+GADM2_359,Maharashtra,Nagpur,Katol,,IND.20.19.5_1,IND.20.19_1,Katol,Taluk
+GADM2_359,Maharashtra,Nagpur,Kuhi,,IND.20.19.6_1,IND.20.19_1,Kuhi,Taluk
+GADM2_359,Maharashtra,Nagpur,Mauda,,IND.20.19.7_1,IND.20.19_1,Mauda,Taluk
+GADM2_359,Maharashtra,Nagpur,Nagpur,,IND.20.19.8_1,IND.20.19_1,Nagpur,Taluk
+GADM2_359,Maharashtra,Nagpur,Narkher,,IND.20.19.9_1,IND.20.19_1,Narkher,Taluk
+GADM2_359,Maharashtra,Nagpur,Parsivni,,IND.20.19.10_1,IND.20.19_1,Parsivni,Taluk
+GADM2_359,Maharashtra,Nagpur,Ramtek,,IND.20.19.11_1,IND.20.19_1,Ramtek,Taluk
+GADM2_359,Maharashtra,Nagpur,Savner,,IND.20.19.12_1,IND.20.19_1,Savner,Taluk
+GADM2_359,Maharashtra,Nagpur,Umred,,IND.20.19.13_1,IND.20.19_1,Umred,Taluk
+GADM2_360,Maharashtra,Nanded,Bhokar,,IND.20.20.1_1,IND.20.20_1,Bhokar,Taluk
+GADM2_360,Maharashtra,Nanded,Biloli,,IND.20.20.2_1,IND.20.20_1,Biloli,Taluk
+GADM2_360,Maharashtra,Nanded,Diglur,,IND.20.20.3_1,IND.20.20_1,Diglur,Taluk
+GADM2_360,Maharashtra,Nanded,Hadgaon,,IND.20.20.4_1,IND.20.20_1,Hadgaon,Taluk
+GADM2_360,Maharashtra,Nanded,Kandahar,,IND.20.20.5_1,IND.20.20_1,Kandahar,Taluk
+GADM2_360,Maharashtra,Nanded,Kinwat,,IND.20.20.6_1,IND.20.20_1,Kinwat,Taluk
+GADM2_360,Maharashtra,Nanded,Mukher,,IND.20.20.7_1,IND.20.20_1,Mukher,Taluk
+GADM2_360,Maharashtra,Nanded,Nanded,,IND.20.20.8_1,IND.20.20_1,Nanded,Taluk
+GADM2_361,Maharashtra,Nandurbar,Akkalkuva,,IND.20.21.1_1,IND.20.21_1,Akkalkuva,Taluk
+GADM2_361,Maharashtra,Nandurbar,Dhadgaon,Akhrani,IND.20.21.2_1,IND.20.21_1,Dhadgaon,Taluk
+GADM2_361,Maharashtra,Nandurbar,Nandurbar,,IND.20.21.3_1,IND.20.21_1,Nandurbar,Taluk
+GADM2_361,Maharashtra,Nandurbar,Navapur,,IND.20.21.4_1,IND.20.21_1,Navapur,Taluk
+GADM2_361,Maharashtra,Nandurbar,Shahada,,IND.20.21.5_1,IND.20.21_1,Shahada,Taluk
+GADM2_361,Maharashtra,Nandurbar,Taloda,,IND.20.21.6_1,IND.20.21_1,Taloda,Taluk
+GADM2_362,Maharashtra,Nashik,Chandvad,,IND.20.22.1_1,IND.20.22_1,Chandvad,Taluk
+GADM2_362,Maharashtra,Nashik,Dindori,,IND.20.22.2_1,IND.20.22_1,Dindori,Taluk
+GADM2_362,Maharashtra,Nashik,Igatpuri,,IND.20.22.3_1,IND.20.22_1,Igatpuri,Taluk
+GADM2_362,Maharashtra,Nashik,Kalvan,,IND.20.22.4_1,IND.20.22_1,Kalvan,Taluk
+GADM2_362,Maharashtra,Nashik,Malegaon,,IND.20.22.5_1,IND.20.22_1,Malegaon,Taluk
+GADM2_362,Maharashtra,Nashik,Nandgaon,,IND.20.22.6_1,IND.20.22_1,Nandgaon,Taluk
+GADM2_362,Maharashtra,Nashik,Nashik,,IND.20.22.7_1,IND.20.22_1,Nashik,Taluk
+GADM2_362,Maharashtra,Nashik,Niphad,,IND.20.22.8_1,IND.20.22_1,Niphad,Taluk
+GADM2_362,Maharashtra,Nashik,Peint,,IND.20.22.9_1,IND.20.22_1,Peint,Taluk
+GADM2_362,Maharashtra,Nashik,Satana,Baglan,IND.20.22.10_1,IND.20.22_1,Satana,Taluk
+GADM2_362,Maharashtra,Nashik,Sinnar,,IND.20.22.11_1,IND.20.22_1,Sinnar,Taluk
+GADM2_362,Maharashtra,Nashik,Surgana,,IND.20.22.12_1,IND.20.22_1,Surgana,Taluk
+GADM2_362,Maharashtra,Nashik,Yeola,,IND.20.22.13_1,IND.20.22_1,Yeola,Taluk
+GADM2_363,Maharashtra,Osmanabad,Bhum,,IND.20.23.1_1,IND.20.23_1,Bhum,Taluk
+GADM2_363,Maharashtra,Osmanabad,Kallam,,IND.20.23.2_1,IND.20.23_1,Kallam,Taluk
+GADM2_363,Maharashtra,Osmanabad,Osmanabad,,IND.20.23.3_1,IND.20.23_1,Osmanabad,Taluk
+GADM2_363,Maharashtra,Osmanabad,Parenda,,IND.20.23.4_1,IND.20.23_1,Parenda,Taluk
+GADM2_363,Maharashtra,Osmanabad,Tuljapur,,IND.20.23.5_1,IND.20.23_1,Tuljapur,Taluk
+GADM2_363,Maharashtra,Osmanabad,Umarga,,IND.20.23.6_1,IND.20.23_1,Umarga,Taluk
+GADM2_364,Maharashtra,Palghar,Dahanu,,IND.20.24.1_1,IND.20.24_1,Dahanu,Taluk
+GADM2_364,Maharashtra,Palghar,Jawhar,,IND.20.24.2_1,IND.20.24_1,Jawhar,Taluk
+GADM2_364,Maharashtra,Palghar,Mokhada,Mokhadamahal,IND.20.24.3_1,IND.20.24_1,Mokhada,Taluk
+GADM2_364,Maharashtra,Palghar,Palghar,,IND.20.24.5_1,IND.20.24_1,Palghar,Taluk
+GADM2_364,Maharashtra,Palghar,Talasri,,IND.20.24.6_1,IND.20.24_1,Talasri,Taluk
+GADM2_364,Maharashtra,Palghar,Vada,,IND.20.24.7_1,IND.20.24_1,Vada,Taluk
+GADM2_364,Maharashtra,Palghar,Vasai,,IND.20.24.8_1,IND.20.24_1,Vasai,Taluk
+GADM2_365,Maharashtra,Parbhani,Gangakher,,IND.20.25.1_1,IND.20.25_1,Gangakher,Taluk
+GADM2_365,Maharashtra,Parbhani,Jintur,,IND.20.25.2_1,IND.20.25_1,Jintur,Taluk
+GADM2_365,Maharashtra,Parbhani,Parbhani,,IND.20.25.3_1,IND.20.25_1,Parbhani,Taluk
+GADM2_365,Maharashtra,Parbhani,Pathri,,IND.20.25.4_1,IND.20.25_1,Pathri,Taluk
+GADM2_366,Maharashtra,Pune,Baramati,,IND.20.26.1_1,IND.20.26_1,Baramati,Taluk
+GADM2_366,Maharashtra,Pune,Bhor,,IND.20.26.2_1,IND.20.26_1,Bhor,Taluk
+GADM2_366,Maharashtra,Pune,Daund,,IND.20.26.3_1,IND.20.26_1,Daund,Taluk
+GADM2_366,Maharashtra,Pune,Ghod,Ambegaon,IND.20.26.4_1,IND.20.26_1,Ghod,Taluk
+GADM2_366,Maharashtra,Pune,Indapur,,IND.20.26.5_1,IND.20.26_1,Indapur,Taluk
+GADM2_366,Maharashtra,Pune,Junnar,,IND.20.26.6_1,IND.20.26_1,Junnar,Taluk
+GADM2_366,Maharashtra,Pune,Paud,Mulshi,IND.20.26.8_1,IND.20.26_1,Paud,Taluk
+GADM2_366,Maharashtra,Pune,Rajgurunagar,Khed,IND.20.26.9_1,IND.20.26_1,Rajgurunagar,Taluk
+GADM2_366,Maharashtra,Pune,Sasvad,Purandhar,IND.20.26.10_1,IND.20.26_1,Sasvad,Taluk
+GADM2_366,Maharashtra,Pune,Shirur,,IND.20.26.11_1,IND.20.26_1,Shirur,Taluk
+GADM2_366,Maharashtra,Pune,Wadgaon,Maval,IND.20.26.12_1,IND.20.26_1,Wadgaon,Taluk
+GADM2_367,Maharashtra,Raigarh,Alibag,,IND.20.27.1_1,IND.20.27_1,Alibag,Taluk
+GADM2_367,Maharashtra,Raigarh,Khalapur,,IND.20.27.2_1,IND.20.27_1,Khalapur,Taluk
+GADM2_367,Maharashtra,Raigarh,Mahad,,IND.20.27.3_1,IND.20.27_1,Mahad,Taluk
+GADM2_367,Maharashtra,Raigarh,Mangaon,,IND.20.27.4_1,IND.20.27_1,Mangaon,Taluk
+GADM2_367,Maharashtra,Raigarh,Mhasla,,IND.20.27.5_1,IND.20.27_1,Mhasla,Taluk
+GADM2_367,Maharashtra,Raigarh,Pali,Sundargarh,IND.20.27.17_1,IND.20.27_1,Pali,Taluk
+GADM2_367,Maharashtra,Raigarh,Pen,,IND.20.27.18_1,IND.20.27_1,Pen,Taluk
+GADM2_367,Maharashtra,Raigarh,Poladpur,,IND.20.27.19_1,IND.20.27_1,Poladpur,Taluk
+GADM2_367,Maharashtra,Raigarh,Roha,,IND.20.27.20_1,IND.20.27_1,Roha,Taluk
+GADM2_368,Maharashtra,Ratnagiri,Chiplun,,IND.20.28.1_1,IND.20.28_1,Chiplun,Taluk
+GADM2_368,Maharashtra,Ratnagiri,Dapoli,,IND.20.28.2_1,IND.20.28_1,Dapoli,Taluk
+GADM2_368,Maharashtra,Ratnagiri,Devrukh,Sangameshwar,IND.20.28.3_1,IND.20.28_1,Devrukh,Taluk
+GADM2_368,Maharashtra,Ratnagiri,Guhagar,,IND.20.28.4_1,IND.20.28_1,Guhagar,Taluk
+GADM2_368,Maharashtra,Ratnagiri,Khed,,IND.20.28.5_1,IND.20.28_1,Khed,Taluk
+GADM2_368,Maharashtra,Ratnagiri,Lanja,,IND.20.28.6_1,IND.20.28_1,Lanja,Taluk
+GADM2_368,Maharashtra,Ratnagiri,Mandangarh,,IND.20.28.7_1,IND.20.28_1,Mandangarh,Taluk
+GADM2_368,Maharashtra,Ratnagiri,Rajapur,,IND.20.28.8_1,IND.20.28_1,Rajapur,Taluk
+GADM2_368,Maharashtra,Ratnagiri,Ratnagiri,,IND.20.28.9_1,IND.20.28_1,Ratnagiri,Taluk
+GADM2_369,Maharashtra,Sangli,Atpadi,,IND.20.29.1_1,IND.20.29_1,Atpadi,Taluk
+GADM2_369,Maharashtra,Sangli,Islampur,Valva,IND.20.29.2_1,IND.20.29_1,Islampur,Taluk
+GADM2_369,Maharashtra,Sangli,Jath,,IND.20.29.3_1,IND.20.29_1,Jath,Taluk
+GADM2_369,Maharashtra,Sangli,Kavathe Mahankal,,IND.20.29.4_1,IND.20.29_1,KavatheMahankal,Taluk
+GADM2_369,Maharashtra,Sangli,Sangli,Miraj,IND.20.29.5_1,IND.20.29_1,Sangli,Taluk
+GADM2_369,Maharashtra,Sangli,Shirala,,IND.20.29.6_1,IND.20.29_1,Shirala,Taluk
+GADM2_369,Maharashtra,Sangli,Tasgaon,,IND.20.29.7_1,IND.20.29_1,Tasgaon,Taluk
+GADM2_369,Maharashtra,Sangli,Vite,Khanapur,IND.20.29.8_1,IND.20.29_1,Vite,Taluk
+GADM2_370,Maharashtra,Satara,Dahivadi,Man,IND.20.30.1_1,IND.20.30_1,Dahivadi,Taluk
+GADM2_370,Maharashtra,Satara,Karad,,IND.20.30.2_1,IND.20.30_1,Karad,Taluk
+GADM2_370,Maharashtra,Satara,Koregaon,,IND.20.30.3_1,IND.20.30_1,Koregaon,Taluk
+GADM2_370,Maharashtra,Satara,Mahabaleshwar,,IND.20.30.4_1,IND.20.30_1,Mahabaleshwar,Taluk
+GADM2_370,Maharashtra,Satara,Medha,Javli,IND.20.30.5_1,IND.20.30_1,Medha,Taluk
+GADM2_370,Maharashtra,Satara,Patan,,IND.20.30.6_1,IND.20.30_1,Patan,Taluk
+GADM2_370,Maharashtra,Satara,Phaltan,,IND.20.30.7_1,IND.20.30_1,Phaltan,Taluk
+GADM2_370,Maharashtra,Satara,Satara,,IND.20.30.8_1,IND.20.30_1,Satara,Taluk
+GADM2_370,Maharashtra,Satara,Shirwal,Khandala,IND.20.30.9_1,IND.20.30_1,Shirwal,Taluk
+GADM2_370,Maharashtra,Satara,Vaduj,Khatao,IND.20.30.10_1,IND.20.30_1,Vaduj,Taluk
+GADM2_370,Maharashtra,Satara,Wai,,IND.20.30.11_1,IND.20.30_1,Wai,Taluk
+GADM2_371,Maharashtra,Sindhudurg,Devgarh,,IND.20.31.1_1,IND.20.31_1,Devgarh,Taluk
+GADM2_371,Maharashtra,Sindhudurg,Kankauli,Kankaulimahal,IND.20.31.2_1,IND.20.31_1,Kankauli,Taluk
+GADM2_371,Maharashtra,Sindhudurg,Kudal,Orosbudrukh,IND.20.31.3_1,IND.20.31_1,Kudal,Taluk
+GADM2_371,Maharashtra,Sindhudurg,Malvan,,IND.20.31.4_1,IND.20.31_1,Malvan,Taluk
+GADM2_371,Maharashtra,Sindhudurg,Savantvadi,,IND.20.31.5_1,IND.20.31_1,Savantvadi,Taluk
+GADM2_371,Maharashtra,Sindhudurg,Vaibhavwadi,,IND.20.31.6_1,IND.20.31_1,Vaibhavwadi,Taluk
+GADM2_371,Maharashtra,Sindhudurg,Vengurla,,IND.20.31.7_1,IND.20.31_1,Vengurla,Taluk
+GADM2_372,Maharashtra,Solapur,Akalkot,,IND.20.32.1_1,IND.20.32_1,Akalkot,Taluk
+GADM2_372,Maharashtra,Solapur,Barsi,,IND.20.32.2_1,IND.20.32_1,Barsi,Taluk
+GADM2_372,Maharashtra,Solapur,Karmal,,IND.20.32.3_1,IND.20.32_1,Karmal,Taluk
+GADM2_372,Maharashtra,Solapur,Madha,,IND.20.32.4_1,IND.20.32_1,Madha,Taluk
+GADM2_372,Maharashtra,Solapur,Malsiras,,IND.20.32.5_1,IND.20.32_1,Malsiras,Taluk
+GADM2_372,Maharashtra,Solapur,Mangalwedha,,IND.20.32.6_1,IND.20.32_1,Mangalwedha,Taluk
+GADM2_372,Maharashtra,Solapur,Mohol,,IND.20.32.7_1,IND.20.32_1,Mohol,Taluk
+GADM2_372,Maharashtra,Solapur,Pandharpur,,IND.20.32.9_1,IND.20.32_1,Pandharpur,Taluk
+GADM2_372,Maharashtra,Solapur,Sangole,,IND.20.32.10_1,IND.20.32_1,Sangole,Taluk
+GADM2_372,Maharashtra,Solapur,Solapur,Northsolapur,IND.20.32.11_1,IND.20.32_1,Solapur,Taluk
+GADM2_373,Maharashtra,Thane,Bhiwandi,,IND.20.33.1_1,IND.20.33_1,Bhiwandi,Taluk
+GADM2_373,Maharashtra,Thane,Kalyan,,IND.20.33.2_1,IND.20.33_1,Kalyan,Taluk
+GADM2_373,Maharashtra,Thane,Murbad,,IND.20.33.3_1,IND.20.33_1,Murbad,Taluk
+GADM2_373,Maharashtra,Thane,Shahapur,,IND.20.33.6_1,IND.20.33_1,Shahapur,Taluk
+GADM2_373,Maharashtra,Thane,Thane,,IND.20.33.7_1,IND.20.33_1,Thane,Taluk
+GADM2_373,Maharashtra,Thane,Ulhasnagar,,IND.20.33.8_1,IND.20.33_1,Ulhasnagar,Taluk
+GADM2_374,Maharashtra,Wardha,Arvi,,IND.20.34.1_1,IND.20.34_1,Arvi,Taluk
+GADM2_374,Maharashtra,Wardha,Ashti,,IND.20.34.2_1,IND.20.34_1,Ashti,Taluk
+GADM2_374,Maharashtra,Wardha,Deoli,,IND.20.34.3_1,IND.20.34_1,Deoli,Taluk
+GADM2_374,Maharashtra,Wardha,Hinganghat,,IND.20.34.4_1,IND.20.34_1,Hinganghat,Taluk
+GADM2_374,Maharashtra,Wardha,Karanja,,IND.20.34.5_1,IND.20.34_1,Karanja,Taluk
+GADM2_374,Maharashtra,Wardha,Samudrapur,,IND.20.34.6_1,IND.20.34_1,Samudrapur,Taluk
+GADM2_374,Maharashtra,Wardha,Selu,,IND.20.34.7_1,IND.20.34_1,Selu,Taluk
+GADM2_374,Maharashtra,Wardha,Wardha,,IND.20.34.8_1,IND.20.34_1,Wardha,Taluk
+GADM2_375,Maharashtra,Washim,Karanja,,IND.20.35.1_1,IND.20.35_1,Karanja,Taluk
+GADM2_375,Maharashtra,Washim,Malegaon,,IND.20.35.2_1,IND.20.35_1,Malegaon,Taluk
+GADM2_375,Maharashtra,Washim,Mangrul Pir,Mangrul,IND.20.35.3_1,IND.20.35_1,MangrulPir,Taluk
+GADM2_375,Maharashtra,Washim,Manora,,IND.20.35.4_1,IND.20.35_1,Manora,Taluk
+GADM2_375,Maharashtra,Washim,Risod,,IND.20.35.5_1,IND.20.35_1,Risod,Taluk
+GADM2_375,Maharashtra,Washim,Washim,,IND.20.35.6_1,IND.20.35_1,Washim,Taluk
+GADM2_376,Maharashtra,Yavatmal,Babulgaon,,IND.20.36.1_1,IND.20.36_1,Babulgaon,Taluk
+GADM2_376,Maharashtra,Yavatmal,Darwha,,IND.20.36.2_1,IND.20.36_1,Darwha,Taluk
+GADM2_376,Maharashtra,Yavatmal,Digras,,IND.20.36.3_1,IND.20.36_1,Digras,Taluk
+GADM2_376,Maharashtra,Yavatmal,Ghatanji,,IND.20.36.4_1,IND.20.36_1,Ghatanji,Taluk
+GADM2_376,Maharashtra,Yavatmal,Kalam,,IND.20.36.5_1,IND.20.36_1,Kalam,Taluk
+GADM2_376,Maharashtra,Yavatmal,Mahagaon,,IND.20.36.6_1,IND.20.36_1,Mahagaon,Taluk
+GADM2_376,Maharashtra,Yavatmal,Maregaon,,IND.20.36.7_1,IND.20.36_1,Maregaon,Taluk
+GADM2_376,Maharashtra,Yavatmal,Ner,,IND.20.36.8_1,IND.20.36_1,Ner,Taluk
+GADM2_376,Maharashtra,Yavatmal,Pandharkawada,,IND.20.36.9_1,IND.20.36_1,Pandharkawada,Taluk
+GADM2_376,Maharashtra,Yavatmal,Pusad,,IND.20.36.10_1,IND.20.36_1,Pusad,Taluk
+GADM2_376,Maharashtra,Yavatmal,Ralegaon,,IND.20.36.11_1,IND.20.36_1,Ralegaon,Taluk
+GADM2_376,Maharashtra,Yavatmal,Umarkhed,,IND.20.36.12_1,IND.20.36_1,Umarkhed,Taluk
+GADM2_376,Maharashtra,Yavatmal,Wani,,IND.20.36.13_1,IND.20.36_1,Wani,Taluk
+GADM2_376,Maharashtra,Yavatmal,Yavatmal,,IND.20.36.14_1,IND.20.36_1,Yavatmal,Taluk
+GADM2_377,Manipur,Bishnupur,Bishnupur,,IND.21.1.1_1,IND.21.1_1,Bishnupur,Taluk
+GADM2_377,Manipur,Bishnupur,Moirang,,IND.21.1.2_1,IND.21.1_1,Moirang,Taluk
+GADM2_378,Manipur,Chandel,Chakpikarong,,IND.21.2.1_1,IND.21.2_1,Chakpikarong,Taluk
+GADM2_378,Manipur,Chandel,Chandel,,IND.21.2.2_1,IND.21.2_1,Chandel,Taluk
+GADM2_378,Manipur,Chandel,Tengnoupal,,IND.21.2.3_1,IND.21.2_1,Tengnoupal,Taluk
+GADM2_379,Manipur,Churachandpur,Churachandpur,,IND.21.3.1_1,IND.21.3_1,Churachandpur,Taluk
+GADM2_379,Manipur,Churachandpur,Henglep,,IND.21.3.2_1,IND.21.3_1,Henglep,Taluk
+GADM2_379,Manipur,Churachandpur,Parbung,,IND.21.3.3_1,IND.21.3_1,Parbung,Taluk
+GADM2_379,Manipur,Churachandpur,Thanlon,,IND.21.3.4_1,IND.21.3_1,Thanlon,Taluk
+GADM2_379,Manipur,Churachandpur,Thinghat,,IND.21.3.5_1,IND.21.3_1,Thinghat,Taluk
+GADM2_381,Manipur,Imphal West,Imphal,Imphalwesti,IND.21.5.1_1,IND.21.5_1,Imphal,Taluk
+GADM2_382,Manipur,Senapati,Kangpokpi,,IND.21.6.1_1,IND.21.6_1,Kangpokpi,Taluk
+GADM2_382,Manipur,Senapati,Karong,Tadubi,IND.21.6.2_1,IND.21.6_1,Karong,Taluk
+GADM2_382,Manipur,Senapati,Saikul,,IND.21.6.3_1,IND.21.6_1,Saikul,Taluk
+GADM2_383,Manipur,Tamenglong,Nungba,,IND.21.7.1_1,IND.21.7_1,Nungba,Taluk
+GADM2_383,Manipur,Tamenglong,Tamei,,IND.21.7.2_1,IND.21.7_1,Tamei,Taluk
+GADM2_383,Manipur,Tamenglong,Tamenglong,,IND.21.7.3_1,IND.21.7_1,Tamenglong,Taluk
+GADM2_383,Manipur,Tamenglong,Tousem,,IND.21.7.4_1,IND.21.7_1,Tousem,Taluk
+GADM2_384,Manipur,Thoubal,Kakching,,IND.21.8.1_1,IND.21.8_1,Kakching,Taluk
+GADM2_384,Manipur,Thoubal,Thoubal,,IND.21.8.2_1,IND.21.8_1,Thoubal,Taluk
+GADM2_385,Manipur,Ukhrul,Chingai,Ukhrulnorth,IND.21.9.1_1,IND.21.9_1,Chingai,Taluk
+GADM2_385,Manipur,Ukhrul,Kamjong,,IND.21.9.2_1,IND.21.9_1,Kamjong,Taluk
+GADM2_385,Manipur,Ukhrul,Kasom Khullen,,IND.21.9.3_1,IND.21.9_1,KasomKhullen,Taluk
+GADM2_385,Manipur,Ukhrul,Phungyar,,IND.21.9.4_1,IND.21.9_1,Phungyar,Taluk
+GADM2_385,Manipur,Ukhrul,Ukhrul,Ukhrulcentral,IND.21.9.5_1,IND.21.9_1,Ukhrul,Taluk
+GADM2_386,Meghalaya,East Garo Hills,Williamnagar,Eastgarohills,IND.22.1.1_1,IND.22.1_1,Williamnagar,Taluk
+GADM2_387,Meghalaya,East Khasi Hills,Shillong,Eastkhasihills,IND.22.2.1_1,IND.22.2_1,Shillong,Taluk
+GADM2_388,Meghalaya,Jaintia Hills,Jowai,Jaintiahills,IND.22.3.1_1,IND.22.3_1,Jowai,Taluk
+GADM2_389,Meghalaya,North Garo Hills,Williamnagar,Eastgarohills,IND.22.4.1_1,IND.22.4_1,Williamnagar,Taluk
+GADM2_390,Meghalaya,Ri Bhoi,Ri-Bhoi,,IND.22.5.1_1,IND.22.5_1,Ri-Bhoi,Taluk
+GADM2_391,Meghalaya,South Garo Hills,South Garo Hills,,IND.22.6.1_1,IND.22.6_1,SouthGaroHills,Taluk
+GADM2_392,Meghalaya,South West Garo Hills,Tura,Westgarohills,IND.22.7.1_1,IND.22.7_1,Tura,Taluk
+GADM2_393,Meghalaya,South West Khasi Hills,Nongstoin,Westkhasihills,IND.22.8.1_1,IND.22.8_1,Nongstoin,Taluk
+GADM2_394,Meghalaya,West Garo Hills,Tura,Westgarohills,IND.22.9.1_1,IND.22.9_1,Tura,Taluk
+GADM2_394,Meghalaya,West Garo Hills,Williamnagar,Eastgarohills,IND.22.9.2_1,IND.22.9_1,Williamnagar,Taluk
+GADM2_395,Meghalaya,West Khasi Hills,Nongstoin,Westkhasihills,IND.22.10.1_1,IND.22.10_1,Nongstoin,Taluk
+GADM2_396,Mizoram,Aizawl,Aizawl,,IND.23.1.1_1,IND.23.1_1,Aizawl,Taluk
+GADM2_397,Mizoram,Champhai,Champhai,,IND.23.2.1_1,IND.23.2_1,Champhai,Taluk
+GADM2_398,Mizoram,Kolasib,Kolasib,,IND.23.3.1_1,IND.23.3_1,Kolasib,Taluk
+GADM2_399,Mizoram,Lawangtlai,Chawngte,,IND.23.4.1_1,IND.23.4_1,Chawngte,Taluk
+GADM2_399,Mizoram,Lawangtlai,Lawngtlai,,IND.23.4.2_1,IND.23.4_1,Lawngtlai,Taluk
+GADM2_400,Mizoram,Lunglei,Lunglei,,IND.23.5.1_1,IND.23.5_1,Lunglei,Taluk
+GADM2_400,Mizoram,Lunglei,Tlabung,,IND.23.5.2_1,IND.23.5_1,Tlabung,Taluk
+GADM2_401,Mizoram,Mamit,Mamit,,IND.23.6.1_1,IND.23.6_1,Mamit,Taluk
+GADM2_402,Mizoram,Saiha,Saiha,,IND.23.7.1_1,IND.23.7_1,Saiha,Taluk
+GADM2_403,Mizoram,Serchhip,Aizawl,,IND.23.8.1_1,IND.23.8_1,Aizawl,Taluk
+GADM2_404,NCT of Delhi,West,Delhi,,IND.25.1.1_1,IND.25.1_1,Delhi,Taluk
+GADM2_405,Nagaland,Dimapur,Henima,Kohima,IND.24.1.1_1,IND.24.1_1,Henima,Taluk
+GADM2_406,Nagaland,Kiphire,Tuensang,,IND.24.2.1_1,IND.24.2_1,Tuensang,Taluk
+GADM2_407,Nagaland,Kohima,Henima,Kohima,IND.24.3.1_1,IND.24.3_1,Henima,Taluk
+GADM2_408,Nagaland,Longleng,Tuensang,,IND.24.4.1_1,IND.24.4_1,Tuensang,Taluk
+GADM2_409,Nagaland,Mokokchung,Mokokchung,,IND.24.5.1_1,IND.24.5_1,Mokokchung,Taluk
+GADM2_410,Nagaland,Mon,Mon,,IND.24.6.1_1,IND.24.6_1,Mon,Taluk
+GADM2_411,Nagaland,Peren,Henima,Kohima,IND.24.7.1_1,IND.24.7_1,Henima,Taluk
+GADM2_412,Nagaland,Phek,Phek,,IND.24.8.1_1,IND.24.8_1,Phek,Taluk
+GADM2_413,Nagaland,Tuensang,Tuensang,,IND.24.9.1_1,IND.24.9_1,Tuensang,Taluk
+GADM2_414,Nagaland,Wokha,Wokha,,IND.24.10.1_1,IND.24.10_1,Wokha,Taluk
+GADM2_415,Nagaland,Zunheboto,Zunheboto,,IND.24.11.1_1,IND.24.11_1,Zunheboto,Taluk
+GADM2_416,Odisha,Anugul,Anugul,,IND.26.1.1_1,IND.26.1_1,Anugul,Taluk
+GADM2_416,Odisha,Anugul,Athamallik,,IND.26.1.2_1,IND.26.1_1,Athamallik,Taluk
+GADM2_416,Odisha,Anugul,Pala Laharha,,IND.26.1.3_1,IND.26.1_1,PalaLaharha,Taluk
+GADM2_416,Odisha,Anugul,Talcher,,IND.26.1.4_1,IND.26.1_1,Talcher,Taluk
+GADM2_417,Odisha,Balangir,Balangir,,IND.26.2.1_1,IND.26.2_1,Balangir,Taluk
+GADM2_417,Odisha,Balangir,Patnagarh,,IND.26.2.2_1,IND.26.2_1,Patnagarh,Taluk
+GADM2_417,Odisha,Balangir,Titlagarh,,IND.26.2.3_1,IND.26.2_1,Titlagarh,Taluk
+GADM2_418,Odisha,Baleshwar,Baleshwar,,IND.26.3.1_1,IND.26.3_1,Baleshwar,Taluk
+GADM2_418,Odisha,Baleshwar,Nilagiri,,IND.26.3.2_1,IND.26.3_1,Nilagiri,Taluk
+GADM2_419,Odisha,Bargarh,Bargarh,,IND.26.4.1_1,IND.26.4_1,Bargarh,Taluk
+GADM2_419,Odisha,Bargarh,Padmapur,,IND.26.4.2_1,IND.26.4_1,Padmapur,Taluk
+GADM2_420,Odisha,Bauda,Bauda,,IND.26.5.1_1,IND.26.5_1,Bauda,Taluk
+GADM2_421,Odisha,Bhadrak,Bhadrak,,IND.26.6.1_1,IND.26.6_1,Bhadrak,Taluk
+GADM2_422,Odisha,Cuttack,Athagarh,,IND.26.7.1_1,IND.26.7_1,Athagarh,Taluk
+GADM2_422,Odisha,Cuttack,Banki,,IND.26.7.2_1,IND.26.7_1,Banki,Taluk
+GADM2_422,Odisha,Cuttack,Cuttack,,IND.26.7.3_1,IND.26.7_1,Cuttack,Taluk
+GADM2_423,Odisha,Debagarh,Deogarh,,IND.26.8.1_1,IND.26.8_1,Deogarh,Taluk
+GADM2_424,Odisha,Dhenkanal,Dhenkanal,,IND.26.9.1_1,IND.26.9_1,Dhenkanal,Taluk
+GADM2_424,Odisha,Dhenkanal,Hindola,,IND.26.9.2_1,IND.26.9_1,Hindola,Taluk
+GADM2_424,Odisha,Dhenkanal,Kamakhyanagar,,IND.26.9.3_1,IND.26.9_1,Kamakhyanagar,Taluk
+GADM2_425,Odisha,Gajapati,Paralakhemundi,,IND.26.10.1_1,IND.26.10_1,Paralakhemundi,Taluk
+GADM2_426,Odisha,Ganjam,Brahmapur,,IND.26.11.1_1,IND.26.11_1,Brahmapur,Taluk
+GADM2_426,Odisha,Ganjam,Chatrapur,,IND.26.11.2_1,IND.26.11_1,Chatrapur,Taluk
+GADM2_427,Odisha,Jagatsinghapur,Jagatsinghpur,,IND.26.12.1_1,IND.26.12_1,Jagatsinghpur,Taluk
+GADM2_428,Odisha,Jajapur,Jajapur,,IND.26.13.1_1,IND.26.13_1,Jajapur,Taluk
+GADM2_429,Odisha,Jharsuguda,Jharsuguda,,IND.26.14.1_1,IND.26.14_1,Jharsuguda,Taluk
+GADM2_430,Odisha,Kalahandi,Bhawanipatna,,IND.26.15.1_1,IND.26.15_1,Bhawanipatna,Taluk
+GADM2_430,Odisha,Kalahandi,Dharamgarh,,IND.26.15.2_1,IND.26.15_1,Dharamgarh,Taluk
+GADM2_431,Odisha,Kandhamal,Ghumsur,Baligurha,IND.26.16.1_1,IND.26.16_1,Ghumsur,Taluk
+GADM2_431,Odisha,Kandhamal,Phulbani,Khondmals,IND.26.16.2_1,IND.26.16_1,Phulbani,Taluk
+GADM2_432,Odisha,Kendrapara,Kendraparha,,IND.26.17.1_1,IND.26.17_1,Kendraparha,Taluk
+GADM2_433,Odisha,Kendujhar,Anandapur,,IND.26.18.1_1,IND.26.18_1,Anandapur,Taluk
+GADM2_433,Odisha,Kendujhar,Champua,,IND.26.18.2_1,IND.26.18_1,Champua,Taluk
+GADM2_433,Odisha,Kendujhar,Kendujhar,,IND.26.18.3_1,IND.26.18_1,Kendujhar,Taluk
+GADM2_434,Odisha,Khordha,Bhubaneshwar,,IND.26.19.1_1,IND.26.19_1,Bhubaneshwar,Taluk
+GADM2_434,Odisha,Khordha,Khordha,,IND.26.19.2_1,IND.26.19_1,Khordha,Taluk
+GADM2_435,Odisha,Koraput,Jaypur,,IND.26.20.1_1,IND.26.20_1,Jaypur,Taluk
+GADM2_435,Odisha,Koraput,Koraput,,IND.26.20.2_1,IND.26.20_1,Koraput,Taluk
+GADM2_436,Odisha,Malkangiri,Malakanagiri,,IND.26.21.1_1,IND.26.21_1,Malakanagiri,Taluk
+GADM2_437,Odisha,Mayurbhanj,Baripada,,IND.26.22.1_1,IND.26.22_1,Baripada,Taluk
+GADM2_437,Odisha,Mayurbhanj,Panchpir,,IND.26.22.2_1,IND.26.22_1,Panchpir,Taluk
+GADM2_437,Odisha,Mayurbhanj,Rai,Bamanghati,IND.26.22.3_1,IND.26.22_1,Rai,Taluk
+GADM2_437,Odisha,Mayurbhanj,Udala,Kaptipada,IND.26.22.4_1,IND.26.22_1,Udala,Taluk
+GADM2_438,Odisha,Nabarangapur,Nabarangapur,,IND.26.23.1_1,IND.26.23_1,Nabarangapur,Taluk
+GADM2_439,Odisha,Nayagarh,Nayagarh,,IND.26.24.1_1,IND.26.24_1,Nayagarh,Taluk
+GADM2_440,Odisha,Nuapada,Nuaparha,,IND.26.25.1_1,IND.26.25_1,Nuaparha,Taluk
+GADM2_441,Odisha,Puri,Puri,,IND.26.26.2_1,IND.26.26_1,Puri,Taluk
+GADM2_442,Odisha,Rayagada,Gunupur,,IND.26.27.1_1,IND.26.27_1,Gunupur,Taluk
+GADM2_442,Odisha,Rayagada,Rayagarha,,IND.26.27.2_1,IND.26.27_1,Rayagarha,Taluk
+GADM2_443,Odisha,Sambalpur,Kuchinda,,IND.26.28.1_1,IND.26.28_1,Kuchinda,Taluk
+GADM2_443,Odisha,Sambalpur,Redhakhol,,IND.26.28.2_1,IND.26.28_1,Redhakhol,Taluk
+GADM2_443,Odisha,Sambalpur,Sambalpur,,IND.26.28.3_1,IND.26.28_1,Sambalpur,Taluk
+GADM2_444,Odisha,Subarnapur,Sonapur,,IND.26.29.1_1,IND.26.29_1,Sonapur,Taluk
+GADM2_445,Odisha,Sundargarh,Banei,,IND.26.30.1_1,IND.26.30_1,Banei,Taluk
+GADM2_445,Odisha,Sundargarh,Panposh,,IND.26.30.2_1,IND.26.30_1,Panposh,Taluk
+GADM2_445,Odisha,Sundargarh,Sundargarh,,IND.26.30.3_1,IND.26.30_1,Sundargarh,Taluk
+GADM2_446,Puducherry,Karaikal,Karaikal,Karaikkal|Karikal,IND.27.1.1_1,IND.27.1_1,Karaikal,Taluk
+GADM2_447,Puducherry,Mahe,Mahe,,IND.27.2.1_1,IND.27.2_1,Mahe,Taluk
+GADM2_448,Puducherry,Puducherry,Puducherry,Pondicherry|Puduchcheri|Pondiché,IND.27.3.1_1,IND.27.3_1,Puducherry,Taluk
+GADM2_449,Puducherry,Yanam,Yanam,Yanaon,IND.27.4.1_1,IND.27.4_1,Yanam,Taluk
+GADM2_450,Punjab,Amritsar,Ajnala,,IND.28.1.1_1,IND.28.1_1,Ajnala,Taluk
+GADM2_450,Punjab,Amritsar,Baba Bakala,Amritsar,IND.28.1.2_1,IND.28.1_1,BabaBakala,Taluk
+GADM2_451,Punjab,Barnala,Barnala,,IND.28.2.1_1,IND.28.2_1,Barnala,Taluk
+GADM2_452,Punjab,Bathinda,Bathinda,,IND.28.3.1_1,IND.28.3_1,Bathinda,Taluk
+GADM2_452,Punjab,Bathinda,Rampura Phul,,IND.28.3.2_1,IND.28.3_1,RampuraPhul,Taluk
+GADM2_452,Punjab,Bathinda,Talwandi Sabo,,IND.28.3.3_1,IND.28.3_1,TalwandiSabo,Taluk
+GADM2_453,Punjab,Faridkot,Faridkot,,IND.28.4.1_1,IND.28.4_1,Faridkot,Taluk
+GADM2_454,Punjab,Fatehgarh Sahib,Sirhind,,IND.28.5.1_1,IND.28.5_1,Sirhind,Taluk
+GADM2_455,Punjab,Fazilka,Abohar,,IND.28.6.1_1,IND.28.6_1,Abohar,Taluk
+GADM2_455,Punjab,Fazilka,Fazilka,,IND.28.6.2_1,IND.28.6_1,Fazilka,Taluk
+GADM2_456,Punjab,Firozpur,Firozpur,,IND.28.7.1_1,IND.28.7_1,Firozpur,Taluk
+GADM2_456,Punjab,Firozpur,Zira,,IND.28.7.2_1,IND.28.7_1,Zira,Taluk
+GADM2_457,Punjab,Gurdaspur,Batala,,IND.28.8.1_1,IND.28.8_1,Batala,Taluk
+GADM2_457,Punjab,Gurdaspur,Gurdaspur,,IND.28.8.2_1,IND.28.8_1,Gurdaspur,Taluk
+GADM2_458,Punjab,Hoshiarpur,Dasua,,IND.28.9.1_1,IND.28.9_1,Dasua,Taluk
+GADM2_458,Punjab,Hoshiarpur,Garhshankar,,IND.28.9.2_1,IND.28.9_1,Garhshankar,Taluk
+GADM2_458,Punjab,Hoshiarpur,Hoshiarpur,,IND.28.9.3_1,IND.28.9_1,Hoshiarpur,Taluk
+GADM2_459,Punjab,Jalandhar,Jalandhar,,IND.28.10.1_1,IND.28.10_1,Jalandhar,Taluk
+GADM2_459,Punjab,Jalandhar,Nakodar,,IND.28.10.2_1,IND.28.10_1,Nakodar,Taluk
+GADM2_459,Punjab,Jalandhar,Phillaur,,IND.28.10.3_1,IND.28.10_1,Phillaur,Taluk
+GADM2_460,Punjab,Kapurthala,Kapurthala,,IND.28.11.1_1,IND.28.11_1,Kapurthala,Taluk
+GADM2_460,Punjab,Kapurthala,Phagwara,,IND.28.11.2_1,IND.28.11_1,Phagwara,Taluk
+GADM2_460,Punjab,Kapurthala,Sultanpur Lodhi,,IND.28.11.3_1,IND.28.11_1,SultanpurLodhi,Taluk
+GADM2_461,Punjab,Ludhiana,Jagraon,,IND.28.12.1_1,IND.28.12_1,Jagraon,Taluk
+GADM2_461,Punjab,Ludhiana,Khanna,,IND.28.12.2_1,IND.28.12_1,Khanna,Taluk
+GADM2_461,Punjab,Ludhiana,Ludhiana,,IND.28.12.3_1,IND.28.12_1,Ludhiana,Taluk
+GADM2_461,Punjab,Ludhiana,Samrala,,IND.28.12.4_1,IND.28.12_1,Samrala,Taluk
+GADM2_462,Punjab,Mansa,Mansa,,IND.28.13.1_1,IND.28.13_1,Mansa,Taluk
+GADM2_463,Punjab,Moga,Moga,,IND.28.14.1_1,IND.28.14_1,Moga,Taluk
+GADM2_464,Punjab,Muktsar,Muktsar,,IND.28.15.1_1,IND.28.15_1,Muktsar,Taluk
+GADM2_465,Punjab,Pathankot,Pathankot,,IND.28.16.1_1,IND.28.16_1,Pathankot,Taluk
+GADM2_466,Punjab,Patiala,Nabha,,IND.28.17.2_1,IND.28.17_1,Nabha,Taluk
+GADM2_466,Punjab,Patiala,Patiala,,IND.28.17.3_1,IND.28.17_1,Patiala,Taluk
+GADM2_466,Punjab,Patiala,Rajpura,,IND.28.17.4_1,IND.28.17_1,Rajpura,Taluk
+GADM2_466,Punjab,Patiala,Samana,,IND.28.17.5_1,IND.28.17_1,Samana,Taluk
+GADM2_467,Punjab,Rupnagar,Anandpur Sahib,,IND.28.18.1_1,IND.28.18_1,AnandpurSahib,Taluk
+GADM2_467,Punjab,Rupnagar,Rupnagar,,IND.28.18.2_1,IND.28.18_1,Rupnagar,Taluk
+GADM2_468,Punjab,Sahibzada Ajit Singh Nagar,Kharar,,IND.28.19.1_1,IND.28.19_1,Kharar,Taluk
+GADM2_468,Punjab,Sahibzada Ajit Singh Nagar,Rajpura,,IND.28.19.2_1,IND.28.19_1,Rajpura,Taluk
+GADM2_469,Punjab,Sangrur,Maler Kotla,,IND.28.20.1_1,IND.28.20_1,MalerKotla,Taluk
+GADM2_469,Punjab,Sangrur,Sangrur,,IND.28.20.2_1,IND.28.20_1,Sangrur,Taluk
+GADM2_469,Punjab,Sangrur,Sunam,,IND.28.20.3_1,IND.28.20_1,Sunam,Taluk
+GADM2_470,Punjab,Shahid Bhagat Singh Nagar,Balachaur,,IND.28.21.1_1,IND.28.21_1,Balachaur,Taluk
+GADM2_470,Punjab,Shahid Bhagat Singh Nagar,Nawashahr,,IND.28.21.2_1,IND.28.21_1,Nawashahr,Taluk
+GADM2_471,Punjab,Tarn Taran,Patti,,IND.28.22.1_1,IND.28.22_1,Patti,Taluk
+GADM2_471,Punjab,Tarn Taran,Tarn Taran,,IND.28.22.2_1,IND.28.22_1,TarnTaran,Taluk
+GADM2_472,Rajasthan,Ajmer,Ajmer,,IND.29.1.1_1,IND.29.1_1,Ajmer,Taluk
+GADM2_472,Rajasthan,Ajmer,Beawar,,IND.29.1.2_1,IND.29.1_1,Beawar,Taluk
+GADM2_472,Rajasthan,Ajmer,Kekri,,IND.29.1.3_1,IND.29.1_1,Kekri,Taluk
+GADM2_472,Rajasthan,Ajmer,Kishangarh,,IND.29.1.4_1,IND.29.1_1,Kishangarh,Taluk
+GADM2_472,Rajasthan,Ajmer,Nasirabad,,IND.29.1.7_1,IND.29.1_1,Nasirabad,Taluk
+GADM2_472,Rajasthan,Ajmer,Sarwar,,IND.29.1.8_1,IND.29.1_1,Sarwar,Taluk
+GADM2_473,Rajasthan,Alwar,Alwar,,IND.29.2.1_1,IND.29.2_1,Alwar,Taluk
+GADM2_473,Rajasthan,Alwar,Bahror,,IND.29.2.2_1,IND.29.2_1,Bahror,Taluk
+GADM2_473,Rajasthan,Alwar,Bansur,,IND.29.2.3_1,IND.29.2_1,Bansur,Taluk
+GADM2_473,Rajasthan,Alwar,Kishangarh Bas,,IND.29.2.4_1,IND.29.2_1,KishangarhBas,Taluk
+GADM2_473,Rajasthan,Alwar,Lachhmangarh,,IND.29.2.5_1,IND.29.2_1,Lachhmangarh,Taluk
+GADM2_473,Rajasthan,Alwar,Mandawar,,IND.29.2.6_1,IND.29.2_1,Mandawar,Taluk
+GADM2_473,Rajasthan,Alwar,Rajgarh,,IND.29.2.7_1,IND.29.2_1,Rajgarh,Taluk
+GADM2_473,Rajasthan,Alwar,Ramgarh,,IND.29.2.8_1,IND.29.2_1,Ramgarh,Taluk
+GADM2_473,Rajasthan,Alwar,Thana Gazi,,IND.29.2.9_1,IND.29.2_1,ThanaGazi,Taluk
+GADM2_473,Rajasthan,Alwar,Tijara,,IND.29.2.10_1,IND.29.2_1,Tijara,Taluk
+GADM2_474,Rajasthan,Banswara,Banswara,,IND.29.3.1_1,IND.29.3_1,Banswara,Taluk
+GADM2_474,Rajasthan,Banswara,Garhi,,IND.29.3.2_1,IND.29.3_1,Garhi,Taluk
+GADM2_474,Rajasthan,Banswara,Ghatol,,IND.29.3.3_1,IND.29.3_1,Ghatol,Taluk
+GADM2_474,Rajasthan,Banswara,Kalinjara,,IND.29.3.4_1,IND.29.3_1,Kalinjara,Taluk
+GADM2_475,Rajasthan,Baran,Atru,,IND.29.4.1_1,IND.29.4_1,Atru,Taluk
+GADM2_475,Rajasthan,Baran,Baran,,IND.29.4.2_1,IND.29.4_1,Baran,Taluk
+GADM2_475,Rajasthan,Baran,Chhabra,,IND.29.4.3_1,IND.29.4_1,Chhabra,Taluk
+GADM2_475,Rajasthan,Baran,Chhipa Barod,,IND.29.4.4_1,IND.29.4_1,ChhipaBarod,Taluk
+GADM2_475,Rajasthan,Baran,Kishanganj,,IND.29.4.5_1,IND.29.4_1,Kishanganj,Taluk
+GADM2_475,Rajasthan,Baran,Mangrol,,IND.29.4.6_1,IND.29.4_1,Mangrol,Taluk
+GADM2_475,Rajasthan,Baran,Shahbad,,IND.29.4.7_1,IND.29.4_1,Shahbad,Taluk
+GADM2_476,Rajasthan,Barmer,Barmer,,IND.29.5.1_1,IND.29.5_1,Barmer,Taluk
+GADM2_476,Rajasthan,Barmer,Chauhtan,,IND.29.5.2_1,IND.29.5_1,Chauhtan,Taluk
+GADM2_476,Rajasthan,Barmer,Gurha Malini,,IND.29.5.3_1,IND.29.5_1,GurhaMalini,Taluk
+GADM2_476,Rajasthan,Barmer,Pachpadra,,IND.29.5.4_1,IND.29.5_1,Pachpadra,Taluk
+GADM2_476,Rajasthan,Barmer,Shiv,,IND.29.5.5_1,IND.29.5_1,Shiv,Taluk
+GADM2_476,Rajasthan,Barmer,Siwana,,IND.29.5.6_1,IND.29.5_1,Siwana,Taluk
+GADM2_477,Rajasthan,Bharatpur,Bayana,,IND.29.6.1_1,IND.29.6_1,Bayana,Taluk
+GADM2_477,Rajasthan,Bharatpur,Bharatpur,,IND.29.6.2_1,IND.29.6_1,Bharatpur,Taluk
+GADM2_477,Rajasthan,Bharatpur,Dig,,IND.29.6.3_1,IND.29.6_1,Dig,Taluk
+GADM2_477,Rajasthan,Bharatpur,Kaman,,IND.29.6.4_1,IND.29.6_1,Kaman,Taluk
+GADM2_477,Rajasthan,Bharatpur,Kumher,,IND.29.6.5_1,IND.29.6_1,Kumher,Taluk
+GADM2_477,Rajasthan,Bharatpur,Nadbai,,IND.29.6.6_1,IND.29.6_1,Nadbai,Taluk
+GADM2_477,Rajasthan,Bharatpur,Nagar,,IND.29.6.7_1,IND.29.6_1,Nagar,Taluk
+GADM2_477,Rajasthan,Bharatpur,Rupbas,,IND.29.6.8_1,IND.29.6_1,Rupbas,Taluk
+GADM2_477,Rajasthan,Bharatpur,Weir,,IND.29.6.9_1,IND.29.6_1,Weir,Taluk
+GADM2_478,Rajasthan,Bhilwara,Asind,,IND.29.7.1_1,IND.29.7_1,Asind,Taluk
+GADM2_478,Rajasthan,Bhilwara,Banera,,IND.29.7.2_1,IND.29.7_1,Banera,Taluk
+GADM2_478,Rajasthan,Bhilwara,Bhilwara,,IND.29.7.3_1,IND.29.7_1,Bhilwara,Taluk
+GADM2_478,Rajasthan,Bhilwara,Gangapur,,IND.29.7.4_1,IND.29.7_1,Gangapur,Taluk
+GADM2_478,Rajasthan,Bhilwara,Gulabpura,Hurara,IND.29.7.5_1,IND.29.7_1,Gulabpura,Taluk
+GADM2_478,Rajasthan,Bhilwara,Jahazpur,,IND.29.7.6_1,IND.29.7_1,Jahazpur,Taluk
+GADM2_478,Rajasthan,Bhilwara,Kotri,,IND.29.7.7_1,IND.29.7_1,Kotri,Taluk
+GADM2_478,Rajasthan,Bhilwara,Mandal,,IND.29.7.8_1,IND.29.7_1,Mandal,Taluk
+GADM2_478,Rajasthan,Bhilwara,Mandalgarh,,IND.29.7.9_1,IND.29.7_1,Mandalgarh,Taluk
+GADM2_478,Rajasthan,Bhilwara,Raipur,,IND.29.7.10_1,IND.29.7_1,Raipur,Taluk
+GADM2_478,Rajasthan,Bhilwara,Shahpura,,IND.29.7.11_1,IND.29.7_1,Shahpura,Taluk
+GADM2_479,Rajasthan,Bikaner,Bikaner,,IND.29.8.1_1,IND.29.8_1,Bikaner,Taluk
+GADM2_479,Rajasthan,Bikaner,Kolayat,,IND.29.8.2_1,IND.29.8_1,Kolayat,Taluk
+GADM2_479,Rajasthan,Bikaner,Lunkaransar,,IND.29.8.3_1,IND.29.8_1,Lunkaransar,Taluk
+GADM2_479,Rajasthan,Bikaner,Nokha,,IND.29.8.4_1,IND.29.8_1,Nokha,Taluk
+GADM2_480,Rajasthan,Bundi,Bundi,,IND.29.9.1_1,IND.29.9_1,Bundi,Taluk
+GADM2_480,Rajasthan,Bundi,Hindoli,,IND.29.9.2_1,IND.29.9_1,Hindoli,Taluk
+GADM2_480,Rajasthan,Bundi,Keshorai Patan,,IND.29.9.3_1,IND.29.9_1,KeshoraiPatan,Taluk
+GADM2_480,Rajasthan,Bundi,Naenwa,,IND.29.9.4_1,IND.29.9_1,Naenwa,Taluk
+GADM2_481,Rajasthan,Chittaurgarh,Bari Sadri,,IND.29.10.1_1,IND.29.10_1,BariSadri,Taluk
+GADM2_481,Rajasthan,Chittaurgarh,Begun,,IND.29.10.2_1,IND.29.10_1,Begun,Taluk
+GADM2_481,Rajasthan,Chittaurgarh,Bhadesar,,IND.29.10.3_1,IND.29.10_1,Bhadesar,Taluk
+GADM2_481,Rajasthan,Chittaurgarh,Gangrar,,IND.29.10.4_1,IND.29.10_1,Gangrar,Taluk
+GADM2_481,Rajasthan,Chittaurgarh,Kapasan,,IND.29.10.5_1,IND.29.10_1,Kapasan,Taluk
+GADM2_481,Rajasthan,Chittaurgarh,Nimbahera,,IND.29.10.8_1,IND.29.10_1,Nimbahera,Taluk
+GADM2_481,Rajasthan,Chittaurgarh,Rashmi,,IND.29.10.9_1,IND.29.10_1,Rashmi,Taluk
+GADM2_482,Rajasthan,Churu,Churu,,IND.29.11.1_1,IND.29.11_1,Churu,Taluk
+GADM2_482,Rajasthan,Churu,Dungargarh,,IND.29.11.2_1,IND.29.11_1,Dungargarh,Taluk
+GADM2_482,Rajasthan,Churu,Rajgarh,,IND.29.11.3_1,IND.29.11_1,Rajgarh,Taluk
+GADM2_482,Rajasthan,Churu,Ratangarh,,IND.29.11.4_1,IND.29.11_1,Ratangarh,Taluk
+GADM2_482,Rajasthan,Churu,Sardarshahar,,IND.29.11.5_1,IND.29.11_1,Sardarshahar,Taluk
+GADM2_482,Rajasthan,Churu,Sujangarh,,IND.29.11.6_1,IND.29.11_1,Sujangarh,Taluk
+GADM2_482,Rajasthan,Churu,Taranagar,,IND.29.11.7_1,IND.29.11_1,Taranagar,Taluk
+GADM2_483,Rajasthan,Dausa,Baswa,,IND.29.12.1_1,IND.29.12_1,Baswa,Taluk
+GADM2_483,Rajasthan,Dausa,Dausa,,IND.29.12.2_1,IND.29.12_1,Dausa,Taluk
+GADM2_483,Rajasthan,Dausa,Lalsot,,IND.29.12.3_1,IND.29.12_1,Lalsot,Taluk
+GADM2_483,Rajasthan,Dausa,Mahwah,,IND.29.12.4_1,IND.29.12_1,Mahwah,Taluk
+GADM2_483,Rajasthan,Dausa,Sakrai,,IND.29.12.5_1,IND.29.12_1,Sakrai,Taluk
+GADM2_484,Rajasthan,Dhaulpur,Bari,,IND.29.13.1_1,IND.29.13_1,Bari,Taluk
+GADM2_484,Rajasthan,Dhaulpur,Baseri,,IND.29.13.2_1,IND.29.13_1,Baseri,Taluk
+GADM2_484,Rajasthan,Dhaulpur,Dhaulpur,,IND.29.13.3_1,IND.29.13_1,Dhaulpur,Taluk
+GADM2_485,Rajasthan,Dungarpur,Aspur,,IND.29.14.1_1,IND.29.14_1,Aspur,Taluk
+GADM2_485,Rajasthan,Dungarpur,Dungarpur,,IND.29.14.2_1,IND.29.14_1,Dungarpur,Taluk
+GADM2_485,Rajasthan,Dungarpur,Sagwara,,IND.29.14.3_1,IND.29.14_1,Sagwara,Taluk
+GADM2_485,Rajasthan,Dungarpur,Simalwara,,IND.29.14.4_1,IND.29.14_1,Simalwara,Taluk
+GADM2_486,Rajasthan,Ganganagar,Anupgarh,,IND.29.15.1_1,IND.29.15_1,Anupgarh,Taluk
+GADM2_486,Rajasthan,Ganganagar,Ganganagar,,IND.29.15.2_1,IND.29.15_1,Ganganagar,Taluk
+GADM2_486,Rajasthan,Ganganagar,Karanpur,,IND.29.15.3_1,IND.29.15_1,Karanpur,Taluk
+GADM2_486,Rajasthan,Ganganagar,Padampur,,IND.29.15.5_1,IND.29.15_1,Padampur,Taluk
+GADM2_486,Rajasthan,Ganganagar,Raisinghnagar,,IND.29.15.6_1,IND.29.15_1,Raisinghnagar,Taluk
+GADM2_486,Rajasthan,Ganganagar,Sadulshahr,,IND.29.15.7_1,IND.29.15_1,Sadulshahr,Taluk
+GADM2_486,Rajasthan,Ganganagar,Sri Vijainagar,,IND.29.15.8_1,IND.29.15_1,SriVijainagar,Taluk
+GADM2_486,Rajasthan,Ganganagar,Suratgarh,,IND.29.15.9_1,IND.29.15_1,Suratgarh,Taluk
+GADM2_487,Rajasthan,Hanumangarh,Bhadra,,IND.29.16.1_1,IND.29.16_1,Bhadra,Taluk
+GADM2_487,Rajasthan,Hanumangarh,Nohar,,IND.29.16.3_1,IND.29.16_1,Nohar,Taluk
+GADM2_487,Rajasthan,Hanumangarh,Pilibangan,,IND.29.16.4_1,IND.29.16_1,Pilibangan,Taluk
+GADM2_487,Rajasthan,Hanumangarh,Rawatsar,,IND.29.16.5_1,IND.29.16_1,Rawatsar,Taluk
+GADM2_487,Rajasthan,Hanumangarh,Sangariya,,IND.29.16.6_1,IND.29.16_1,Sangariya,Taluk
+GADM2_487,Rajasthan,Hanumangarh,Tibi,,IND.29.16.7_1,IND.29.16_1,Tibi,Taluk
+GADM2_488,Rajasthan,Jaipur,Amer,,IND.29.17.1_1,IND.29.17_1,Amer,Taluk
+GADM2_488,Rajasthan,Jaipur,Bassi,,IND.29.17.2_1,IND.29.17_1,Bassi,Taluk
+GADM2_488,Rajasthan,Jaipur,Chaksu,,IND.29.17.3_1,IND.29.17_1,Chaksu,Taluk
+GADM2_488,Rajasthan,Jaipur,Chomu,,IND.29.17.4_1,IND.29.17_1,Chomu,Taluk
+GADM2_488,Rajasthan,Jaipur,Dudu,,IND.29.17.5_1,IND.29.17_1,Dudu,Taluk
+GADM2_488,Rajasthan,Jaipur,Jaipur,,IND.29.17.6_1,IND.29.17_1,Jaipur,Taluk
+GADM2_488,Rajasthan,Jaipur,Jamwa Ramgarh,,IND.29.17.7_1,IND.29.17_1,JamwaRamgarh,Taluk
+GADM2_488,Rajasthan,Jaipur,Kot Putli,,IND.29.17.8_1,IND.29.17_1,KotPutli,Taluk
+GADM2_488,Rajasthan,Jaipur,Phagi,,IND.29.17.10_1,IND.29.17_1,Phagi,Taluk
+GADM2_488,Rajasthan,Jaipur,Sambhar,Phulera,IND.29.17.11_1,IND.29.17_1,Sambhar,Taluk
+GADM2_488,Rajasthan,Jaipur,Sanganer,,IND.29.17.12_1,IND.29.17_1,Sanganer,Taluk
+GADM2_488,Rajasthan,Jaipur,Viratnagar,,IND.29.17.13_1,IND.29.17_1,Viratnagar,Taluk
+GADM2_489,Rajasthan,Jaisalmer,Jaisalmer,,IND.29.18.1_1,IND.29.18_1,Jaisalmer,Taluk
+GADM2_489,Rajasthan,Jaisalmer,Pokaran,,IND.29.18.2_1,IND.29.18_1,Pokaran,Taluk
+GADM2_490,Rajasthan,Jalor,Ahor,,IND.29.19.1_1,IND.29.19_1,Ahor,Taluk
+GADM2_490,Rajasthan,Jalor,Bhinmal,,IND.29.19.2_1,IND.29.19_1,Bhinmal,Taluk
+GADM2_490,Rajasthan,Jalor,Jalor,,IND.29.19.3_1,IND.29.19_1,Jalor,Taluk
+GADM2_490,Rajasthan,Jalor,Raniwara,,IND.29.19.4_1,IND.29.19_1,Raniwara,Taluk
+GADM2_490,Rajasthan,Jalor,Sanchor,,IND.29.19.5_1,IND.29.19_1,Sanchor,Taluk
+GADM2_491,Rajasthan,Jhalawar,Aklera,,IND.29.20.1_1,IND.29.20_1,Aklera,Taluk
+GADM2_491,Rajasthan,Jhalawar,Gangdhar,,IND.29.20.2_1,IND.29.20_1,Gangdhar,Taluk
+GADM2_491,Rajasthan,Jhalawar,Jhalarapatan,,IND.29.20.3_1,IND.29.20_1,Jhalarapatan,Taluk
+GADM2_491,Rajasthan,Jhalawar,Khanpur,,IND.29.20.4_1,IND.29.20_1,Khanpur,Taluk
+GADM2_491,Rajasthan,Jhalawar,Pachpahar,,IND.29.20.5_1,IND.29.20_1,Pachpahar,Taluk
+GADM2_491,Rajasthan,Jhalawar,Pirawa,,IND.29.20.6_1,IND.29.20_1,Pirawa,Taluk
+GADM2_492,Rajasthan,Jhunjhunun,Chirawa,,IND.29.21.1_1,IND.29.21_1,Chirawa,Taluk
+GADM2_492,Rajasthan,Jhunjhunun,Jhunjhunun,,IND.29.21.2_1,IND.29.21_1,Jhunjhunun,Taluk
+GADM2_492,Rajasthan,Jhunjhunun,Khetri,,IND.29.21.3_1,IND.29.21_1,Khetri,Taluk
+GADM2_492,Rajasthan,Jhunjhunun,Nawalgarh,,IND.29.21.4_1,IND.29.21_1,Nawalgarh,Taluk
+GADM2_492,Rajasthan,Jhunjhunun,Udaipurwati,,IND.29.21.5_1,IND.29.21_1,Udaipurwati,Taluk
+GADM2_493,Rajasthan,Jodhpur,Bhopalgarh,,IND.29.22.1_1,IND.29.22_1,Bhopalgarh,Taluk
+GADM2_493,Rajasthan,Jodhpur,Bilara,,IND.29.22.2_1,IND.29.22_1,Bilara,Taluk
+GADM2_493,Rajasthan,Jodhpur,Jodhpur,,IND.29.22.3_1,IND.29.22_1,Jodhpur,Taluk
+GADM2_493,Rajasthan,Jodhpur,Osiyan,,IND.29.22.4_1,IND.29.22_1,Osiyan,Taluk
+GADM2_493,Rajasthan,Jodhpur,Phalodi,,IND.29.22.5_1,IND.29.22_1,Phalodi,Taluk
+GADM2_493,Rajasthan,Jodhpur,Shergarh,,IND.29.22.6_1,IND.29.22_1,Shergarh,Taluk
+GADM2_494,Rajasthan,Karauli,Hindaun,,IND.29.23.1_1,IND.29.23_1,Hindaun,Taluk
+GADM2_494,Rajasthan,Karauli,Karauli,,IND.29.23.2_1,IND.29.23_1,Karauli,Taluk
+GADM2_494,Rajasthan,Karauli,Nandauti,,IND.29.23.3_1,IND.29.23_1,Nandauti,Taluk
+GADM2_494,Rajasthan,Karauli,Sapotra,,IND.29.23.4_1,IND.29.23_1,Sapotra,Taluk
+GADM2_494,Rajasthan,Karauli,Toda Bhim,,IND.29.23.5_1,IND.29.23_1,TodaBhim,Taluk
+GADM2_495,Rajasthan,Kota,Digod,,IND.29.24.1_1,IND.29.24_1,Digod,Taluk
+GADM2_495,Rajasthan,Kota,Kota,Ladpura,IND.29.24.2_1,IND.29.24_1,Kota,Taluk
+GADM2_495,Rajasthan,Kota,Pipalda Kalan,,IND.29.24.3_1,IND.29.24_1,PipaldaKalan,Taluk
+GADM2_495,Rajasthan,Kota,Ramganj Mandi,,IND.29.24.4_1,IND.29.24_1,RamganjMandi,Taluk
+GADM2_495,Rajasthan,Kota,Sangod,,IND.29.24.5_1,IND.29.24_1,Sangod,Taluk
+GADM2_496,Rajasthan,Nagaur,Degana,,IND.29.25.1_1,IND.29.25_1,Degana,Taluk
+GADM2_496,Rajasthan,Nagaur,Didwana,,IND.29.25.2_1,IND.29.25_1,Didwana,Taluk
+GADM2_496,Rajasthan,Nagaur,Jayal,,IND.29.25.3_1,IND.29.25_1,Jayal,Taluk
+GADM2_496,Rajasthan,Nagaur,Ladnun,,IND.29.25.4_1,IND.29.25_1,Ladnun,Taluk
+GADM2_496,Rajasthan,Nagaur,Merta,,IND.29.25.5_1,IND.29.25_1,Merta,Taluk
+GADM2_496,Rajasthan,Nagaur,Nagaur,,IND.29.25.6_1,IND.29.25_1,Nagaur,Taluk
+GADM2_496,Rajasthan,Nagaur,Nawa,,IND.29.25.7_1,IND.29.25_1,Nawa,Taluk
+GADM2_496,Rajasthan,Nagaur,Parvatsar,,IND.29.25.8_1,IND.29.25_1,Parvatsar,Taluk
+GADM2_497,Rajasthan,Pali,Bali,,IND.29.26.1_1,IND.29.26_1,Bali,Taluk
+GADM2_497,Rajasthan,Pali,Desuri,,IND.29.26.2_1,IND.29.26_1,Desuri,Taluk
+GADM2_497,Rajasthan,Pali,Jaitaran,,IND.29.26.3_1,IND.29.26_1,Jaitaran,Taluk
+GADM2_497,Rajasthan,Pali,Kharchi,,IND.29.26.4_1,IND.29.26_1,Kharchi,Taluk
+GADM2_497,Rajasthan,Pali,Pali,,IND.29.26.5_1,IND.29.26_1,Pali,Taluk
+GADM2_497,Rajasthan,Pali,Raipur,,IND.29.26.6_1,IND.29.26_1,Raipur,Taluk
+GADM2_497,Rajasthan,Pali,Sojat,,IND.29.26.7_1,IND.29.26_1,Sojat,Taluk
+GADM2_498,Rajasthan,Pratapgarh,Arnaud,,IND.29.27.1_1,IND.29.27_1,Arnaud,Taluk
+GADM2_498,Rajasthan,Pratapgarh,Banswara,,IND.29.27.2_1,IND.29.27_1,Banswara,Taluk
+GADM2_498,Rajasthan,Pratapgarh,Bari Sadri,,IND.29.27.3_1,IND.29.27_1,BariSadri,Taluk
+GADM2_498,Rajasthan,Pratapgarh,Chhoti Sadri,,IND.29.27.4_1,IND.29.27_1,ChhotiSadri,Taluk
+GADM2_498,Rajasthan,Pratapgarh,Ghatol,,IND.29.27.5_1,IND.29.27_1,Ghatol,Taluk
+GADM2_498,Rajasthan,Pratapgarh,Lasadia,,IND.29.27.6_1,IND.29.27_1,Lasadia,Taluk
+GADM2_498,Rajasthan,Pratapgarh,Nimbahera,,IND.29.27.7_1,IND.29.27_1,Nimbahera,Taluk
+GADM2_498,Rajasthan,Pratapgarh,Pratapgarh,,IND.29.27.8_1,IND.29.27_1,Pratapgarh,Taluk
+GADM2_499,Rajasthan,Rajsamand,Amet,,IND.29.28.1_1,IND.29.28_1,Amet,Taluk
+GADM2_499,Rajasthan,Rajsamand,Bhim,,IND.29.28.2_1,IND.29.28_1,Bhim,Taluk
+GADM2_499,Rajasthan,Rajsamand,Devgarh,,IND.29.28.3_1,IND.29.28_1,Devgarh,Taluk
+GADM2_499,Rajasthan,Rajsamand,Kumbhalgarh,,IND.29.28.4_1,IND.29.28_1,Kumbhalgarh,Taluk
+GADM2_499,Rajasthan,Rajsamand,Nathdwara,,IND.29.28.5_1,IND.29.28_1,Nathdwara,Taluk
+GADM2_499,Rajasthan,Rajsamand,Rajsamand,,IND.29.28.6_1,IND.29.28_1,Rajsamand,Taluk
+GADM2_499,Rajasthan,Rajsamand,Relmagra,,IND.29.28.7_1,IND.29.28_1,Relmagra,Taluk
+GADM2_500,Rajasthan,Sawai Madhopur,Bamanwas,,IND.29.29.1_1,IND.29.29_1,Bamanwas,Taluk
+GADM2_500,Rajasthan,Sawai Madhopur,Bonali,,IND.29.29.2_1,IND.29.29_1,Bonali,Taluk
+GADM2_500,Rajasthan,Sawai Madhopur,Gangapur,,IND.29.29.3_1,IND.29.29_1,Gangapur,Taluk
+GADM2_500,Rajasthan,Sawai Madhopur,Khandar,,IND.29.29.4_1,IND.29.29_1,Khandar,Taluk
+GADM2_500,Rajasthan,Sawai Madhopur,Sawai Madhopur,,IND.29.29.5_1,IND.29.29_1,SawaiMadhopur,Taluk
+GADM2_501,Rajasthan,Sikar,Fatehpur,,IND.29.30.1_1,IND.29.30_1,Fatehpur,Taluk
+GADM2_501,Rajasthan,Sikar,Lachhmangarh,,IND.29.30.2_1,IND.29.30_1,Lachhmangarh,Taluk
+GADM2_501,Rajasthan,Sikar,Nimka Thana,,IND.29.30.3_1,IND.29.30_1,NimkaThana,Taluk
+GADM2_501,Rajasthan,Sikar,Shri Madhopur,,IND.29.30.4_1,IND.29.30_1,ShriMadhopur,Taluk
+GADM2_501,Rajasthan,Sikar,Sikar,,IND.29.30.5_1,IND.29.30_1,Sikar,Taluk
+GADM2_502,Rajasthan,Sirohi,Abu Road,,IND.29.31.1_1,IND.29.31_1,AbuRoad,Taluk
+GADM2_502,Rajasthan,Sirohi,Pindwara,,IND.29.31.2_1,IND.29.31_1,Pindwara,Taluk
+GADM2_502,Rajasthan,Sirohi,Revdar,,IND.29.31.3_1,IND.29.31_1,Revdar,Taluk
+GADM2_502,Rajasthan,Sirohi,Shivganj,,IND.29.31.4_1,IND.29.31_1,Shivganj,Taluk
+GADM2_502,Rajasthan,Sirohi,Sirohi,,IND.29.31.5_1,IND.29.31_1,Sirohi,Taluk
+GADM2_503,Rajasthan,Tonk,Devli,,IND.29.32.1_1,IND.29.32_1,Devli,Taluk
+GADM2_503,Rajasthan,Tonk,Malpura,,IND.29.32.2_1,IND.29.32_1,Malpura,Taluk
+GADM2_503,Rajasthan,Tonk,Niwai,,IND.29.32.3_1,IND.29.32_1,Niwai,Taluk
+GADM2_503,Rajasthan,Tonk,Toda Raisingh,,IND.29.32.4_1,IND.29.32_1,TodaRaisingh,Taluk
+GADM2_503,Rajasthan,Tonk,Tonk,,IND.29.32.5_1,IND.29.32_1,Tonk,Taluk
+GADM2_503,Rajasthan,Tonk,Uniara,,IND.29.32.6_1,IND.29.32_1,Uniara,Taluk
+GADM2_504,Rajasthan,Udaipur,Gogunda,,IND.29.33.1_1,IND.29.33_1,Gogunda,Taluk
+GADM2_504,Rajasthan,Udaipur,Kherwara,,IND.29.33.2_1,IND.29.33_1,Kherwara,Taluk
+GADM2_504,Rajasthan,Udaipur,Kotra,,IND.29.33.3_1,IND.29.33_1,Kotra,Taluk
+GADM2_504,Rajasthan,Udaipur,Lasadia,,IND.29.33.4_1,IND.29.33_1,Lasadia,Taluk
+GADM2_504,Rajasthan,Udaipur,Phalsiya,,IND.29.33.5_1,IND.29.33_1,Phalsiya,Taluk
+GADM2_504,Rajasthan,Udaipur,Salumbar,,IND.29.33.6_1,IND.29.33_1,Salumbar,Taluk
+GADM2_504,Rajasthan,Udaipur,Sarada,,IND.29.33.7_1,IND.29.33_1,Sarada,Taluk
+GADM2_504,Rajasthan,Udaipur,Udaipur,Girwa,IND.29.33.8_1,IND.29.33_1,Udaipur,Taluk
+GADM2_504,Rajasthan,Udaipur,Vallabhnagar,,IND.29.33.9_1,IND.29.33_1,Vallabhnagar,Taluk
+GADM2_505,Sikkim,East Sikkim,Gangtok,East,IND.30.1.1_1,IND.30.1_1,Gangtok,Taluk
+GADM2_509,Tamil Nadu,Ariyalur,Ariyalur,,IND.31.1.1_1,IND.31.1_1,Ariyalur,Taluk
+GADM2_509,Tamil Nadu,Ariyalur,Udaiyarpalaiyam,,IND.31.1.2_1,IND.31.1_1,Udaiyarpalaiyam,Taluk
+GADM2_510,Tamil Nadu,Chennai,Egmore Nungabakkam,Egmorenungambakkam,IND.31.2.1_1,IND.31.2_1,EgmoreNungabakkam,Taluk
+GADM2_510,Tamil Nadu,Chennai,Fort Tondiarpet,,IND.31.2.2_1,IND.31.2_1,FortTondiarpet,Taluk
+GADM2_510,Tamil Nadu,Chennai,Mambalam Gundy,Mambalamguindy,IND.31.2.3_1,IND.31.2_1,MambalamGundy,Taluk
+GADM2_510,Tamil Nadu,Chennai,Mylapore Tiruvallikk,Mylaporetiruvallik,IND.31.2.4_1,IND.31.2_1,MylaporeTiruvallikk,Taluk
+GADM2_510,Tamil Nadu,Chennai,Perambur Purasavakam,,IND.31.2.5_1,IND.31.2_1,PeramburPurasavakam,Taluk
+GADM2_511,Tamil Nadu,Coimbatore,Coimbatore,,IND.31.3.1_1,IND.31.3_1,Coimbatore,Taluk
+GADM2_511,Tamil Nadu,Coimbatore,Mettuppalaiyam,,IND.31.3.2_1,IND.31.3_1,Mettuppalaiyam,Taluk
+GADM2_511,Tamil Nadu,Coimbatore,Pollachi,,IND.31.3.3_1,IND.31.3_1,Pollachi,Taluk
+GADM2_512,Tamil Nadu,Cuddalore,Chidambaram,,IND.31.4.1_1,IND.31.4_1,Chidambaram,Taluk
+GADM2_512,Tamil Nadu,Cuddalore,Cuddalore,,IND.31.4.2_1,IND.31.4_1,Cuddalore,Taluk
+GADM2_512,Tamil Nadu,Cuddalore,Vriddhachalam,,IND.31.4.4_1,IND.31.4_1,Vriddhachalam,Taluk
+GADM2_513,Tamil Nadu,Dharmapuri,Dharmapuri,,IND.31.5.1_1,IND.31.5_1,Dharmapuri,Taluk
+GADM2_513,Tamil Nadu,Dharmapuri,Harur,,IND.31.5.2_1,IND.31.5_1,Harur,Taluk
+GADM2_513,Tamil Nadu,Dharmapuri,Palakkodu,Palakodu,IND.31.5.3_1,IND.31.5_1,Palakkodu,Taluk
+GADM2_513,Tamil Nadu,Dharmapuri,Pennagaram,,IND.31.5.4_1,IND.31.5_1,Pennagaram,Taluk
+GADM2_514,Tamil Nadu,Dindigul,Dindigul,,IND.31.6.1_1,IND.31.6_1,Dindigul,Taluk
+GADM2_514,Tamil Nadu,Dindigul,Kodaikkanal,,IND.31.6.2_1,IND.31.6_1,Kodaikkanal,Taluk
+GADM2_514,Tamil Nadu,Dindigul,Nattam,,IND.31.6.3_1,IND.31.6_1,Nattam,Taluk
+GADM2_514,Tamil Nadu,Dindigul,Nilakkottai,,IND.31.6.4_1,IND.31.6_1,Nilakkottai,Taluk
+GADM2_514,Tamil Nadu,Dindigul,Palani,,IND.31.6.5_1,IND.31.6_1,Palani,Taluk
+GADM2_514,Tamil Nadu,Dindigul,Vedasandur,,IND.31.6.6_1,IND.31.6_1,Vedasandur,Taluk
+GADM2_515,Tamil Nadu,Erode,Bhavani,,IND.31.7.1_1,IND.31.7_1,Bhavani,Taluk
+GADM2_515,Tamil Nadu,Erode,Erode,,IND.31.7.2_1,IND.31.7_1,Erode,Taluk
+GADM2_515,Tamil Nadu,Erode,Gopichettipalaiyam,,IND.31.7.3_1,IND.31.7_1,Gopichettipalaiyam,Taluk
+GADM2_515,Tamil Nadu,Erode,Perundurai,,IND.31.7.4_1,IND.31.7_1,Perundurai,Taluk
+GADM2_515,Tamil Nadu,Erode,Satyamangalam,,IND.31.7.5_1,IND.31.7_1,Satyamangalam,Taluk
+GADM2_516,Tamil Nadu,Kancheepuram,Chengalpattu,,IND.31.8.1_1,IND.31.8_1,Chengalpattu,Taluk
+GADM2_516,Tamil Nadu,Kancheepuram,Cheyyur,,IND.31.8.2_1,IND.31.8_1,Cheyyur,Taluk
+GADM2_516,Tamil Nadu,Kancheepuram,Kanchipuram,,IND.31.8.3_1,IND.31.8_1,Kanchipuram,Taluk
+GADM2_516,Tamil Nadu,Kancheepuram,Madurantakam,,IND.31.8.4_1,IND.31.8_1,Madurantakam,Taluk
+GADM2_516,Tamil Nadu,Kancheepuram,Sriperumbudur,,IND.31.8.5_1,IND.31.8_1,Sriperumbudur,Taluk
+GADM2_516,Tamil Nadu,Kancheepuram,Uttiramerur,,IND.31.8.6_1,IND.31.8_1,Uttiramerur,Taluk
+GADM2_517,Tamil Nadu,Kanniyakumari,Bhutapandi,Tovala,IND.31.9.1_1,IND.31.9_1,Bhutapandi,Taluk
+GADM2_517,Tamil Nadu,Kanniyakumari,Kuzhittura,Vilavankod,IND.31.9.2_1,IND.31.9_1,Kuzhittura,Taluk
+GADM2_517,Tamil Nadu,Kanniyakumari,Nagercoil,Agastiswaram,IND.31.9.3_1,IND.31.9_1,Nagercoil,Taluk
+GADM2_517,Tamil Nadu,Kanniyakumari,Takkalai,Kalkulam,IND.31.9.4_1,IND.31.9_1,Takkalai,Taluk
+GADM2_518,Tamil Nadu,Karur,Karur,,IND.31.10.1_1,IND.31.10_1,Karur,Taluk
+GADM2_518,Tamil Nadu,Karur,Kulittalai,,IND.31.10.2_1,IND.31.10_1,Kulittalai,Taluk
+GADM2_519,Tamil Nadu,Krishnagiri,Denkanikota,,IND.31.11.1_1,IND.31.11_1,Denkanikota,Taluk
+GADM2_519,Tamil Nadu,Krishnagiri,Hosur,,IND.31.11.2_1,IND.31.11_1,Hosur,Taluk
+GADM2_519,Tamil Nadu,Krishnagiri,Krishnagiri,,IND.31.11.3_1,IND.31.11_1,Krishnagiri,Taluk
+GADM2_519,Tamil Nadu,Krishnagiri,Uttangarai,,IND.31.11.4_1,IND.31.11_1,Uttangarai,Taluk
+GADM2_520,Tamil Nadu,Madurai,Madurai,Maduraisouth,IND.31.12.1_1,IND.31.12_1,Madurai,Taluk
+GADM2_520,Tamil Nadu,Madurai,Melur,,IND.31.12.2_1,IND.31.12_1,Melur,Taluk
+GADM2_520,Tamil Nadu,Madurai,Tirumangalam,,IND.31.12.4_1,IND.31.12_1,Tirumangalam,Taluk
+GADM2_520,Tamil Nadu,Madurai,Usilampatti,,IND.31.12.5_1,IND.31.12_1,Usilampatti,Taluk
+GADM2_520,Tamil Nadu,Madurai,Vadippatti,,IND.31.12.6_1,IND.31.12_1,Vadippatti,Taluk
+GADM2_521,Tamil Nadu,Nagappattinam,Mayuram,Mayiladuturai,IND.31.13.1_1,IND.31.13_1,Mayuram,Taluk
+GADM2_521,Tamil Nadu,Nagappattinam,Nagappattinam,,IND.31.13.2_1,IND.31.13_1,Nagappattinam,Taluk
+GADM2_521,Tamil Nadu,Nagappattinam,Sirkazhi,,IND.31.13.3_1,IND.31.13_1,Sirkazhi,Taluk
+GADM2_521,Tamil Nadu,Nagappattinam,Tarangambadi,,IND.31.13.4_1,IND.31.13_1,Tarangambadi,Taluk
+GADM2_521,Tamil Nadu,Nagappattinam,Tirutturaippundi,,IND.31.13.5_1,IND.31.13_1,Tirutturaippundi,Taluk
+GADM2_522,Tamil Nadu,Namakkal,Namakkal,,IND.31.14.1_1,IND.31.14_1,Namakkal,Taluk
+GADM2_522,Tamil Nadu,Namakkal,Rasipuram,,IND.31.14.2_1,IND.31.14_1,Rasipuram,Taluk
+GADM2_522,Tamil Nadu,Namakkal,Tiruchengodu,,IND.31.14.3_1,IND.31.14_1,Tiruchengodu,Taluk
+GADM2_523,Tamil Nadu,Perambalur,Perambalur,,IND.31.15.1_1,IND.31.15_1,Perambalur,Taluk
+GADM2_524,Tamil Nadu,Pudukkottai,Alangudi,,IND.31.16.1_1,IND.31.16_1,Alangudi,Taluk
+GADM2_524,Tamil Nadu,Pudukkottai,Arantangi,,IND.31.16.2_1,IND.31.16_1,Arantangi,Taluk
+GADM2_524,Tamil Nadu,Pudukkottai,Kulattur,,IND.31.16.3_1,IND.31.16_1,Kulattur,Taluk
+GADM2_524,Tamil Nadu,Pudukkottai,Pudukkottai,,IND.31.16.5_1,IND.31.16_1,Pudukkottai,Taluk
+GADM2_524,Tamil Nadu,Pudukkottai,Tirumayam,,IND.31.16.6_1,IND.31.16_1,Tirumayam,Taluk
+GADM2_525,Tamil Nadu,Ramanathapuram,Kamudi,,IND.31.17.1_1,IND.31.17_1,Kamudi,Taluk
+GADM2_525,Tamil Nadu,Ramanathapuram,Mudukulattur,,IND.31.17.2_1,IND.31.17_1,Mudukulattur,Taluk
+GADM2_525,Tamil Nadu,Ramanathapuram,Paramakkudi,,IND.31.17.3_1,IND.31.17_1,Paramakkudi,Taluk
+GADM2_525,Tamil Nadu,Ramanathapuram,Ramanathapuram,,IND.31.17.4_1,IND.31.17_1,Ramanathapuram,Taluk
+GADM2_525,Tamil Nadu,Ramanathapuram,Rameswaram,,IND.31.17.5_1,IND.31.17_1,Rameswaram,Taluk
+GADM2_525,Tamil Nadu,Ramanathapuram,Tiruvadanai,,IND.31.17.6_1,IND.31.17_1,Tiruvadanai,Taluk
+GADM2_526,Tamil Nadu,Salem,Attur,,IND.31.18.1_1,IND.31.18_1,Attur,Taluk
+GADM2_526,Tamil Nadu,Salem,Mettur,,IND.31.18.2_1,IND.31.18_1,Mettur,Taluk
+GADM2_526,Tamil Nadu,Salem,Omalur,,IND.31.18.3_1,IND.31.18_1,Omalur,Taluk
+GADM2_526,Tamil Nadu,Salem,Salem,,IND.31.18.4_1,IND.31.18_1,Salem,Taluk
+GADM2_526,Tamil Nadu,Salem,Sankari,,IND.31.18.5_1,IND.31.18_1,Sankari,Taluk
+GADM2_527,Tamil Nadu,Sivaganga,Devakottai,,IND.31.19.1_1,IND.31.19_1,Devakottai,Taluk
+GADM2_527,Tamil Nadu,Sivaganga,Ilaiyankudi,,IND.31.19.2_1,IND.31.19_1,Ilaiyankudi,Taluk
+GADM2_527,Tamil Nadu,Sivaganga,Karaikkudi,,IND.31.19.3_1,IND.31.19_1,Karaikkudi,Taluk
+GADM2_527,Tamil Nadu,Sivaganga,Manamadurai,,IND.31.19.4_1,IND.31.19_1,Manamadurai,Taluk
+GADM2_527,Tamil Nadu,Sivaganga,Sivaganga,,IND.31.19.5_1,IND.31.19_1,Sivaganga,Taluk
+GADM2_527,Tamil Nadu,Sivaganga,Tiruppattur,,IND.31.19.6_1,IND.31.19_1,Tiruppattur,Taluk
+GADM2_528,Tamil Nadu,Thanjavur,Kumbakonam,,IND.31.20.1_1,IND.31.20_1,Kumbakonam,Taluk
+GADM2_528,Tamil Nadu,Thanjavur,Orattanadu,,IND.31.20.2_1,IND.31.20_1,Orattanadu,Taluk
+GADM2_528,Tamil Nadu,Thanjavur,Papanasam,,IND.31.20.3_1,IND.31.20_1,Papanasam,Taluk
+GADM2_528,Tamil Nadu,Thanjavur,Pattukkottai,,IND.31.20.4_1,IND.31.20_1,Pattukkottai,Taluk
+GADM2_528,Tamil Nadu,Thanjavur,Peravurani,,IND.31.20.5_1,IND.31.20_1,Peravurani,Taluk
+GADM2_528,Tamil Nadu,Thanjavur,Thanjavur,,IND.31.20.6_1,IND.31.20_1,Thanjavur,Taluk
+GADM2_528,Tamil Nadu,Thanjavur,Tiruvidaimarudur,,IND.31.20.7_1,IND.31.20_1,Tiruvidaimarudur,Taluk
+GADM2_529,Tamil Nadu,The Nilgiris,Coonoor,,IND.31.21.1_1,IND.31.21_1,Coonoor,Taluk
+GADM2_529,Tamil Nadu,The Nilgiris,Gudalur,,IND.31.21.2_1,IND.31.21_1,Gudalur,Taluk
+GADM2_529,Tamil Nadu,The Nilgiris,Kotagiri,,IND.31.21.3_1,IND.31.21_1,Kotagiri,Taluk
+GADM2_529,Tamil Nadu,The Nilgiris,Udagamandalam,,IND.31.21.4_1,IND.31.21_1,Udagamandalam,Taluk
+GADM2_530,Tamil Nadu,Theni,Periyakulam,,IND.31.22.1_1,IND.31.22_1,Periyakulam,Taluk
+GADM2_530,Tamil Nadu,Theni,Uttamapalaiyam,,IND.31.22.2_1,IND.31.22_1,Uttamapalaiyam,Taluk
+GADM2_531,Tamil Nadu,Thiruvallur,Gummidipundi,,IND.31.23.1_1,IND.31.23_1,Gummidipundi,Taluk
+GADM2_531,Tamil Nadu,Thiruvallur,Pallippattu,,IND.31.23.8_1,IND.31.23_1,Pallippattu,Taluk
+GADM2_531,Tamil Nadu,Thiruvallur,Ponneri,,IND.31.23.9_1,IND.31.23_1,Ponneri,Taluk
+GADM2_531,Tamil Nadu,Thiruvallur,Saidapet,,IND.31.23.10_1,IND.31.23_1,Saidapet,Taluk
+GADM2_531,Tamil Nadu,Thiruvallur,Tiruttani,,IND.31.23.11_1,IND.31.23_1,Tiruttani,Taluk
+GADM2_531,Tamil Nadu,Thiruvallur,Tiruvallur,,IND.31.23.12_1,IND.31.23_1,Tiruvallur,Taluk
+GADM2_531,Tamil Nadu,Thiruvallur,Uttukkottai,,IND.31.23.13_1,IND.31.23_1,Uttukkottai,Taluk
+GADM2_532,Tamil Nadu,Thiruvarur,Mannargudi,,IND.31.24.1_1,IND.31.24_1,Mannargudi,Taluk
+GADM2_532,Tamil Nadu,Thiruvarur,Nannilam,,IND.31.24.2_1,IND.31.24_1,Nannilam,Taluk
+GADM2_532,Tamil Nadu,Thiruvarur,Thiruvarur,,IND.31.24.3_1,IND.31.24_1,Thiruvarur,Taluk
+GADM2_533,Tamil Nadu,Thoothukkudi,Kovilpatti,,IND.31.25.1_1,IND.31.25_1,Kovilpatti,Taluk
+GADM2_533,Tamil Nadu,Thoothukkudi,Ottapidaram,Ottappidaram,IND.31.25.2_1,IND.31.25_1,Ottapidaram,Taluk
+GADM2_533,Tamil Nadu,Thoothukkudi,Sattankulam,,IND.31.25.3_1,IND.31.25_1,Sattankulam,Taluk
+GADM2_533,Tamil Nadu,Thoothukkudi,Srivaikuntam,,IND.31.25.4_1,IND.31.25_1,Srivaikuntam,Taluk
+GADM2_533,Tamil Nadu,Thoothukkudi,Tiruchchendur,,IND.31.25.5_1,IND.31.25_1,Tiruchchendur,Taluk
+GADM2_533,Tamil Nadu,Thoothukkudi,Tuticorin,,IND.31.25.6_1,IND.31.25_1,Tuticorin,Taluk
+GADM2_533,Tamil Nadu,Thoothukkudi,Vilattikulam,,IND.31.25.7_1,IND.31.25_1,Vilattikulam,Taluk
+GADM2_534,Tamil Nadu,Tiruchirappalli,Lalgudi,,IND.31.26.1_1,IND.31.26_1,Lalgudi,Taluk
+GADM2_534,Tamil Nadu,Tiruchirappalli,Manapparai,,IND.31.26.2_1,IND.31.26_1,Manapparai,Taluk
+GADM2_534,Tamil Nadu,Tiruchirappalli,Musiri,,IND.31.26.3_1,IND.31.26_1,Musiri,Taluk
+GADM2_534,Tamil Nadu,Tiruchirappalli,Tiruchchirappalli,,IND.31.26.4_1,IND.31.26_1,Tiruchchirappalli,Taluk
+GADM2_534,Tamil Nadu,Tiruchirappalli,Turaiyur,,IND.31.26.5_1,IND.31.26_1,Turaiyur,Taluk
+GADM2_535,Tamil Nadu,Tirunelveli,Ambasamudram,,IND.31.27.1_1,IND.31.27_1,Ambasamudram,Taluk
+GADM2_535,Tamil Nadu,Tirunelveli,Nanguneri,,IND.31.27.2_1,IND.31.27_1,Nanguneri,Taluk
+GADM2_535,Tamil Nadu,Tirunelveli,Palayankottai,,IND.31.27.3_1,IND.31.27_1,Palayankottai,Taluk
+GADM2_535,Tamil Nadu,Tirunelveli,Radhapuram,,IND.31.27.4_1,IND.31.27_1,Radhapuram,Taluk
+GADM2_535,Tamil Nadu,Tirunelveli,Sankarankovil,,IND.31.27.5_1,IND.31.27_1,Sankarankovil,Taluk
+GADM2_535,Tamil Nadu,Tirunelveli,Sengottai,,IND.31.27.6_1,IND.31.27_1,Sengottai,Taluk
+GADM2_535,Tamil Nadu,Tirunelveli,Sivagiri,,IND.31.27.7_1,IND.31.27_1,Sivagiri,Taluk
+GADM2_535,Tamil Nadu,Tirunelveli,Tenkasi,,IND.31.27.8_1,IND.31.27_1,Tenkasi,Taluk
+GADM2_535,Tamil Nadu,Tirunelveli,Tirunelveli,,IND.31.27.9_1,IND.31.27_1,Tirunelveli,Taluk
+GADM2_536,Tamil Nadu,Tiruppur,Avanashi,,IND.31.28.1_1,IND.31.28_1,Avanashi,Taluk
+GADM2_536,Tamil Nadu,Tiruppur,Dharapuram,,IND.31.28.2_1,IND.31.28_1,Dharapuram,Taluk
+GADM2_536,Tamil Nadu,Tiruppur,Tiruppur,Palladam,IND.31.28.3_1,IND.31.28_1,Tiruppur,Taluk
+GADM2_536,Tamil Nadu,Tiruppur,Udumalaippettai,,IND.31.28.4_1,IND.31.28_1,Udumalaippettai,Taluk
+GADM2_537,Tamil Nadu,Tiruvannamalai,Arani,,IND.31.29.1_1,IND.31.29_1,Arani,Taluk
+GADM2_537,Tamil Nadu,Tiruvannamalai,Chengam,,IND.31.29.2_1,IND.31.29_1,Chengam,Taluk
+GADM2_537,Tamil Nadu,Tiruvannamalai,Polur,,IND.31.29.3_1,IND.31.29_1,Polur,Taluk
+GADM2_537,Tamil Nadu,Tiruvannamalai,Tiruvannamalai,,IND.31.29.4_1,IND.31.29_1,Tiruvannamalai,Taluk
+GADM2_537,Tamil Nadu,Tiruvannamalai,Tiruvettipuram,Cheyyar,IND.31.29.5_1,IND.31.29_1,Tiruvettipuram,Taluk
+GADM2_537,Tamil Nadu,Tiruvannamalai,Vandavasi,,IND.31.29.6_1,IND.31.29_1,Vandavasi,Taluk
+GADM2_538,Tamil Nadu,Vellore,Arakkonam,,IND.31.30.1_1,IND.31.30_1,Arakkonam,Taluk
+GADM2_538,Tamil Nadu,Vellore,Arcot,,IND.31.30.2_1,IND.31.30_1,Arcot,Taluk
+GADM2_538,Tamil Nadu,Vellore,Gudiyattam,,IND.31.30.3_1,IND.31.30_1,Gudiyattam,Taluk
+GADM2_538,Tamil Nadu,Vellore,Tiruppattur,,IND.31.30.4_1,IND.31.30_1,Tiruppattur,Taluk
+GADM2_538,Tamil Nadu,Vellore,Vaniyambadi,,IND.31.30.5_1,IND.31.30_1,Vaniyambadi,Taluk
+GADM2_538,Tamil Nadu,Vellore,Vellore,,IND.31.30.6_1,IND.31.30_1,Vellore,Taluk
+GADM2_538,Tamil Nadu,Vellore,Walajapet,,IND.31.30.7_1,IND.31.30_1,Walajapet,Taluk
+GADM2_539,Tamil Nadu,Viluppuram,Gingee,,IND.31.31.1_1,IND.31.31_1,Gingee,Taluk
+GADM2_539,Tamil Nadu,Viluppuram,Kallakkurichchi,,IND.31.31.2_1,IND.31.31_1,Kallakkurichchi,Taluk
+GADM2_539,Tamil Nadu,Viluppuram,Tindivanam,,IND.31.31.3_1,IND.31.31_1,Tindivanam,Taluk
+GADM2_539,Tamil Nadu,Viluppuram,Tirukkoyilur,Tirukkovilur,IND.31.31.4_1,IND.31.31_1,Tirukkoyilur,Taluk
+GADM2_539,Tamil Nadu,Viluppuram,Viluppuram,,IND.31.31.5_1,IND.31.31_1,Viluppuram,Taluk
+GADM2_540,Tamil Nadu,Virudunagar,Aruppukottai,,IND.31.32.1_1,IND.31.32_1,Aruppukottai,Taluk
+GADM2_540,Tamil Nadu,Virudunagar,Rajapalaiyam,,IND.31.32.2_1,IND.31.32_1,Rajapalaiyam,Taluk
+GADM2_540,Tamil Nadu,Virudunagar,Sattur,,IND.31.32.3_1,IND.31.32_1,Sattur,Taluk
+GADM2_540,Tamil Nadu,Virudunagar,Srivilliputtur,,IND.31.32.4_1,IND.31.32_1,Srivilliputtur,Taluk
+GADM2_540,Tamil Nadu,Virudunagar,Tiruchuli,,IND.31.32.5_1,IND.31.32_1,Tiruchuli,Taluk
+GADM2_540,Tamil Nadu,Virudunagar,Virudunagar,,IND.31.32.6_1,IND.31.32_1,Virudunagar,Taluk
+GADM2_541,Telangana,Adilabad,Adilabad,,IND.32.1.1_1,IND.32.1_1,Adilabad,Taluk
+GADM2_541,Telangana,Adilabad,Asifabad,,IND.32.1.2_1,IND.32.1_1,Asifabad,Taluk
+GADM2_541,Telangana,Adilabad,Boath,,IND.32.1.3_1,IND.32.1_1,Boath,Taluk
+GADM2_541,Telangana,Adilabad,Chinnur,,IND.32.1.4_1,IND.32.1_1,Chinnur,Taluk
+GADM2_541,Telangana,Adilabad,Khanapur,,IND.32.1.5_1,IND.32.1_1,Khanapur,Taluk
+GADM2_541,Telangana,Adilabad,Laxettipet,,IND.32.1.6_1,IND.32.1_1,Laxettipet,Taluk
+GADM2_541,Telangana,Adilabad,Mudhol,,IND.32.1.7_1,IND.32.1_1,Mudhol,Taluk
+GADM2_541,Telangana,Adilabad,Nirmal,,IND.32.1.8_1,IND.32.1_1,Nirmal,Taluk
+GADM2_541,Telangana,Adilabad,Sirpur,,IND.32.1.9_1,IND.32.1_1,Sirpur,Taluk
+GADM2_541,Telangana,Adilabad,Utnur,,IND.32.1.10_1,IND.32.1_1,Utnur,Taluk
+GADM2_542,Telangana,Hyderabad,Hyderabad,,IND.32.2.1_1,IND.32.2_1,Hyderabad,Taluk
+GADM2_543,Telangana,Karimnagar,Huzurabad,,IND.32.3.1_1,IND.32.3_1,Huzurabad,Taluk
+GADM2_543,Telangana,Karimnagar,Jagtial,,IND.32.3.2_1,IND.32.3_1,Jagtial,Taluk
+GADM2_543,Telangana,Karimnagar,Karimnagar,,IND.32.3.3_1,IND.32.3_1,Karimnagar,Taluk
+GADM2_543,Telangana,Karimnagar,Manthani,,IND.32.3.4_1,IND.32.3_1,Manthani,Taluk
+GADM2_543,Telangana,Karimnagar,Metpalli,,IND.32.3.5_1,IND.32.3_1,Metpalli,Taluk
+GADM2_543,Telangana,Karimnagar,Sirsilla,,IND.32.3.6_1,IND.32.3_1,Sirsilla,Taluk
+GADM2_543,Telangana,Karimnagar,Sultanabad,,IND.32.3.7_1,IND.32.3_1,Sultanabad,Taluk
+GADM2_544,Telangana,Khammam,Bhadrachalam,,IND.32.4.1_1,IND.32.4_1,Bhadrachalam,Taluk
+GADM2_544,Telangana,Khammam,Borgampad,,IND.32.4.2_1,IND.32.4_1,Borgampad,Taluk
+GADM2_544,Telangana,Khammam,Khammam,,IND.32.4.3_1,IND.32.4_1,Khammam,Taluk
+GADM2_544,Telangana,Khammam,Kottagudem,,IND.32.4.4_1,IND.32.4_1,Kottagudem,Taluk
+GADM2_544,Telangana,Khammam,Madhira,,IND.32.4.5_1,IND.32.4_1,Madhira,Taluk
+GADM2_544,Telangana,Khammam,Venkatapuram,Nugur,IND.32.4.6_1,IND.32.4_1,Venkatapuram,Taluk
+GADM2_544,Telangana,Khammam,Yellandu,,IND.32.4.7_1,IND.32.4_1,Yellandu,Taluk
+GADM2_545,Telangana,Mahbubnagar,Achampet,,IND.32.5.1_1,IND.32.5_1,Achampet,Taluk
+GADM2_545,Telangana,Mahbubnagar,Alampur,,IND.32.5.2_1,IND.32.5_1,Alampur,Taluk
+GADM2_545,Telangana,Mahbubnagar,Atamkur,,IND.32.5.3_1,IND.32.5_1,Atamkur,Taluk
+GADM2_545,Telangana,Mahbubnagar,Farooq Nagar,,IND.32.5.4_1,IND.32.5_1,FarooqNagar,Taluk
+GADM2_545,Telangana,Mahbubnagar,Gadwal,,IND.32.5.5_1,IND.32.5_1,Gadwal,Taluk
+GADM2_545,Telangana,Mahbubnagar,Kalwakurti,,IND.32.5.6_1,IND.32.5_1,Kalwakurti,Taluk
+GADM2_545,Telangana,Mahbubnagar,Kolhapur,,IND.32.5.7_1,IND.32.5_1,Kolhapur,Taluk
+GADM2_545,Telangana,Mahbubnagar,Korangal,,IND.32.5.8_1,IND.32.5_1,Korangal,Taluk
+GADM2_545,Telangana,Mahbubnagar,Mahbubnagar,,IND.32.5.9_1,IND.32.5_1,Mahbubnagar,Taluk
+GADM2_545,Telangana,Mahbubnagar,Makhtal,,IND.32.5.10_1,IND.32.5_1,Makhtal,Taluk
+GADM2_545,Telangana,Mahbubnagar,Nagar Karnul,,IND.32.5.11_1,IND.32.5_1,NagarKarnul,Taluk
+GADM2_545,Telangana,Mahbubnagar,Wanparthy,,IND.32.5.12_1,IND.32.5_1,Wanparthy,Taluk
+GADM2_546,Telangana,Medak,Gajwel,,IND.32.6.1_1,IND.32.6_1,Gajwel,Taluk
+GADM2_546,Telangana,Medak,Jogipet,Andol,IND.32.6.2_1,IND.32.6_1,Jogipet,Taluk
+GADM2_546,Telangana,Medak,Medak,,IND.32.6.3_1,IND.32.6_1,Medak,Taluk
+GADM2_546,Telangana,Medak,Narayankher,,IND.32.6.4_1,IND.32.6_1,Narayankher,Taluk
+GADM2_546,Telangana,Medak,Narsapur,,IND.32.6.5_1,IND.32.6_1,Narsapur,Taluk
+GADM2_546,Telangana,Medak,Sangareddi,,IND.32.6.6_1,IND.32.6_1,Sangareddi,Taluk
+GADM2_546,Telangana,Medak,Siddipet,,IND.32.6.7_1,IND.32.6_1,Siddipet,Taluk
+GADM2_546,Telangana,Medak,Zahirabad,,IND.32.6.8_1,IND.32.6_1,Zahirabad,Taluk
+GADM2_547,Telangana,Nalgonda,Bhongir,,IND.32.7.1_1,IND.32.7_1,Bhongir,Taluk
+GADM2_547,Telangana,Nalgonda,Devarkonda,,IND.32.7.2_1,IND.32.7_1,Devarkonda,Taluk
+GADM2_547,Telangana,Nalgonda,Huzurnagar,,IND.32.7.3_1,IND.32.7_1,Huzurnagar,Taluk
+GADM2_547,Telangana,Nalgonda,Mirialguda,,IND.32.7.4_1,IND.32.7_1,Mirialguda,Taluk
+GADM2_547,Telangana,Nalgonda,Nalgonda,,IND.32.7.5_1,IND.32.7_1,Nalgonda,Taluk
+GADM2_547,Telangana,Nalgonda,Ramannapet,,IND.32.7.6_1,IND.32.7_1,Ramannapet,Taluk
+GADM2_547,Telangana,Nalgonda,Suriapet,,IND.32.7.7_1,IND.32.7_1,Suriapet,Taluk
+GADM2_548,Telangana,Nizamabad,Armur,,IND.32.8.1_1,IND.32.8_1,Armur,Taluk
+GADM2_548,Telangana,Nizamabad,Banswada,,IND.32.8.2_1,IND.32.8_1,Banswada,Taluk
+GADM2_548,Telangana,Nizamabad,Bodhan,,IND.32.8.3_1,IND.32.8_1,Bodhan,Taluk
+GADM2_548,Telangana,Nizamabad,Kamareddy,,IND.32.8.4_1,IND.32.8_1,Kamareddy,Taluk
+GADM2_548,Telangana,Nizamabad,Madnur,,IND.32.8.5_1,IND.32.8_1,Madnur,Taluk
+GADM2_548,Telangana,Nizamabad,Nizamabad,,IND.32.8.6_1,IND.32.8_1,Nizamabad,Taluk
+GADM2_548,Telangana,Nizamabad,Yellareddi,,IND.32.8.7_1,IND.32.8_1,Yellareddi,Taluk
+GADM2_549,Telangana,Ranga Reddy,Chevella,,IND.32.9.1_1,IND.32.9_1,Chevella,Taluk
+GADM2_549,Telangana,Ranga Reddy,Ibrahimpatan,,IND.32.9.2_1,IND.32.9_1,Ibrahimpatan,Taluk
+GADM2_549,Telangana,Ranga Reddy,Medchal,,IND.32.9.3_1,IND.32.9_1,Medchal,Taluk
+GADM2_549,Telangana,Ranga Reddy,Pargi,,IND.32.9.5_1,IND.32.9_1,Pargi,Taluk
+GADM2_549,Telangana,Ranga Reddy,Tandur,,IND.32.9.6_1,IND.32.9_1,Tandur,Taluk
+GADM2_549,Telangana,Ranga Reddy,Vikarabad,,IND.32.9.7_1,IND.32.9_1,Vikarabad,Taluk
+GADM2_550,Telangana,Warangal,Hanmakonda,,IND.32.10.1_1,IND.32.10_1,Hanmakonda,Taluk
+GADM2_550,Telangana,Warangal,Jangaon,,IND.32.10.2_1,IND.32.10_1,Jangaon,Taluk
+GADM2_550,Telangana,Warangal,Mulug,,IND.32.10.3_1,IND.32.10_1,Mulug,Taluk
+GADM2_550,Telangana,Warangal,Narsampet,,IND.32.10.5_1,IND.32.10_1,Narsampet,Taluk
+GADM2_550,Telangana,Warangal,Parkal,,IND.32.10.6_1,IND.32.10_1,Parkal,Taluk
+GADM2_551,Tripura,Dhalai,Kailashahar,,IND.33.1.1_1,IND.33.1_1,Kailashahar,Taluk
+GADM2_551,Tripura,Dhalai,Kamalpur,,IND.33.1.2_1,IND.33.1_1,Kamalpur,Taluk
+GADM2_552,Tripura,Gomati,Amarpur,,IND.33.2.1_1,IND.33.2_1,Amarpur,Taluk
+GADM2_552,Tripura,Gomati,Udaipur,,IND.33.2.2_1,IND.33.2_1,Udaipur,Taluk
+GADM2_553,Tripura,Khowai,Khowai,,IND.33.3.1_1,IND.33.3_1,Khowai,Taluk
+GADM2_554,Tripura,North Tripura,Dharmanagar,,IND.33.4.1_1,IND.33.4_1,Dharmanagar,Taluk
+GADM2_555,Tripura,Sipahijala,Sonamura,,IND.33.5.1_1,IND.33.5_1,Sonamura,Taluk
+GADM2_556,Tripura,South Tripura,Belonia,,IND.33.6.1_1,IND.33.6_1,Belonia,Taluk
+GADM2_556,Tripura,South Tripura,Sabrum,,IND.33.6.2_1,IND.33.6_1,Sabrum,Taluk
+GADM2_558,Tripura,West Tripura,Agartala,Sadar,IND.33.8.1_1,IND.33.8_1,Agartala,Taluk
+GADM2_559,Uttar Pradesh,Agra,Agra,,IND.34.1.1_1,IND.34.1_1,Agra,Taluk
+GADM2_559,Uttar Pradesh,Agra,Bah,,IND.34.1.2_1,IND.34.1_1,Bah,Taluk
+GADM2_559,Uttar Pradesh,Agra,Fatehabad,,IND.34.1.3_1,IND.34.1_1,Fatehabad,Taluk
+GADM2_559,Uttar Pradesh,Agra,Khairagarh,,IND.34.1.4_1,IND.34.1_1,Khairagarh,Taluk
+GADM2_559,Uttar Pradesh,Agra,Kiraoli,,IND.34.1.5_1,IND.34.1_1,Kiraoli,Taluk
+GADM2_560,Uttar Pradesh,Aligarh,Aligarh,,IND.34.2.1_1,IND.34.2_1,Aligarh,Taluk
+GADM2_560,Uttar Pradesh,Aligarh,Atrauli,,IND.34.2.2_1,IND.34.2_1,Atrauli,Taluk
+GADM2_560,Uttar Pradesh,Aligarh,Iglas,,IND.34.2.3_1,IND.34.2_1,Iglas,Taluk
+GADM2_560,Uttar Pradesh,Aligarh,Khair,,IND.34.2.4_1,IND.34.2_1,Khair,Taluk
+GADM2_560,Uttar Pradesh,Aligarh,Sikandra Rao,,IND.34.2.5_1,IND.34.2_1,SikandraRao,Taluk
+GADM2_561,Uttar Pradesh,Allahabad,Handia,,IND.34.3.1_1,IND.34.3_1,Handia,Taluk
+GADM2_561,Uttar Pradesh,Allahabad,Karchana,,IND.34.3.2_1,IND.34.3_1,Karchana,Taluk
+GADM2_561,Uttar Pradesh,Allahabad,Meja,,IND.34.3.3_1,IND.34.3_1,Meja,Taluk
+GADM2_561,Uttar Pradesh,Allahabad,Phulpur,,IND.34.3.4_1,IND.34.3_1,Phulpur,Taluk
+GADM2_561,Uttar Pradesh,Allahabad,Soraon,,IND.34.3.5_1,IND.34.3_1,Soraon,Taluk
+GADM2_562,Uttar Pradesh,Ambedkar Nagar,Akbarpur,,IND.34.4.1_1,IND.34.4_1,Akbarpur,Taluk
+GADM2_562,Uttar Pradesh,Ambedkar Nagar,Tanda,,IND.34.4.2_1,IND.34.4_1,Tanda,Taluk
+GADM2_563,Uttar Pradesh,Amethi,Amethi,,IND.34.5.1_1,IND.34.5_1,Amethi,Taluk
+GADM2_563,Uttar Pradesh,Amethi,Gauriganj,,IND.34.5.2_1,IND.34.5_1,Gauriganj,Taluk
+GADM2_563,Uttar Pradesh,Amethi,Maharajganj,,IND.34.5.3_1,IND.34.5_1,Maharajganj,Taluk
+GADM2_563,Uttar Pradesh,Amethi,Musafirkhana,,IND.34.5.4_1,IND.34.5_1,Musafirkhana,Taluk
+GADM2_563,Uttar Pradesh,Amethi,Salon,,IND.34.5.5_1,IND.34.5_1,Salon,Taluk
+GADM2_564,Uttar Pradesh,Amroha,Amroha,,IND.34.6.1_1,IND.34.6_1,Amroha,Taluk
+GADM2_564,Uttar Pradesh,Amroha,Hasanpur,,IND.34.6.2_1,IND.34.6_1,Hasanpur,Taluk
+GADM2_565,Uttar Pradesh,Auraiya,Auraiya,,IND.34.7.1_1,IND.34.7_1,Auraiya,Taluk
+GADM2_565,Uttar Pradesh,Auraiya,Bidhuna,,IND.34.7.2_1,IND.34.7_1,Bidhuna,Taluk
+GADM2_566,Uttar Pradesh,Azamgarh,Azamgarh,,IND.34.8.1_1,IND.34.8_1,Azamgarh,Taluk
+GADM2_566,Uttar Pradesh,Azamgarh,Katghar,Lalganj,IND.34.8.2_1,IND.34.8_1,Katghar,Taluk
+GADM2_566,Uttar Pradesh,Azamgarh,Phulpur,,IND.34.8.3_1,IND.34.8_1,Phulpur,Taluk
+GADM2_566,Uttar Pradesh,Azamgarh,Sagri,,IND.34.8.4_1,IND.34.8_1,Sagri,Taluk
+GADM2_567,Uttar Pradesh,Baghpat,Baghpat,,IND.34.9.1_1,IND.34.9_1,Baghpat,Taluk
+GADM2_568,Uttar Pradesh,Bahraich,Kaisarganj,,IND.34.10.1_1,IND.34.10_1,Kaisarganj,Taluk
+GADM2_568,Uttar Pradesh,Bahraich,Nanpara,,IND.34.10.2_1,IND.34.10_1,Nanpara,Taluk
+GADM2_569,Uttar Pradesh,Ballia,Ballia,,IND.34.11.1_1,IND.34.11_1,Ballia,Taluk
+GADM2_569,Uttar Pradesh,Ballia,Bansdih,,IND.34.11.2_1,IND.34.11_1,Bansdih,Taluk
+GADM2_569,Uttar Pradesh,Ballia,Rasra,,IND.34.11.3_1,IND.34.11_1,Rasra,Taluk
+GADM2_570,Uttar Pradesh,Balrampur,Balrampur,,IND.34.12.1_1,IND.34.12_1,Balrampur,Taluk
+GADM2_571,Uttar Pradesh,Banda,Baberu,,IND.34.13.1_1,IND.34.13_1,Baberu,Taluk
+GADM2_571,Uttar Pradesh,Banda,Banda,,IND.34.13.2_1,IND.34.13_1,Banda,Taluk
+GADM2_571,Uttar Pradesh,Banda,Naraini,,IND.34.13.3_1,IND.34.13_1,Naraini,Taluk
+GADM2_572,Uttar Pradesh,Barabanki,Bara Banki,Nawabganj,IND.34.14.1_1,IND.34.14_1,BaraBanki,Taluk
+GADM2_572,Uttar Pradesh,Barabanki,Fatehpur,,IND.34.14.2_1,IND.34.14_1,Fatehpur,Taluk
+GADM2_572,Uttar Pradesh,Barabanki,Haidargarh,,IND.34.14.3_1,IND.34.14_1,Haidargarh,Taluk
+GADM2_572,Uttar Pradesh,Barabanki,Ramsanehighat,,IND.34.14.4_1,IND.34.14_1,Ramsanehighat,Taluk
+GADM2_573,Uttar Pradesh,Bareilly,Aonla,,IND.34.15.1_1,IND.34.15_1,Aonla,Taluk
+GADM2_573,Uttar Pradesh,Bareilly,Baheri,,IND.34.15.2_1,IND.34.15_1,Baheri,Taluk
+GADM2_573,Uttar Pradesh,Bareilly,Bareilly,,IND.34.15.3_1,IND.34.15_1,Bareilly,Taluk
+GADM2_573,Uttar Pradesh,Bareilly,Faritpur,Faridpur,IND.34.15.4_1,IND.34.15_1,Faritpur,Taluk
+GADM2_573,Uttar Pradesh,Bareilly,Nawabganj,,IND.34.15.5_1,IND.34.15_1,Nawabganj,Taluk
+GADM2_574,Uttar Pradesh,Basti,Basti,,IND.34.16.1_1,IND.34.16_1,Basti,Taluk
+GADM2_574,Uttar Pradesh,Basti,Haraiya,,IND.34.16.2_1,IND.34.16_1,Haraiya,Taluk
+GADM2_575,Uttar Pradesh,Bijnor,Bijnor,,IND.34.17.1_1,IND.34.17_1,Bijnor,Taluk
+GADM2_575,Uttar Pradesh,Bijnor,Dhampur,,IND.34.17.2_1,IND.34.17_1,Dhampur,Taluk
+GADM2_575,Uttar Pradesh,Bijnor,Nagina,,IND.34.17.3_1,IND.34.17_1,Nagina,Taluk
+GADM2_575,Uttar Pradesh,Bijnor,Najibabad,,IND.34.17.4_1,IND.34.17_1,Najibabad,Taluk
+GADM2_576,Uttar Pradesh,Budaun,Bisauli,,IND.34.18.1_1,IND.34.18_1,Bisauli,Taluk
+GADM2_576,Uttar Pradesh,Budaun,Budaun,Badaun,IND.34.18.2_1,IND.34.18_1,Budaun,Taluk
+GADM2_576,Uttar Pradesh,Budaun,Dataganj,,IND.34.18.3_1,IND.34.18_1,Dataganj,Taluk
+GADM2_576,Uttar Pradesh,Budaun,Sahaswan,,IND.34.18.4_1,IND.34.18_1,Sahaswan,Taluk
+GADM2_577,Uttar Pradesh,Bulandshahr,Anupshahr,,IND.34.19.1_1,IND.34.19_1,Anupshahr,Taluk
+GADM2_577,Uttar Pradesh,Bulandshahr,Bulandshahr,,IND.34.19.2_1,IND.34.19_1,Bulandshahr,Taluk
+GADM2_578,Uttar Pradesh,Chandauli,Chakia,,IND.34.20.1_1,IND.34.20_1,Chakia,Taluk
+GADM2_578,Uttar Pradesh,Chandauli,Chandauli,,IND.34.20.2_1,IND.34.20_1,Chandauli,Taluk
+GADM2_579,Uttar Pradesh,Chitrakoot,Karwi,,IND.34.21.1_1,IND.34.21_1,Karwi,Taluk
+GADM2_579,Uttar Pradesh,Chitrakoot,Mau,,IND.34.21.2_1,IND.34.21_1,Mau,Taluk
+GADM2_580,Uttar Pradesh,Deoria,Deoria,,IND.34.22.1_1,IND.34.22_1,Deoria,Taluk
+GADM2_580,Uttar Pradesh,Deoria,Salempur,,IND.34.22.2_1,IND.34.22_1,Salempur,Taluk
+GADM2_581,Uttar Pradesh,Etah,Aliganj,,IND.34.23.1_1,IND.34.23_1,Aliganj,Taluk
+GADM2_581,Uttar Pradesh,Etah,Etah,,IND.34.23.2_1,IND.34.23_1,Etah,Taluk
+GADM2_581,Uttar Pradesh,Etah,Jalesar,,IND.34.23.3_1,IND.34.23_1,Jalesar,Taluk
+GADM2_582,Uttar Pradesh,Etawah,Bharthana,,IND.34.24.1_1,IND.34.24_1,Bharthana,Taluk
+GADM2_582,Uttar Pradesh,Etawah,Etawah,,IND.34.24.2_1,IND.34.24_1,Etawah,Taluk
+GADM2_583,Uttar Pradesh,Faizabad,Bikapur,,IND.34.25.1_1,IND.34.25_1,Bikapur,Taluk
+GADM2_583,Uttar Pradesh,Faizabad,Faizabad,,IND.34.25.2_1,IND.34.25_1,Faizabad,Taluk
+GADM2_584,Uttar Pradesh,Farrukhabad,Fatehgarh,,IND.34.26.1_1,IND.34.26_1,Fatehgarh,Taluk
+GADM2_584,Uttar Pradesh,Farrukhabad,Kaimganj,,IND.34.26.2_1,IND.34.26_1,Kaimganj,Taluk
+GADM2_585,Uttar Pradesh,Fatehpur,Bindki,,IND.34.27.1_1,IND.34.27_1,Bindki,Taluk
+GADM2_585,Uttar Pradesh,Fatehpur,Fatehpur,,IND.34.27.2_1,IND.34.27_1,Fatehpur,Taluk
+GADM2_585,Uttar Pradesh,Fatehpur,Khaga,,IND.34.27.3_1,IND.34.27_1,Khaga,Taluk
+GADM2_586,Uttar Pradesh,Firozabad,Etmadpur,,IND.34.28.1_1,IND.34.28_1,Etmadpur,Taluk
+GADM2_586,Uttar Pradesh,Firozabad,Firozabad,,IND.34.28.2_1,IND.34.28_1,Firozabad,Taluk
+GADM2_586,Uttar Pradesh,Firozabad,Jasrana,,IND.34.28.3_1,IND.34.28_1,Jasrana,Taluk
+GADM2_586,Uttar Pradesh,Firozabad,Shikohabad,,IND.34.28.4_1,IND.34.28_1,Shikohabad,Taluk
+GADM2_587,Uttar Pradesh,Gautam Buddha Nagar,Dadri,,IND.34.29.1_1,IND.34.29_1,Dadri,Taluk
+GADM2_587,Uttar Pradesh,Gautam Buddha Nagar,Khurja,,IND.34.29.2_1,IND.34.29_1,Khurja,Taluk
+GADM2_587,Uttar Pradesh,Gautam Buddha Nagar,Sikandarabad,,IND.34.29.3_1,IND.34.29_1,Sikandarabad,Taluk
+GADM2_588,Uttar Pradesh,Ghaziabad,Ghaziabad,,IND.34.30.1_1,IND.34.30_1,Ghaziabad,Taluk
+GADM2_589,Uttar Pradesh,Ghazipur,Ghazipur,,IND.34.31.1_1,IND.34.31_1,Ghazipur,Taluk
+GADM2_589,Uttar Pradesh,Ghazipur,Muhammadabad,,IND.34.31.2_1,IND.34.31_1,Muhammadabad,Taluk
+GADM2_589,Uttar Pradesh,Ghazipur,Saidpur,,IND.34.31.3_1,IND.34.31_1,Saidpur,Taluk
+GADM2_589,Uttar Pradesh,Ghazipur,Zamania,,IND.34.31.4_1,IND.34.31_1,Zamania,Taluk
+GADM2_590,Uttar Pradesh,Gonda,Gonda,,IND.34.32.1_1,IND.34.32_1,Gonda,Taluk
+GADM2_590,Uttar Pradesh,Gonda,Tarabganj,,IND.34.32.2_1,IND.34.32_1,Tarabganj,Taluk
+GADM2_590,Uttar Pradesh,Gonda,Utraula,,IND.34.32.3_1,IND.34.32_1,Utraula,Taluk
+GADM2_591,Uttar Pradesh,Gorakhpur,Bansgaon,,IND.34.33.1_1,IND.34.33_1,Bansgaon,Taluk
+GADM2_591,Uttar Pradesh,Gorakhpur,Gorakhpur,,IND.34.33.2_1,IND.34.33_1,Gorakhpur,Taluk
+GADM2_592,Uttar Pradesh,Hamirpur,Hamirpur,,IND.34.34.1_1,IND.34.34_1,Hamirpur,Taluk
+GADM2_592,Uttar Pradesh,Hamirpur,Maudaha,,IND.34.34.2_1,IND.34.34_1,Maudaha,Taluk
+GADM2_592,Uttar Pradesh,Hamirpur,Rath,,IND.34.34.3_1,IND.34.34_1,Rath,Taluk
+GADM2_593,Uttar Pradesh,Hapur,Garhmuktesar,,IND.34.35.1_1,IND.34.35_1,Garhmuktesar,Taluk
+GADM2_593,Uttar Pradesh,Hapur,Hapur,,IND.34.35.2_1,IND.34.35_1,Hapur,Taluk
+GADM2_594,Uttar Pradesh,Hardoi,Bilgram,,IND.34.36.1_1,IND.34.36_1,Bilgram,Taluk
+GADM2_594,Uttar Pradesh,Hardoi,Hardoi,,IND.34.36.2_1,IND.34.36_1,Hardoi,Taluk
+GADM2_594,Uttar Pradesh,Hardoi,Sandila,,IND.34.36.3_1,IND.34.36_1,Sandila,Taluk
+GADM2_594,Uttar Pradesh,Hardoi,Shahabad,,IND.34.36.4_1,IND.34.36_1,Shahabad,Taluk
+GADM2_595,Uttar Pradesh,Hathras,Hathras,,IND.34.37.1_1,IND.34.37_1,Hathras,Taluk
+GADM2_596,Uttar Pradesh,Jalaun,Jalaun,,IND.34.38.1_1,IND.34.38_1,Jalaun,Taluk
+GADM2_596,Uttar Pradesh,Jalaun,Kalpi,,IND.34.38.2_1,IND.34.38_1,Kalpi,Taluk
+GADM2_596,Uttar Pradesh,Jalaun,Konch,,IND.34.38.3_1,IND.34.38_1,Konch,Taluk
+GADM2_596,Uttar Pradesh,Jalaun,Orai,,IND.34.38.4_1,IND.34.38_1,Orai,Taluk
+GADM2_597,Uttar Pradesh,Jaunpur,Jaunpur,,IND.34.39.1_1,IND.34.39_1,Jaunpur,Taluk
+GADM2_597,Uttar Pradesh,Jaunpur,Kirakat,,IND.34.39.2_1,IND.34.39_1,Kirakat,Taluk
+GADM2_597,Uttar Pradesh,Jaunpur,Machhlishahr,,IND.34.39.3_1,IND.34.39_1,Machhlishahr,Taluk
+GADM2_597,Uttar Pradesh,Jaunpur,Mariahu,,IND.34.39.4_1,IND.34.39_1,Mariahu,Taluk
+GADM2_597,Uttar Pradesh,Jaunpur,Shahganj,,IND.34.39.5_1,IND.34.39_1,Shahganj,Taluk
+GADM2_598,Uttar Pradesh,Jhansi,Garautha,,IND.34.40.1_1,IND.34.40_1,Garautha,Taluk
+GADM2_598,Uttar Pradesh,Jhansi,Jhansi,,IND.34.40.2_1,IND.34.40_1,Jhansi,Taluk
+GADM2_598,Uttar Pradesh,Jhansi,Mau Ranipur,,IND.34.40.3_1,IND.34.40_1,MauRanipur,Taluk
+GADM2_598,Uttar Pradesh,Jhansi,Moth,,IND.34.40.4_1,IND.34.40_1,Moth,Taluk
+GADM2_599,Uttar Pradesh,Kannauj,Chhibramau,,IND.34.41.1_1,IND.34.41_1,Chhibramau,Taluk
+GADM2_599,Uttar Pradesh,Kannauj,Kannauj,,IND.34.41.2_1,IND.34.41_1,Kannauj,Taluk
+GADM2_600,Uttar Pradesh,Kanpur Dehat,Akbarpur,,IND.34.42.1_1,IND.34.42_1,Akbarpur,Taluk
+GADM2_600,Uttar Pradesh,Kanpur Dehat,Bilhaur,,IND.34.42.2_1,IND.34.42_1,Bilhaur,Taluk
+GADM2_600,Uttar Pradesh,Kanpur Dehat,Derapur,,IND.34.42.3_1,IND.34.42_1,Derapur,Taluk
+GADM2_600,Uttar Pradesh,Kanpur Dehat,Pukhrayan,,IND.34.42.4_1,IND.34.42_1,Pukhrayan,Taluk
+GADM2_601,Uttar Pradesh,Kanpur Nagar,Bilhaur,,IND.34.43.1_1,IND.34.43_1,Bilhaur,Taluk
+GADM2_601,Uttar Pradesh,Kanpur Nagar,Ghatampur,,IND.34.43.2_1,IND.34.43_1,Ghatampur,Taluk
+GADM2_601,Uttar Pradesh,Kanpur Nagar,Kanpur,,IND.34.43.3_1,IND.34.43_1,Kanpur,Taluk
+GADM2_602,Uttar Pradesh,Kasganj,Aliganj,,IND.34.44.1_1,IND.34.44_1,Aliganj,Taluk
+GADM2_602,Uttar Pradesh,Kasganj,Kasganj,,IND.34.44.2_1,IND.34.44_1,Kasganj,Taluk
+GADM2_603,Uttar Pradesh,Kaushambi,Allahabad,,IND.34.45.1_1,IND.34.45_1,Allahabad,Taluk
+GADM2_603,Uttar Pradesh,Kaushambi,Manjhanpur,,IND.34.45.2_1,IND.34.45_1,Manjhanpur,Taluk
+GADM2_603,Uttar Pradesh,Kaushambi,Sirathu,,IND.34.45.3_1,IND.34.45_1,Sirathu,Taluk
+GADM2_604,Uttar Pradesh,Kushinagar,Hata,,IND.34.46.1_1,IND.34.46_1,Hata,Taluk
+GADM2_604,Uttar Pradesh,Kushinagar,Padrauna,,IND.34.46.2_1,IND.34.46_1,Padrauna,Taluk
+GADM2_605,Uttar Pradesh,Lakhimpur Kheri,Lakhimpur,,IND.34.47.1_1,IND.34.47_1,Lakhimpur,Taluk
+GADM2_605,Uttar Pradesh,Lakhimpur Kheri,Muhamdi,,IND.34.47.2_1,IND.34.47_1,Muhamdi,Taluk
+GADM2_605,Uttar Pradesh,Lakhimpur Kheri,Nighasan,,IND.34.47.3_1,IND.34.47_1,Nighasan,Taluk
+GADM2_606,Uttar Pradesh,Lalitpur,Lalitpur,,IND.34.48.1_1,IND.34.48_1,Lalitpur,Taluk
+GADM2_606,Uttar Pradesh,Lalitpur,Mahrauni,,IND.34.48.2_1,IND.34.48_1,Mahrauni,Taluk
+GADM2_607,Uttar Pradesh,Lucknow,Lucknow,,IND.34.49.1_1,IND.34.49_1,Lucknow,Taluk
+GADM2_607,Uttar Pradesh,Lucknow,Malihabad,,IND.34.49.2_1,IND.34.49_1,Malihabad,Taluk
+GADM2_607,Uttar Pradesh,Lucknow,Mohanlalganj,,IND.34.49.3_1,IND.34.49_1,Mohanlalganj,Taluk
+GADM2_608,Uttar Pradesh,Maharajganj,Maharajganj,,IND.34.50.1_1,IND.34.50_1,Maharajganj,Taluk
+GADM2_608,Uttar Pradesh,Maharajganj,Pharenda,,IND.34.50.2_1,IND.34.50_1,Pharenda,Taluk
+GADM2_609,Uttar Pradesh,Mahoba,Charkhari,,IND.34.51.1_1,IND.34.51_1,Charkhari,Taluk
+GADM2_609,Uttar Pradesh,Mahoba,Kulpahar,,IND.34.51.2_1,IND.34.51_1,Kulpahar,Taluk
+GADM2_609,Uttar Pradesh,Mahoba,Mahoba,,IND.34.51.3_1,IND.34.51_1,Mahoba,Taluk
+GADM2_610,Uttar Pradesh,Mainpuri,Bhongaon,,IND.34.52.1_1,IND.34.52_1,Bhongaon,Taluk
+GADM2_610,Uttar Pradesh,Mainpuri,Karhal,,IND.34.52.2_1,IND.34.52_1,Karhal,Taluk
+GADM2_610,Uttar Pradesh,Mainpuri,Mainpuri,,IND.34.52.3_1,IND.34.52_1,Mainpuri,Taluk
+GADM2_611,Uttar Pradesh,Mathura,Chhata,,IND.34.53.1_1,IND.34.53_1,Chhata,Taluk
+GADM2_611,Uttar Pradesh,Mathura,Mat,,IND.34.53.2_1,IND.34.53_1,Mat,Taluk
+GADM2_611,Uttar Pradesh,Mathura,Mathura,,IND.34.53.3_1,IND.34.53_1,Mathura,Taluk
+GADM2_611,Uttar Pradesh,Mathura,Sadabad,,IND.34.53.4_1,IND.34.53_1,Sadabad,Taluk
+GADM2_612,Uttar Pradesh,Mau,Ghosi,,IND.34.54.1_1,IND.34.54_1,Ghosi,Taluk
+GADM2_612,Uttar Pradesh,Mau,Mau,Maunathbhanjan,IND.34.54.2_1,IND.34.54_1,Mau,Taluk
+GADM2_613,Uttar Pradesh,Meerut,Mawana,,IND.34.55.1_1,IND.34.55_1,Mawana,Taluk
+GADM2_613,Uttar Pradesh,Meerut,Meerut,,IND.34.55.2_1,IND.34.55_1,Meerut,Taluk
+GADM2_613,Uttar Pradesh,Meerut,Sardhana,,IND.34.55.3_1,IND.34.55_1,Sardhana,Taluk
+GADM2_614,Uttar Pradesh,Mirzapur,Chunar,,IND.34.56.1_1,IND.34.56_1,Chunar,Taluk
+GADM2_614,Uttar Pradesh,Mirzapur,Mirzapur,,IND.34.56.2_1,IND.34.56_1,Mirzapur,Taluk
+GADM2_615,Uttar Pradesh,Moradabad,Bilari,,IND.34.57.1_1,IND.34.57_1,Bilari,Taluk
+GADM2_615,Uttar Pradesh,Moradabad,Moradabad,,IND.34.57.2_1,IND.34.57_1,Moradabad,Taluk
+GADM2_615,Uttar Pradesh,Moradabad,Thakurdwara,,IND.34.57.3_1,IND.34.57_1,Thakurdwara,Taluk
+GADM2_616,Uttar Pradesh,Muzaffarnagar,Budhana,,IND.34.58.1_1,IND.34.58_1,Budhana,Taluk
+GADM2_616,Uttar Pradesh,Muzaffarnagar,Jansath,,IND.34.58.2_1,IND.34.58_1,Jansath,Taluk
+GADM2_616,Uttar Pradesh,Muzaffarnagar,Muzaffarnagar,,IND.34.58.3_1,IND.34.58_1,Muzaffarnagar,Taluk
+GADM2_617,Uttar Pradesh,Pilibhit,Bisalpur,,IND.34.59.1_1,IND.34.59_1,Bisalpur,Taluk
+GADM2_617,Uttar Pradesh,Pilibhit,Pilibhit,,IND.34.59.2_1,IND.34.59_1,Pilibhit,Taluk
+GADM2_617,Uttar Pradesh,Pilibhit,Puranpur,,IND.34.59.3_1,IND.34.59_1,Puranpur,Taluk
+GADM2_618,Uttar Pradesh,Pratapgarh,Bela,Pratapgarh,IND.34.60.1_1,IND.34.60_1,Bela,Taluk
+GADM2_618,Uttar Pradesh,Pratapgarh,Kunda,,IND.34.60.2_1,IND.34.60_1,Kunda,Taluk
+GADM2_618,Uttar Pradesh,Pratapgarh,Patti,,IND.34.60.3_1,IND.34.60_1,Patti,Taluk
+GADM2_619,Uttar Pradesh,Rae Bareli,Dalmau,,IND.34.61.1_1,IND.34.61_1,Dalmau,Taluk
+GADM2_619,Uttar Pradesh,Rae Bareli,Maharajganj,,IND.34.61.2_1,IND.34.61_1,Maharajganj,Taluk
+GADM2_619,Uttar Pradesh,Rae Bareli,Rae Bareli,,IND.34.61.3_1,IND.34.61_1,RaeBareli,Taluk
+GADM2_619,Uttar Pradesh,Rae Bareli,Salon,,IND.34.61.4_1,IND.34.61_1,Salon,Taluk
+GADM2_620,Uttar Pradesh,Rampur,Bilaspur,,IND.34.62.1_1,IND.34.62_1,Bilaspur,Taluk
+GADM2_620,Uttar Pradesh,Rampur,Milak,,IND.34.62.2_1,IND.34.62_1,Milak,Taluk
+GADM2_620,Uttar Pradesh,Rampur,Rampur,,IND.34.62.3_1,IND.34.62_1,Rampur,Taluk
+GADM2_620,Uttar Pradesh,Rampur,Shahabad,,IND.34.62.4_1,IND.34.62_1,Shahabad,Taluk
+GADM2_620,Uttar Pradesh,Rampur,Suar,,IND.34.62.5_1,IND.34.62_1,Suar,Taluk
+GADM2_621,Uttar Pradesh,Saharanpur,Deoband,,IND.34.63.1_1,IND.34.63_1,Deoband,Taluk
+GADM2_621,Uttar Pradesh,Saharanpur,Nakur,,IND.34.63.2_1,IND.34.63_1,Nakur,Taluk
+GADM2_621,Uttar Pradesh,Saharanpur,Saharanpur,,IND.34.63.3_1,IND.34.63_1,Saharanpur,Taluk
+GADM2_622,Uttar Pradesh,Sambhal,Bilari,,IND.34.64.1_1,IND.34.64_1,Bilari,Taluk
+GADM2_622,Uttar Pradesh,Sambhal,Gunnaur,,IND.34.64.2_1,IND.34.64_1,Gunnaur,Taluk
+GADM2_622,Uttar Pradesh,Sambhal,Sambhal,,IND.34.64.3_1,IND.34.64_1,Sambhal,Taluk
+GADM2_623,Uttar Pradesh,Sant Kabir Nagar,Khalilabad,,IND.34.65.1_1,IND.34.65_1,Khalilabad,Taluk
+GADM2_624,Uttar Pradesh,Sant Ravi Das Nagar,Gyanpur,,IND.34.66.1_1,IND.34.66_1,Gyanpur,Taluk
+GADM2_625,Uttar Pradesh,Shahjahanpur,Jalalabad,,IND.34.67.1_1,IND.34.67_1,Jalalabad,Taluk
+GADM2_625,Uttar Pradesh,Shahjahanpur,Pawayan,,IND.34.67.2_1,IND.34.67_1,Pawayan,Taluk
+GADM2_625,Uttar Pradesh,Shahjahanpur,Shahjahanpur,,IND.34.67.3_1,IND.34.67_1,Shahjahanpur,Taluk
+GADM2_625,Uttar Pradesh,Shahjahanpur,Tilhar,,IND.34.67.4_1,IND.34.67_1,Tilhar,Taluk
+GADM2_626,Uttar Pradesh,Shamli,Budhana,,IND.34.68.1_1,IND.34.68_1,Budhana,Taluk
+GADM2_626,Uttar Pradesh,Shamli,Kairana,,IND.34.68.2_1,IND.34.68_1,Kairana,Taluk
+GADM2_627,Uttar Pradesh,Shravasti,Bahraich,,IND.34.69.1_1,IND.34.69_1,Bahraich,Taluk
+GADM2_628,Uttar Pradesh,Siddharth Nagar,Bansi,,IND.34.70.1_1,IND.34.70_1,Bansi,Taluk
+GADM2_628,Uttar Pradesh,Siddharth Nagar,Domriaganj,,IND.34.70.2_1,IND.34.70_1,Domriaganj,Taluk
+GADM2_628,Uttar Pradesh,Siddharth Nagar,Naugarh,,IND.34.70.3_1,IND.34.70_1,Naugarh,Taluk
+GADM2_629,Uttar Pradesh,Sitapur,Biswan,,IND.34.71.1_1,IND.34.71_1,Biswan,Taluk
+GADM2_629,Uttar Pradesh,Sitapur,Misrikh,,IND.34.71.2_1,IND.34.71_1,Misrikh,Taluk
+GADM2_629,Uttar Pradesh,Sitapur,Sidhauli,,IND.34.71.3_1,IND.34.71_1,Sidhauli,Taluk
+GADM2_629,Uttar Pradesh,Sitapur,Sitapur,,IND.34.71.4_1,IND.34.71_1,Sitapur,Taluk
+GADM2_630,Uttar Pradesh,Sonbhadra,Dudhi,,IND.34.72.1_1,IND.34.72_1,Dudhi,Taluk
+GADM2_630,Uttar Pradesh,Sonbhadra,Robertsganj,,IND.34.72.2_1,IND.34.72_1,Robertsganj,Taluk
+GADM2_631,Uttar Pradesh,Sultanpur,Kadipur,,IND.34.73.1_1,IND.34.73_1,Kadipur,Taluk
+GADM2_631,Uttar Pradesh,Sultanpur,Sultanpur,,IND.34.73.2_1,IND.34.73_1,Sultanpur,Taluk
+GADM2_632,Uttar Pradesh,Unnao,Hasanganj,,IND.34.74.1_1,IND.34.74_1,Hasanganj,Taluk
+GADM2_632,Uttar Pradesh,Unnao,Purwa,,IND.34.74.2_1,IND.34.74_1,Purwa,Taluk
+GADM2_632,Uttar Pradesh,Unnao,Safipur,,IND.34.74.3_1,IND.34.74_1,Safipur,Taluk
+GADM2_632,Uttar Pradesh,Unnao,Unnao,,IND.34.74.4_1,IND.34.74_1,Unnao,Taluk
+GADM2_633,Uttar Pradesh,Varanasi,Varanasi,,IND.34.75.1_1,IND.34.75_1,Varanasi,Taluk
+GADM2_634,Uttarakhand,Almora,Almora,,IND.35.1.1_1,IND.35.1_1,Almora,Taluk
+GADM2_634,Uttarakhand,Almora,Ranikhet,,IND.35.1.2_1,IND.35.1_1,Ranikhet,Taluk
+GADM2_635,Uttarakhand,Bageshwar,Bageshwar,,IND.35.2.1_1,IND.35.2_1,Bageshwar,Taluk
+GADM2_636,Uttarakhand,Chamoli,Chamoli,,IND.35.3.1_1,IND.35.3_1,Chamoli,Taluk
+GADM2_636,Uttarakhand,Chamoli,Joshimath,,IND.35.3.2_1; Z05.35.3.2_1,IND.35.3_1; Z05.35.3_1,Joshimath,Taluk
+GADM2_636,Uttarakhand,Chamoli,Karnaprayag,,IND.35.3.3_1,IND.35.3_1,Karnaprayag,Taluk
+GADM2_637,Uttarakhand,Champawat,Champawat,,IND.35.4.1_1,IND.35.4_1,Champawat,Taluk
+GADM2_638,Uttarakhand,Dehradun,Chakrata,,IND.35.5.1_1,IND.35.5_1,Chakrata,Taluk
+GADM2_638,Uttarakhand,Dehradun,Dehra Dun,,IND.35.5.2_1,IND.35.5_1,DehraDun,Taluk
+GADM2_639,Uttarakhand,Garhwal,Lansdowne,,IND.35.6.1_1,IND.35.6_1,Lansdowne,Taluk
+GADM2_639,Uttarakhand,Garhwal,Pauri,,IND.35.6.2_1,IND.35.6_1,Pauri,Taluk
+GADM2_640,Uttarakhand,Hardwar,Haridwar,,IND.35.7.1_1,IND.35.7_1,Haridwar,Taluk
+GADM2_640,Uttarakhand,Hardwar,Roorkee,,IND.35.7.2_1,IND.35.7_1,Roorkee,Taluk
+GADM2_641,Uttarakhand,Nainital,Haldwani,,IND.35.8.1_1,IND.35.8_1,Haldwani,Taluk
+GADM2_641,Uttarakhand,Nainital,Naini Tal,,IND.35.8.3_1,IND.35.8_1,NainiTal,Taluk
+GADM2_642,Uttarakhand,Pithoragarh,Dharchula,,IND.35.9.1_1,IND.35.9_1,Dharchula,Taluk
+GADM2_642,Uttarakhand,Pithoragarh,Didihat,,IND.35.9.2_1,IND.35.9_1,Didihat,Taluk
+GADM2_642,Uttarakhand,Pithoragarh,Munsyari,,IND.35.9.3_1; Z05.35.9.3_1,IND.35.9_1; Z05.35.9_1,Munsyari,Taluk
+GADM2_642,Uttarakhand,Pithoragarh,Pithoragarh,,IND.35.9.4_1,IND.35.9_1,Pithoragarh,Taluk
+GADM2_643,Uttarakhand,Rudraprayag,Okhimath,,IND.35.10.1_1,IND.35.10_1,Okhimath,Taluk
+GADM2_644,Uttarakhand,Tehri Garhwal,Narendranagar,Devaprayag,IND.35.11.2_1,IND.35.11_1,Narendranagar,Taluk
+GADM2_644,Uttarakhand,Tehri Garhwal,Tehri,,IND.35.11.3_1,IND.35.11_1,Tehri,Taluk
+GADM2_645,Uttarakhand,Udham Singh Nagar,Bazpur,Kichha,IND.35.12.1_1,IND.35.12_1,Bazpur,Taluk
+GADM2_645,Uttarakhand,Udham Singh Nagar,Kashipur,,IND.35.12.2_1,IND.35.12_1,Kashipur,Taluk
+GADM2_645,Uttarakhand,Udham Singh Nagar,Khatima,,IND.35.12.3_1,IND.35.12_1,Khatima,Taluk
+GADM2_645,Uttarakhand,Udham Singh Nagar,Kichha,Sitarganj,IND.35.12.4_1,IND.35.12_1,Kichha,Taluk
+GADM2_646,Uttarakhand,Uttarkashi,Bhatwari,,IND.35.13.1_1; Z09.35.13.1_1,IND.35.13_1; Z09.35.13_1,Bhatwari,Taluk
+GADM2_646,Uttarakhand,Uttarkashi,Dunda,,IND.35.13.2_1,IND.35.13_1,Dunda,Taluk
+GADM2_646,Uttarakhand,Uttarkashi,Purola,,IND.35.13.3_1,IND.35.13_1,Purola,Taluk
+GADM2_646,Uttarakhand,Uttarkashi,Rajgarhi,,IND.35.13.4_1,IND.35.13_1,Rajgarhi,Taluk
+GADM2_647,West Bengal,Alipurduar,Alipur Duar,Alipurduar,IND.36.1.1_1,IND.36.1_1,AlipurDuar,Taluk
+GADM2_648,West Bengal,Bankura,Bankura,,IND.36.2.1_1,IND.36.2_1,Bankura,Taluk
+GADM2_648,West Bengal,Bankura,Bishnupur,,IND.36.2.2_1,IND.36.2_1,Bishnupur,Taluk
+GADM2_649,West Bengal,Barddhaman,Asansol,,IND.36.3.1_1,IND.36.3_1,Asansol,Taluk
+GADM2_649,West Bengal,Barddhaman,Barddhaman,,IND.36.3.2_1,IND.36.3_1,Barddhaman,Taluk
+GADM2_649,West Bengal,Barddhaman,Durgapur,,IND.36.3.3_1,IND.36.3_1,Durgapur,Taluk
+GADM2_649,West Bengal,Barddhaman,Kalna,,IND.36.3.4_1,IND.36.3_1,Kalna,Taluk
+GADM2_649,West Bengal,Barddhaman,Katoya,,IND.36.3.5_1,IND.36.3_1,Katoya,Taluk
+GADM2_650,West Bengal,Birbhum,Bolpur,,IND.36.4.1_1,IND.36.4_1,Bolpur,Taluk
+GADM2_650,West Bengal,Birbhum,Rampur Hat,,IND.36.4.2_1,IND.36.4_1,RampurHat,Taluk
+GADM2_650,West Bengal,Birbhum,Siuri,,IND.36.4.3_1,IND.36.4_1,Siuri,Taluk
+GADM2_651,West Bengal,Dakshin Dinajpur,Balurghat,,IND.36.5.1_1,IND.36.5_1,Balurghat,Taluk
+GADM2_652,West Bengal,Darjiling,Darjiling,,IND.36.6.1_1,IND.36.6_1,Darjiling,Taluk
+GADM2_652,West Bengal,Darjiling,Kalimpong,,IND.36.6.2_1,IND.36.6_1,Kalimpong,Taluk
+GADM2_652,West Bengal,Darjiling,Kurseong,Karsiyang,IND.36.6.3_1,IND.36.6_1,Kurseong,Taluk
+GADM2_652,West Bengal,Darjiling,Siliguri,,IND.36.6.4_1,IND.36.6_1,Siliguri,Taluk
+GADM2_653,West Bengal,Haora,Haora,,IND.36.7.1_1,IND.36.7_1,Haora,Taluk
+GADM2_653,West Bengal,Haora,Uluberiya,,IND.36.7.2_1,IND.36.7_1,Uluberiya,Taluk
+GADM2_654,West Bengal,Hugli,Arambag,,IND.36.8.1_1,IND.36.8_1,Arambag,Taluk
+GADM2_654,West Bengal,Hugli,Chandannagar,,IND.36.8.2_1,IND.36.8_1,Chandannagar,Taluk
+GADM2_654,West Bengal,Hugli,Chunchura,Hugli,IND.36.8.3_1,IND.36.8_1,Chunchura,Taluk
+GADM2_654,West Bengal,Hugli,Shrirampur,,IND.36.8.4_1,IND.36.8_1,Shrirampur,Taluk
+GADM2_655,West Bengal,Jalpaiguri,Jalpaiguri,,IND.36.9.1_1,IND.36.9_1,Jalpaiguri,Taluk
+GADM2_656,West Bengal,Koch Bihar,Dinhata,,IND.36.10.1_1,IND.36.10_1,Dinhata,Taluk
+GADM2_656,West Bengal,Koch Bihar,Kochbihar,,IND.36.10.2_1,IND.36.10_1,Kochbihar,Taluk
+GADM2_656,West Bengal,Koch Bihar,Mathabhanga,,IND.36.10.3_1,IND.36.10_1,Mathabhanga,Taluk
+GADM2_656,West Bengal,Koch Bihar,Mekhliganj,,IND.36.10.4_1,IND.36.10_1,Mekhliganj,Taluk
+GADM2_656,West Bengal,Koch Bihar,Tufanganj,,IND.36.10.5_1,IND.36.10_1,Tufanganj,Taluk
+GADM2_657,West Bengal,Kolkata,Alipur,Presidencytown,IND.36.11.1_1,IND.36.11_1,Alipur,Taluk
+GADM2_658,West Bengal,Maldah,Maldah,,IND.36.12.1_1,IND.36.12_1,Maldah,Taluk
+GADM2_659,West Bengal,Murshidabad,Baharampur,,IND.36.13.1_1,IND.36.13_1,Baharampur,Taluk
+GADM2_659,West Bengal,Murshidabad,Jangipur,,IND.36.13.2_1,IND.36.13_1,Jangipur,Taluk
+GADM2_659,West Bengal,Murshidabad,Kandi,,IND.36.13.3_1,IND.36.13_1,Kandi,Taluk
+GADM2_659,West Bengal,Murshidabad,Murshidabad,,IND.36.13.4_1,IND.36.13_1,Murshidabad,Taluk
+GADM2_660,West Bengal,Nadia,Kalyani,,IND.36.14.1_1,IND.36.14_1,Kalyani,Taluk
+GADM2_660,West Bengal,Nadia,Krishnanagar,,IND.36.14.2_1,IND.36.14_1,Krishnanagar,Taluk
+GADM2_660,West Bengal,Nadia,Ranaghat,,IND.36.14.3_1,IND.36.14_1,Ranaghat,Taluk
+GADM2_661,West Bengal,North24Parganas,Bangaon,,IND.36.15.1_1,IND.36.15_1,Bangaon,Taluk
+GADM2_661,West Bengal,North24Parganas,Barakpur,,IND.36.15.2_1,IND.36.15_1,Barakpur,Taluk
+GADM2_661,West Bengal,North24Parganas,Barasat,,IND.36.15.3_1,IND.36.15_1,Barasat,Taluk
+GADM2_661,West Bengal,North24Parganas,Basirhat,,IND.36.15.4_1,IND.36.15_1,Basirhat,Taluk
+GADM2_662,West Bengal,Pashchim Medinipur,Ghatal,,IND.36.16.1_1,IND.36.16_1,Ghatal,Taluk
+GADM2_662,West Bengal,Pashchim Medinipur,Jhargram,,IND.36.16.2_1,IND.36.16_1,Jhargram,Taluk
+GADM2_662,West Bengal,Pashchim Medinipur,Medinipur,,IND.36.16.3_1,IND.36.16_1,Medinipur,Taluk
+GADM2_663,West Bengal,Purba Medinipur,Kanthi,,IND.36.17.1_1,IND.36.17_1,Kanthi,Taluk
+GADM2_663,West Bengal,Purba Medinipur,Tamluk,,IND.36.17.2_1,IND.36.17_1,Tamluk,Taluk
+GADM2_664,West Bengal,Puruliya,Puruliya,,IND.36.18.1_1,IND.36.18_1,Puruliya,Taluk
+GADM2_665,West Bengal,South24Parganas,Diamond Harbour,,IND.36.19.1_1,IND.36.19_1,DiamondHarbour,Taluk
+GADM2_666,West Bengal,Uttar Dinajpur,Islampur,,IND.36.20.1_1,IND.36.20_1,Islampur,Taluk
+GADM2_666,West Bengal,Uttar Dinajpur,Raiganj,,IND.36.20.2_1,IND.36.20_1,Raiganj,Taluk

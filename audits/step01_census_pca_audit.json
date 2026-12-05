@@ -1,0 +1,63 @@
+{
+  "output_name": "census2011_pca_district_clean.parquet",
+  "processing_phase": "Phase 1 - Step 1 (Census 2011 PCA Cleaning)",
+  "source_dataset": "D:\\6sdg6\\data\\raw\\census\\census2011_pca_district.xlsx",
+  "source_authority": "Census of India 2011 Primary Census Abstract (PCA)",
+  "processing_date_utc": "2026-11-22T04:15:20.750600+00:00",
+  "package_versions": {
+    "python": "3.14.0",
+    "pandas": "3.0.3"
+  },
+  "raw_shape": [
+    2028,
+    94
+  ],
+  "cleaned_shape": [
+    640,
+    11
+  ],
+  "null_cells_after_cleaning": 0,
+  "whitespace_fixes_logged": 180,
+  "zero_rural_districts_count": 9,
+  "zero_rural_districts": [
+    "New Delhi",
+    "Central",
+    "Kolkata",
+    "Mumbai Suburban",
+    "Mumbai",
+    "Hyderabad",
+    "Chennai",
+    "Yanam",
+    "Mahe"
+  ],
+  "zero_urban_districts_count": 3,
+  "benchmark_crosscheck": {
+    "Rural_Pct": {
+      "min": 0.0,
+      "median": 80.17,
+      "max": 100.0
+    },
+    "SC_ST_Pct": {
+      "min": 0.34,
+      "median": 25.12,
+      "max": 98.58
+    },
+    "Literacy_Deficit_Pct": {
+      "min": 2.09,
+      "median": 27.83,
+      "max": 63.9
+    },
+    "pearson_r_rural_vs_lit_deficit": 0.55
+  },
+  "saved_locations": {
+    "primary_pipeline_parquet": "D:\\6sdg6\\data\\interim\\census2011_pca_district_clean.parquet",
+    "backup_parquet": "D:\\6sdg6\\cleaned_datasets\\census2011_pca_district_clean.parquet",
+    "backup_csv": "D:\\6sdg6\\cleaned_datasets\\census2011_pca_district_clean.csv",
+    "whitespace_audit_csv": "D:\\6sdg6\\audits\\step01_census_pca_whitespace_fixes.csv"
+  },
+  "completion_status": "PASSED",
+  "data_quality_warnings": [
+    "Census 2011 PCA contains 35 States/UTs (Telangana under State_Code '28', Ladakh under '01').",
+    "PCA has no tap-water/drinking-water access column; literacy deficit is used in Phase 9."
+  ]
+}

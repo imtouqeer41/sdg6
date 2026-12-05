@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.zip
+audits_locked_backup/
+data/processed_locked_backup/
+.agy/
+.vscode/
+*.log
+*.tmp
+data/raw/

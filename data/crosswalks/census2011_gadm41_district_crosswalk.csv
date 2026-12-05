@@ -1,0 +1,642 @@
+State_Code,District_Code,State_Name_Census,District_Name_Census,GADM_District_ID,State_Name_GADM,District_Name_GADM,GID_2,crosswalk_type,match_method,verification_status,notes
+01,001,JAMMU & KASHMIR,Kupwara,GADM2_210,Jammu and Kashmir,Kupwara,Z01.14.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,002,JAMMU & KASHMIR,Badgam,GADM2_200,Jammu and Kashmir,Badgam,Z01.14.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,003,JAMMU & KASHMIR,Leh(Ladakh),GADM2_211,Jammu and Kashmir,Leh(Ladakh),Z01.14.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,004,JAMMU & KASHMIR,Kargil,GADM2_206,Jammu and Kashmir,Kargil,Z01.14.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,005,JAMMU & KASHMIR,Punch,GADM2_212,Jammu and Kashmir,Poonch,Z01.14.14_1,Direct,varname_normalized,AUTO_VERIFIED,Matched via varname_normalized (Census 'Punch' -> GADM 'Poonch')
+01,006,JAMMU & KASHMIR,Rajouri,GADM2_214,Jammu and Kashmir,Rajouri,Z01.14.16_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,007,JAMMU & KASHMIR,Kathua,GADM2_207,Jammu and Kashmir,Kathua,Z01.14.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,008,JAMMU & KASHMIR,Baramula,GADM2_202,Jammu and Kashmir,Baramulla,Z01.14.4_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Baramula' -> GADM 'Baramulla')
+01,009,JAMMU & KASHMIR,Bandipore,GADM2_201,Jammu and Kashmir,Bandipore,Z01.14.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,010,JAMMU & KASHMIR,Srinagar,GADM2_219,Jammu and Kashmir,Srinagar,Z01.14.21_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,011,JAMMU & KASHMIR,Ganderbal,GADM2_204,Jammu and Kashmir,Ganderbal,Z01.14.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,012,JAMMU & KASHMIR,Pulwama,GADM2_213,Jammu and Kashmir,Pulwama,Z01.14.15_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,013,JAMMU & KASHMIR,Shupiyan,GADM2_218,Jammu and Kashmir,Shupiyan,Z01.14.20_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,014,JAMMU & KASHMIR,Anantnag,GADM2_199,Jammu and Kashmir,Anantnag,Z01.14.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,015,JAMMU & KASHMIR,Kulgam,GADM2_209,Jammu and Kashmir,Kulgam,Z01.14.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,016,JAMMU & KASHMIR,Doda,GADM2_203,Jammu and Kashmir,Doda,Z01.14.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,017,JAMMU & KASHMIR,Ramban,GADM2_215,Jammu and Kashmir,Ramban,Z01.14.17_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,018,JAMMU & KASHMIR,Kishtwar,GADM2_208,Jammu and Kashmir,Kishtwar,Z01.14.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,019,JAMMU & KASHMIR,Udhampur,GADM2_220,Jammu and Kashmir,Udhampur,Z01.14.22_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,020,JAMMU & KASHMIR,Reasi,GADM2_216,Jammu and Kashmir,Reasi,Z01.14.18_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,021,JAMMU & KASHMIR,Jammu,GADM2_205,Jammu and Kashmir,Jammu,Z01.14.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+01,022,JAMMU & KASHMIR,Samba,GADM2_217,Jammu and Kashmir,Samba,Z01.14.19_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+02,023,HIMACHAL PRADESH,Chamba,GADM2_188,Himachal Pradesh,Chamba,IND.13.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+02,024,HIMACHAL PRADESH,Kangra,GADM2_190,Himachal Pradesh,Kangra,IND.13.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+02,025,HIMACHAL PRADESH,Lahul & Spiti,GADM2_193,Himachal Pradesh,Lahul & Spiti,IND.13.7_1; Z04.13.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+02,026,HIMACHAL PRADESH,Kullu,GADM2_192,Himachal Pradesh,Kullu,IND.13.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+02,027,HIMACHAL PRADESH,Mandi,GADM2_194,Himachal Pradesh,Mandi,IND.13.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+02,028,HIMACHAL PRADESH,Hamirpur,GADM2_189,Himachal Pradesh,Hamirpur,IND.13.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+02,029,HIMACHAL PRADESH,Una,GADM2_198,Himachal Pradesh,Una,IND.13.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+02,030,HIMACHAL PRADESH,Bilaspur,GADM2_187,Himachal Pradesh,Bilaspur,IND.13.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+02,031,HIMACHAL PRADESH,Solan,GADM2_197,Himachal Pradesh,Solan,IND.13.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+02,032,HIMACHAL PRADESH,Sirmaur,GADM2_196,Himachal Pradesh,Sirmaur,IND.13.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+02,033,HIMACHAL PRADESH,Shimla,GADM2_195,Himachal Pradesh,Shimla,IND.13.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+02,034,HIMACHAL PRADESH,Kinnaur,GADM2_191,Himachal Pradesh,Kinnaur,IND.13.5_1; Z04.13.5_1; Z09.13.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,035,PUNJAB,Gurdaspur,GADM2_457,Punjab,Gurdaspur,IND.28.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,036,PUNJAB,Kapurthala,GADM2_460,Punjab,Kapurthala,IND.28.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,037,PUNJAB,Jalandhar,GADM2_459,Punjab,Jalandhar,IND.28.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,038,PUNJAB,Hoshiarpur,GADM2_458,Punjab,Hoshiarpur,IND.28.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,039,PUNJAB,Shahid Bhagat Singh Nagar,GADM2_470,Punjab,Shahid Bhagat Singh Nagar,IND.28.21_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,040,PUNJAB,Fatehgarh Sahib,GADM2_454,Punjab,Fatehgarh Sahib,IND.28.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,041,PUNJAB,Ludhiana,GADM2_461,Punjab,Ludhiana,IND.28.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,042,PUNJAB,Moga,GADM2_463,Punjab,Moga,IND.28.14_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,043,PUNJAB,Firozpur,GADM2_456,Punjab,Firozpur,IND.28.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,044,PUNJAB,Muktsar,GADM2_464,Punjab,Muktsar,IND.28.15_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,045,PUNJAB,Faridkot,GADM2_453,Punjab,Faridkot,IND.28.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,046,PUNJAB,Bathinda,GADM2_452,Punjab,Bathinda,IND.28.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,047,PUNJAB,Mansa,GADM2_462,Punjab,Mansa,IND.28.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,048,PUNJAB,Patiala,GADM2_466,Punjab,Patiala,IND.28.17_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,049,PUNJAB,Amritsar,GADM2_450,Punjab,Amritsar,IND.28.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,050,PUNJAB,Tarn Taran,GADM2_471,Punjab,Tarn Taran,IND.28.22_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,051,PUNJAB,Rupnagar,GADM2_467,Punjab,Rupnagar,IND.28.18_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,052,PUNJAB,Sahibzada Ajit Singh Nagar,GADM2_468,Punjab,Sahibzada Ajit Singh Nagar,IND.28.19_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,053,PUNJAB,Sangrur,GADM2_469,Punjab,Sangrur,IND.28.20_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+03,054,PUNJAB,Barnala,GADM2_451,Punjab,Barnala,IND.28.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+04,055,CHANDIGARH,Chandigarh,GADM2_100,Chandigarh,Chandigarh,IND.6.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+05,056,UTTARAKHAND,Uttarkashi,GADM2_646,Uttarakhand,Uttarkashi,IND.35.13_1; Z09.35.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+05,057,UTTARAKHAND,Chamoli,GADM2_636,Uttarakhand,Chamoli,IND.35.3_1; Z05.35.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+05,058,UTTARAKHAND,Rudraprayag,GADM2_643,Uttarakhand,Rudraprayag,IND.35.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+05,059,UTTARAKHAND,Tehri Garhwal,GADM2_644,Uttarakhand,Tehri Garhwal,IND.35.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+05,060,UTTARAKHAND,Dehradun,GADM2_638,Uttarakhand,Dehradun,IND.35.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+05,061,UTTARAKHAND,Garhwal,GADM2_639,Uttarakhand,Garhwal,IND.35.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+05,062,UTTARAKHAND,Pithoragarh,GADM2_642,Uttarakhand,Pithoragarh,IND.35.9_1; Z05.35.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+05,063,UTTARAKHAND,Bageshwar,GADM2_635,Uttarakhand,Bageshwar,IND.35.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+05,064,UTTARAKHAND,Almora,GADM2_634,Uttarakhand,Almora,IND.35.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+05,065,UTTARAKHAND,Champawat,GADM2_637,Uttarakhand,Champawat,IND.35.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+05,066,UTTARAKHAND,Nainital,GADM2_641,Uttarakhand,Nainital,IND.35.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+05,067,UTTARAKHAND,Udham Singh Nagar,GADM2_645,Uttarakhand,Udham Singh Nagar,IND.35.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+05,068,UTTARAKHAND,Hardwar,GADM2_640,Uttarakhand,Hardwar,IND.35.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,069,HARYANA,Panchkula,GADM2_180,Haryana,Panchkula,IND.12.15_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,070,HARYANA,Ambala,GADM2_166,Haryana,Ambala,IND.12.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,071,HARYANA,Yamunanagar,GADM2_186,Haryana,Yamunanagar,IND.12.21_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,072,HARYANA,Kurukshetra,GADM2_176,Haryana,Kurukshetra,IND.12.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,073,HARYANA,Kaithal,GADM2_174,Haryana,Kaithal,IND.12.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,074,HARYANA,Karnal,GADM2_175,Haryana,Karnal,IND.12.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,075,HARYANA,Panipat,GADM2_181,Haryana,Panipat,IND.12.16_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,076,HARYANA,Sonipat,GADM2_185,Haryana,Sonipat,IND.12.20_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,077,HARYANA,Jind,GADM2_173,Haryana,Jind,IND.12.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,078,HARYANA,Fatehabad,GADM2_169,Haryana,Fatehabad,IND.12.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,079,HARYANA,Sirsa,GADM2_184,Haryana,Sirsa,IND.12.19_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,080,HARYANA,Hisar,GADM2_171,Haryana,Hisar,IND.12.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,081,HARYANA,Bhiwani,GADM2_167,Haryana,Bhiwani,IND.12.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,082,HARYANA,Rohtak,GADM2_183,Haryana,Rohtak,IND.12.18_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,083,HARYANA,Jhajjar,GADM2_172,Haryana,Jhajjar,IND.12.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,084,HARYANA,Mahendragarh,GADM2_177,Haryana,Mahendragarh,IND.12.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,085,HARYANA,Rewari,GADM2_182,Haryana,Rewari,IND.12.17_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,086,HARYANA,Gurgaon,GADM2_170,Haryana,Gurgaon,IND.12.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,087,HARYANA,Mewat,GADM2_178,Haryana,Mewat,IND.12.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,088,HARYANA,Faridabad,GADM2_168,Haryana,Faridabad,IND.12.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+06,089,HARYANA,Palwal,GADM2_179,Haryana,Palwal,IND.12.14_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+07,090,NCT OF DELHI,North West,,,,,Unmatched,none,NEEDS_MANUAL_REVIEW,No direct or verified variant match in GADM L2; review administrative boundary change.
+07,091,NCT OF DELHI,North,,,,,Unmatched,none,NEEDS_MANUAL_REVIEW,No direct or verified variant match in GADM L2; review administrative boundary change.
+07,092,NCT OF DELHI,North East,,,,,Unmatched,none,NEEDS_MANUAL_REVIEW,No direct or verified variant match in GADM L2; review administrative boundary change.
+07,093,NCT OF DELHI,East,,,,,Unmatched,none,NEEDS_MANUAL_REVIEW,No direct or verified variant match in GADM L2; review administrative boundary change.
+07,094,NCT OF DELHI,New Delhi,,,,,Unmatched,none,NEEDS_MANUAL_REVIEW,No direct or verified variant match in GADM L2; review administrative boundary change.
+07,095,NCT OF DELHI,Central,,,,,Unmatched,none,NEEDS_MANUAL_REVIEW,No direct or verified variant match in GADM L2; review administrative boundary change.
+07,096,NCT OF DELHI,West,GADM2_404,NCT of Delhi,West,IND.25.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+07,097,NCT OF DELHI,South West,,,,,Unmatched,none,NEEDS_MANUAL_REVIEW,No direct or verified variant match in GADM L2; review administrative boundary change.
+07,098,NCT OF DELHI,South,,,,,Unmatched,none,NEEDS_MANUAL_REVIEW,No direct or verified variant match in GADM L2; review administrative boundary change.
+08,099,RAJASTHAN,Ganganagar,GADM2_486,Rajasthan,Ganganagar,IND.29.15_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,100,RAJASTHAN,Hanumangarh,GADM2_487,Rajasthan,Hanumangarh,IND.29.16_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,101,RAJASTHAN,Bikaner,GADM2_479,Rajasthan,Bikaner,IND.29.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,102,RAJASTHAN,Churu,GADM2_482,Rajasthan,Churu,IND.29.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,103,RAJASTHAN,Jhunjhunun,GADM2_492,Rajasthan,Jhunjhunun,IND.29.21_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,104,RAJASTHAN,Alwar,GADM2_473,Rajasthan,Alwar,IND.29.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,105,RAJASTHAN,Bharatpur,GADM2_477,Rajasthan,Bharatpur,IND.29.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,106,RAJASTHAN,Dhaulpur,GADM2_484,Rajasthan,Dhaulpur,IND.29.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,107,RAJASTHAN,Karauli,GADM2_494,Rajasthan,Karauli,IND.29.23_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,108,RAJASTHAN,Sawai Madhopur,GADM2_500,Rajasthan,Sawai Madhopur,IND.29.29_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,109,RAJASTHAN,Dausa,GADM2_483,Rajasthan,Dausa,IND.29.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,110,RAJASTHAN,Jaipur,GADM2_488,Rajasthan,Jaipur,IND.29.17_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,111,RAJASTHAN,Sikar,GADM2_501,Rajasthan,Sikar,IND.29.30_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,112,RAJASTHAN,Nagaur,GADM2_496,Rajasthan,Nagaur,IND.29.25_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,113,RAJASTHAN,Jodhpur,GADM2_493,Rajasthan,Jodhpur,IND.29.22_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,114,RAJASTHAN,Jaisalmer,GADM2_489,Rajasthan,Jaisalmer,IND.29.18_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,115,RAJASTHAN,Barmer,GADM2_476,Rajasthan,Barmer,IND.29.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,116,RAJASTHAN,Jalor,GADM2_490,Rajasthan,Jalor,IND.29.19_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,117,RAJASTHAN,Sirohi,GADM2_502,Rajasthan,Sirohi,IND.29.31_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,118,RAJASTHAN,Pali,GADM2_497,Rajasthan,Pali,IND.29.26_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,119,RAJASTHAN,Ajmer,GADM2_472,Rajasthan,Ajmer,IND.29.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,120,RAJASTHAN,Tonk,GADM2_503,Rajasthan,Tonk,IND.29.32_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,121,RAJASTHAN,Bundi,GADM2_480,Rajasthan,Bundi,IND.29.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,122,RAJASTHAN,Bhilwara,GADM2_478,Rajasthan,Bhilwara,IND.29.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,123,RAJASTHAN,Rajsamand,GADM2_499,Rajasthan,Rajsamand,IND.29.28_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,124,RAJASTHAN,Dungarpur,GADM2_485,Rajasthan,Dungarpur,IND.29.14_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,125,RAJASTHAN,Banswara,GADM2_474,Rajasthan,Banswara,IND.29.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,126,RAJASTHAN,Chittaurgarh,GADM2_481,Rajasthan,Chittaurgarh,IND.29.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,127,RAJASTHAN,Kota,GADM2_495,Rajasthan,Kota,IND.29.24_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,128,RAJASTHAN,Baran,GADM2_475,Rajasthan,Baran,IND.29.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,129,RAJASTHAN,Jhalawar,GADM2_491,Rajasthan,Jhalawar,IND.29.20_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,130,RAJASTHAN,Udaipur,GADM2_504,Rajasthan,Udaipur,IND.29.33_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+08,131,RAJASTHAN,Pratapgarh,GADM2_498,Rajasthan,Pratapgarh,IND.29.27_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,132,UTTAR PRADESH,Saharanpur,GADM2_621,Uttar Pradesh,Saharanpur,IND.34.63_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,133,UTTAR PRADESH,Muzaffarnagar,GADM2_616,Uttar Pradesh,Muzaffarnagar,IND.34.58_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,134,UTTAR PRADESH,Bijnor,GADM2_575,Uttar Pradesh,Bijnor,IND.34.17_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,135,UTTAR PRADESH,Moradabad,GADM2_615,Uttar Pradesh,Moradabad,IND.34.57_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,136,UTTAR PRADESH,Rampur,GADM2_620,Uttar Pradesh,Rampur,IND.34.62_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,137,UTTAR PRADESH,Jyotiba Phule Nagar,GADM2_564,Uttar Pradesh,Amroha,IND.34.6_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Jyotiba Phule Nagar' -> GADM 'Amroha')
+09,138,UTTAR PRADESH,Meerut,GADM2_613,Uttar Pradesh,Meerut,IND.34.55_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,139,UTTAR PRADESH,Baghpat,GADM2_567,Uttar Pradesh,Baghpat,IND.34.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,140,UTTAR PRADESH,Ghaziabad,GADM2_588,Uttar Pradesh,Ghaziabad,IND.34.30_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,141,UTTAR PRADESH,Gautam Buddha Nagar,GADM2_587,Uttar Pradesh,Gautam Buddha Nagar,IND.34.29_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,142,UTTAR PRADESH,Bulandshahr,GADM2_577,Uttar Pradesh,Bulandshahr,IND.34.19_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,143,UTTAR PRADESH,Aligarh,GADM2_560,Uttar Pradesh,Aligarh,IND.34.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,144,UTTAR PRADESH,Mahamaya Nagar,GADM2_595,Uttar Pradesh,Hathras,IND.34.37_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Mahamaya Nagar' -> GADM 'Hathras')
+09,145,UTTAR PRADESH,Mathura,GADM2_611,Uttar Pradesh,Mathura,IND.34.53_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,146,UTTAR PRADESH,Agra,GADM2_559,Uttar Pradesh,Agra,IND.34.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,147,UTTAR PRADESH,Firozabad,GADM2_586,Uttar Pradesh,Firozabad,IND.34.28_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,148,UTTAR PRADESH,Mainpuri,GADM2_610,Uttar Pradesh,Mainpuri,IND.34.52_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,149,UTTAR PRADESH,Budaun,GADM2_576,Uttar Pradesh,Budaun,IND.34.18_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,150,UTTAR PRADESH,Bareilly,GADM2_573,Uttar Pradesh,Bareilly,IND.34.15_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,151,UTTAR PRADESH,Pilibhit,GADM2_617,Uttar Pradesh,Pilibhit,IND.34.59_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,152,UTTAR PRADESH,Shahjahanpur,GADM2_625,Uttar Pradesh,Shahjahanpur,IND.34.67_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,153,UTTAR PRADESH,Kheri,GADM2_605,Uttar Pradesh,Lakhimpur Kheri,IND.34.47_1,Direct,varname_normalized,AUTO_VERIFIED,Matched via varname_normalized (Census 'Kheri' -> GADM 'Lakhimpur Kheri')
+09,154,UTTAR PRADESH,Sitapur,GADM2_629,Uttar Pradesh,Sitapur,IND.34.71_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,155,UTTAR PRADESH,Hardoi,GADM2_594,Uttar Pradesh,Hardoi,IND.34.36_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,156,UTTAR PRADESH,Unnao,GADM2_632,Uttar Pradesh,Unnao,IND.34.74_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,157,UTTAR PRADESH,Lucknow,GADM2_607,Uttar Pradesh,Lucknow,IND.34.49_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,158,UTTAR PRADESH,Rae Bareli,GADM2_619,Uttar Pradesh,Rae Bareli,IND.34.61_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,159,UTTAR PRADESH,Farrukhabad,GADM2_584,Uttar Pradesh,Farrukhabad,IND.34.26_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,160,UTTAR PRADESH,Kannauj,GADM2_599,Uttar Pradesh,Kannauj,IND.34.41_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,161,UTTAR PRADESH,Etawah,GADM2_582,Uttar Pradesh,Etawah,IND.34.24_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,162,UTTAR PRADESH,Auraiya,GADM2_565,Uttar Pradesh,Auraiya,IND.34.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,163,UTTAR PRADESH,Kanpur Dehat,GADM2_600,Uttar Pradesh,Kanpur Dehat,IND.34.42_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,164,UTTAR PRADESH,Kanpur Nagar,GADM2_601,Uttar Pradesh,Kanpur Nagar,IND.34.43_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,165,UTTAR PRADESH,Jalaun,GADM2_596,Uttar Pradesh,Jalaun,IND.34.38_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,166,UTTAR PRADESH,Jhansi,GADM2_598,Uttar Pradesh,Jhansi,IND.34.40_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,167,UTTAR PRADESH,Lalitpur,GADM2_606,Uttar Pradesh,Lalitpur,IND.34.48_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,168,UTTAR PRADESH,Hamirpur,GADM2_592,Uttar Pradesh,Hamirpur,IND.34.34_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,169,UTTAR PRADESH,Mahoba,GADM2_609,Uttar Pradesh,Mahoba,IND.34.51_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,170,UTTAR PRADESH,Banda,GADM2_571,Uttar Pradesh,Banda,IND.34.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,171,UTTAR PRADESH,Chitrakoot,GADM2_579,Uttar Pradesh,Chitrakoot,IND.34.21_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,172,UTTAR PRADESH,Fatehpur,GADM2_585,Uttar Pradesh,Fatehpur,IND.34.27_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,173,UTTAR PRADESH,Pratapgarh,GADM2_618,Uttar Pradesh,Pratapgarh,IND.34.60_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,174,UTTAR PRADESH,Kaushambi,GADM2_603,Uttar Pradesh,Kaushambi,IND.34.45_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,175,UTTAR PRADESH,Allahabad,GADM2_561,Uttar Pradesh,Allahabad,IND.34.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,176,UTTAR PRADESH,Bara Banki,GADM2_572,Uttar Pradesh,Barabanki,IND.34.14_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Bara Banki' -> GADM 'Barabanki')
+09,177,UTTAR PRADESH,Faizabad,GADM2_583,Uttar Pradesh,Faizabad,IND.34.25_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,178,UTTAR PRADESH,Ambedkar Nagar,GADM2_562,Uttar Pradesh,Ambedkar Nagar,IND.34.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,179,UTTAR PRADESH,Sultanpur,GADM2_631,Uttar Pradesh,Sultanpur,IND.34.73_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,180,UTTAR PRADESH,Bahraich,GADM2_568,Uttar Pradesh,Bahraich,IND.34.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,181,UTTAR PRADESH,Shrawasti,GADM2_627,Uttar Pradesh,Shravasti,IND.34.69_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Shrawasti' -> GADM 'Shravasti')
+09,182,UTTAR PRADESH,Balrampur,GADM2_570,Uttar Pradesh,Balrampur,IND.34.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,183,UTTAR PRADESH,Gonda,GADM2_590,Uttar Pradesh,Gonda,IND.34.32_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,184,UTTAR PRADESH,Siddharthnagar,GADM2_628,Uttar Pradesh,Siddharth Nagar,IND.34.70_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Siddharthnagar' -> GADM 'Siddharth Nagar')
+09,185,UTTAR PRADESH,Basti,GADM2_574,Uttar Pradesh,Basti,IND.34.16_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,186,UTTAR PRADESH,Sant Kabir Nagar,GADM2_623,Uttar Pradesh,Sant Kabir Nagar,IND.34.65_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,187,UTTAR PRADESH,Mahrajganj,GADM2_608,Uttar Pradesh,Maharajganj,IND.34.50_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Mahrajganj' -> GADM 'Maharajganj')
+09,188,UTTAR PRADESH,Gorakhpur,GADM2_591,Uttar Pradesh,Gorakhpur,IND.34.33_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,189,UTTAR PRADESH,Kushinagar,GADM2_604,Uttar Pradesh,Kushinagar,IND.34.46_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,190,UTTAR PRADESH,Deoria,GADM2_580,Uttar Pradesh,Deoria,IND.34.22_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,191,UTTAR PRADESH,Azamgarh,GADM2_566,Uttar Pradesh,Azamgarh,IND.34.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,192,UTTAR PRADESH,Mau,GADM2_612,Uttar Pradesh,Mau,IND.34.54_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,193,UTTAR PRADESH,Ballia,GADM2_569,Uttar Pradesh,Ballia,IND.34.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,194,UTTAR PRADESH,Jaunpur,GADM2_597,Uttar Pradesh,Jaunpur,IND.34.39_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,195,UTTAR PRADESH,Ghazipur,GADM2_589,Uttar Pradesh,Ghazipur,IND.34.31_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,196,UTTAR PRADESH,Chandauli,GADM2_578,Uttar Pradesh,Chandauli,IND.34.20_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,197,UTTAR PRADESH,Varanasi,GADM2_633,Uttar Pradesh,Varanasi,IND.34.75_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,198,UTTAR PRADESH,Sant Ravidas Nagar (Bhadohi),GADM2_624,Uttar Pradesh,Sant Ravi Das Nagar,IND.34.66_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Sant Ravidas Nagar (Bhadohi)' -> GADM 'Sant Ravi Das Nagar')
+09,199,UTTAR PRADESH,Mirzapur,GADM2_614,Uttar Pradesh,Mirzapur,IND.34.56_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,200,UTTAR PRADESH,Sonbhadra,GADM2_630,Uttar Pradesh,Sonbhadra,IND.34.72_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,201,UTTAR PRADESH,Etah,GADM2_581,Uttar Pradesh,Etah,IND.34.23_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+09,202,UTTAR PRADESH,Kanshiram Nagar,GADM2_602,Uttar Pradesh,Kasganj,IND.34.44_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Kanshiram Nagar' -> GADM 'Kasganj')
+10,203,BIHAR,Pashchim Champaran,GADM2_086,Bihar,Pashchim Champaran,IND.5.25_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,204,BIHAR,Purba Champaran,GADM2_088,Bihar,Purba Champaran,IND.5.27_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,205,BIHAR,Sheohar,GADM2_095,Bihar,Sheohar,IND.5.34_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,206,BIHAR,Sitamarhi,GADM2_096,Bihar,Sitamarhi,IND.5.35_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,207,BIHAR,Madhubani,GADM2_081,Bihar,Madhubani,IND.5.20_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,208,BIHAR,Supaul,GADM2_098,Bihar,Supaul,IND.5.37_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,209,BIHAR,Araria,GADM2_062,Bihar,Araria,IND.5.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,210,BIHAR,Kishanganj,GADM2_078,Bihar,Kishanganj,IND.5.17_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,211,BIHAR,Purnia,GADM2_089,Bihar,Purnia,IND.5.28_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,212,BIHAR,Katihar,GADM2_076,Bihar,Katihar,IND.5.15_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,213,BIHAR,Madhepura,GADM2_080,Bihar,Madhepura,IND.5.19_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,214,BIHAR,Saharsa,GADM2_091,Bihar,Saharsa,IND.5.30_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,215,BIHAR,Darbhanga,GADM2_070,Bihar,Darbhanga,IND.5.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,216,BIHAR,Muzaffarpur,GADM2_083,Bihar,Muzaffarpur,IND.5.22_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,217,BIHAR,Gopalganj,GADM2_072,Bihar,Gopalganj,IND.5.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,218,BIHAR,Siwan,GADM2_097,Bihar,Siwan,IND.5.36_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,219,BIHAR,Saran,GADM2_093,Bihar,Saran,IND.5.32_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,220,BIHAR,Vaishali,GADM2_099,Bihar,Vaishali,IND.5.38_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,221,BIHAR,Samastipur,GADM2_092,Bihar,Samastipur,IND.5.31_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,222,BIHAR,Begusarai,GADM2_066,Bihar,Begusarai,IND.5.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,223,BIHAR,Khagaria,GADM2_077,Bihar,Khagaria,IND.5.16_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,224,BIHAR,Bhagalpur,GADM2_067,Bihar,Bhagalpur,IND.5.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,225,BIHAR,Banka,GADM2_065,Bihar,Banka,IND.5.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,226,BIHAR,Munger,GADM2_082,Bihar,Munger,IND.5.21_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,227,BIHAR,Lakhisarai,GADM2_079,Bihar,Lakhisarai,IND.5.18_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,228,BIHAR,Sheikhpura,GADM2_094,Bihar,Sheikhpura,IND.5.33_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,229,BIHAR,Nalanda,GADM2_084,Bihar,Nalanda,IND.5.23_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,230,BIHAR,Patna,GADM2_087,Bihar,Patna,IND.5.26_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,231,BIHAR,Bhojpur,GADM2_068,Bihar,Bhojpur,IND.5.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,232,BIHAR,Buxar,GADM2_069,Bihar,Buxar,IND.5.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,233,BIHAR,Kaimur (Bhabua),GADM2_075,Bihar,Kaimur,IND.5.14_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Kaimur (Bhabua)' -> GADM 'Kaimur')
+10,234,BIHAR,Rohtas,GADM2_090,Bihar,Rohtas,IND.5.29_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,235,BIHAR,Aurangabad,GADM2_064,Bihar,Aurangabad,IND.5.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,236,BIHAR,Gaya,GADM2_071,Bihar,Gaya,IND.5.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,237,BIHAR,Nawada,GADM2_085,Bihar,Nawada,IND.5.24_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,238,BIHAR,Jamui,GADM2_073,Bihar,Jamui,IND.5.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,239,BIHAR,Jehanabad,GADM2_074,Bihar,Jehanabad,IND.5.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+10,240,BIHAR,Arwal,GADM2_063,Bihar,Arwal,IND.5.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+11,241,SIKKIM,North District,GADM2_506,Sikkim,North Sikkim,IND.30.2_1,Direct,varname_normalized,AUTO_VERIFIED,Matched via varname_normalized (Census 'North District' -> GADM 'North Sikkim')
+11,242,SIKKIM,West District,GADM2_508,Sikkim,West Sikkim,IND.30.4_1,Direct,varname_normalized,AUTO_VERIFIED,Matched via varname_normalized (Census 'West District' -> GADM 'West Sikkim')
+11,243,SIKKIM,South District,GADM2_507,Sikkim,South Sikkim,IND.30.3_1,Direct,varname_normalized,AUTO_VERIFIED,Matched via varname_normalized (Census 'South District' -> GADM 'South Sikkim')
+11,244,SIKKIM,East District,GADM2_505,Sikkim,East Sikkim,IND.30.1_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'East District' -> GADM 'East Sikkim')
+12,245,ARUNACHAL PRADESH,Tawang,GADM2_029,Arunachal Pradesh,Tawang,Z07.3.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+12,246,ARUNACHAL PRADESH,West Kameng,GADM2_033,Arunachal Pradesh,West Kameng,Z07.3.17_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+12,247,ARUNACHAL PRADESH,East Kameng,GADM2_020,Arunachal Pradesh,East Kameng,Z07.3.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+12,248,ARUNACHAL PRADESH,Papum Pare,GADM2_028,Arunachal Pradesh,Papum Pare,Z07.3.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+12,249,ARUNACHAL PRADESH,Upper Subansiri,GADM2_032,Arunachal Pradesh,Upper Subansiri,Z07.3.16_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+12,250,ARUNACHAL PRADESH,West Siang,GADM2_034,Arunachal Pradesh,West Siang,Z07.3.18_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+12,251,ARUNACHAL PRADESH,East Siang,GADM2_021,Arunachal Pradesh,East Siang,IND.3.5_1; Z07.3.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+12,252,ARUNACHAL PRADESH,Upper Siang,GADM2_031,Arunachal Pradesh,Upper Siang,Z07.3.15_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+12,253,ARUNACHAL PRADESH,Changlang,GADM2_018,Arunachal Pradesh,Changlang,IND.3.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+12,254,ARUNACHAL PRADESH,Tirap,GADM2_030,Arunachal Pradesh,Tirap,IND.3.14_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+12,255,ARUNACHAL PRADESH,Lower Subansiri,GADM2_026,Arunachal Pradesh,Lower Subansiri,Z07.3.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+12,256,ARUNACHAL PRADESH,Kurung Kumey,GADM2_022,Arunachal Pradesh,Kurung Kumey,Z07.3.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+12,257,ARUNACHAL PRADESH,Dibang Valley,GADM2_019,Arunachal Pradesh,Dibang Valley,Z07.3.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+12,258,ARUNACHAL PRADESH,Lower Dibang Valley,GADM2_025,Arunachal Pradesh,Lower Dibang Valley,IND.3.9_1; Z07.3.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+12,259,ARUNACHAL PRADESH,Lohit,GADM2_023,Arunachal Pradesh,Lohit,IND.3.7_1; Z07.3.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+12,260,ARUNACHAL PRADESH,Anjaw,GADM2_017,Arunachal Pradesh,Anjaw,IND.3.1_1; Z07.3.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+13,261,NAGALAND,Mon,GADM2_410,Nagaland,Mon,IND.24.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+13,262,NAGALAND,Mokokchung,GADM2_409,Nagaland,Mokokchung,IND.24.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+13,263,NAGALAND,Zunheboto,GADM2_415,Nagaland,Zunheboto,IND.24.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+13,264,NAGALAND,Wokha,GADM2_414,Nagaland,Wokha,IND.24.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+13,265,NAGALAND,Dimapur,GADM2_405,Nagaland,Dimapur,IND.24.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+13,266,NAGALAND,Phek,GADM2_412,Nagaland,Phek,IND.24.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+13,267,NAGALAND,Tuensang,GADM2_413,Nagaland,Tuensang,IND.24.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+13,268,NAGALAND,Longleng,GADM2_408,Nagaland,Longleng,IND.24.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+13,269,NAGALAND,Kiphire,GADM2_406,Nagaland,Kiphire,IND.24.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+13,270,NAGALAND,Kohima,GADM2_407,Nagaland,Kohima,IND.24.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+13,271,NAGALAND,Peren,GADM2_411,Nagaland,Peren,IND.24.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+14,272,MANIPUR,Senapati,GADM2_382,Manipur,Senapati,IND.21.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+14,273,MANIPUR,Tamenglong,GADM2_383,Manipur,Tamenglong,IND.21.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+14,274,MANIPUR,Churachandpur,GADM2_379,Manipur,Churachandpur,IND.21.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+14,275,MANIPUR,Bishnupur,GADM2_377,Manipur,Bishnupur,IND.21.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+14,276,MANIPUR,Thoubal,GADM2_384,Manipur,Thoubal,IND.21.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+14,277,MANIPUR,Imphal West,GADM2_381,Manipur,Imphal West,IND.21.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+14,278,MANIPUR,Imphal East,GADM2_380,Manipur,Imphal East,IND.21.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+14,279,MANIPUR,Ukhrul,GADM2_385,Manipur,Ukhrul,IND.21.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+14,280,MANIPUR,Chandel,GADM2_378,Manipur,Chandel,IND.21.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+15,281,MIZORAM,Mamit,GADM2_401,Mizoram,Mamit,IND.23.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+15,282,MIZORAM,Kolasib,GADM2_398,Mizoram,Kolasib,IND.23.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+15,283,MIZORAM,Aizawl,GADM2_396,Mizoram,Aizawl,IND.23.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+15,284,MIZORAM,Champhai,GADM2_397,Mizoram,Champhai,IND.23.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+15,285,MIZORAM,Serchhip,GADM2_403,Mizoram,Serchhip,IND.23.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+15,286,MIZORAM,Lunglei,GADM2_400,Mizoram,Lunglei,IND.23.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+15,287,MIZORAM,Lawngtlai,GADM2_399,Mizoram,Lawangtlai,IND.23.4_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Lawngtlai' -> GADM 'Lawangtlai')
+15,288,MIZORAM,Saiha,GADM2_402,Mizoram,Saiha,IND.23.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+16,289,TRIPURA,West Tripura,GADM2_558,Tripura,West Tripura,IND.33.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+16,290,TRIPURA,South Tripura,GADM2_556,Tripura,South Tripura,IND.33.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+16,291,TRIPURA,Dhalai,GADM2_551,Tripura,Dhalai,IND.33.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+16,292,TRIPURA,North Tripura,GADM2_554,Tripura,North Tripura,IND.33.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+17,293,MEGHALAYA,West Garo Hills,GADM2_394,Meghalaya,West Garo Hills,IND.22.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+17,294,MEGHALAYA,East Garo Hills,GADM2_386,Meghalaya,East Garo Hills,IND.22.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+17,295,MEGHALAYA,South Garo Hills,GADM2_391,Meghalaya,South Garo Hills,IND.22.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+17,296,MEGHALAYA,West Khasi Hills,GADM2_395,Meghalaya,West Khasi Hills,IND.22.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+17,297,MEGHALAYA,Ribhoi,GADM2_390,Meghalaya,Ri Bhoi,IND.22.5_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Ribhoi' -> GADM 'Ri Bhoi')
+17,298,MEGHALAYA,East Khasi Hills,GADM2_387,Meghalaya,East Khasi Hills,IND.22.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+17,299,MEGHALAYA,Jaintia Hills,GADM2_388,Meghalaya,Jaintia Hills,IND.22.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,300,ASSAM,Kokrajhar,GADM2_053,Assam,Kokrajhar,IND.4.19_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,301,ASSAM,Dhubri,GADM2_042,Assam,Dhubri,IND.4.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,302,ASSAM,Goalpara,GADM2_045,Assam,Goalpara,IND.4.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,303,ASSAM,Barpeta,GADM2_036,Assam,Barpeta,IND.4.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,304,ASSAM,Morigaon,GADM2_055,Assam,Morigaon,IND.4.21_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,305,ASSAM,Nagaon,GADM2_056,Assam,Nagaon,IND.4.22_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,306,ASSAM,Sonitpur,GADM2_059,Assam,Sonitpur,IND.4.25_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,307,ASSAM,Lakhimpur,GADM2_054,Assam,Lakhimpur,IND.4.20_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,308,ASSAM,Dhemaji,GADM2_041,Assam,Dhemaji,IND.4.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,309,ASSAM,Tinsukia,GADM2_060,Assam,Tinsukia,IND.4.26_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,310,ASSAM,Dibrugarh,GADM2_043,Assam,Dibrugarh,IND.4.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,311,ASSAM,Sivasagar,GADM2_058,Assam,Sivasagar,IND.4.24_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,312,ASSAM,Jorhat,GADM2_048,Assam,Jorhat,IND.4.14_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,313,ASSAM,Golaghat,GADM2_046,Assam,Golaghat,IND.4.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,314,ASSAM,Karbi Anglong,GADM2_051,Assam,Karbi Anglong,IND.4.17_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,315,ASSAM,Dima Hasao,GADM2_044,Assam,Dima Hasao,IND.4.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,316,ASSAM,Cachar,GADM2_038,Assam,Cachar,IND.4.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,317,ASSAM,Karimganj,GADM2_052,Assam,Karimganj,IND.4.18_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,318,ASSAM,Hailakandi,GADM2_047,Assam,Hailakandi,IND.4.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,319,ASSAM,Bongaigaon,GADM2_037,Assam,Bongaigaon,IND.4.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,320,ASSAM,Chirang,GADM2_039,Assam,Chirang,IND.4.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,321,ASSAM,Kamrup,GADM2_049,Assam,Kamrup,IND.4.16_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,322,ASSAM,Kamrup Metropolitan,GADM2_050,Assam,Kamrup Metropolitan,IND.4.15_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,323,ASSAM,Nalbari,GADM2_057,Assam,Nalbari,IND.4.23_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,324,ASSAM,Baksa,GADM2_035,Assam,Baksa,IND.4.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,325,ASSAM,Darrang,GADM2_040,Assam,Darrang,IND.4.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+18,326,ASSAM,Udalguri,GADM2_061,Assam,Udalguri,IND.4.27_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+19,327,WEST BENGAL,Darjiling,GADM2_652,West Bengal,Darjiling,IND.36.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+19,328,WEST BENGAL,Jalpaiguri,GADM2_655,West Bengal,Jalpaiguri,IND.36.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+19,329,WEST BENGAL,Koch Bihar,GADM2_656,West Bengal,Koch Bihar,IND.36.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+19,330,WEST BENGAL,Uttar Dinajpur,GADM2_666,West Bengal,Uttar Dinajpur,IND.36.20_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+19,331,WEST BENGAL,Dakshin Dinajpur,GADM2_651,West Bengal,Dakshin Dinajpur,IND.36.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+19,332,WEST BENGAL,Maldah,GADM2_658,West Bengal,Maldah,IND.36.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+19,333,WEST BENGAL,Murshidabad,GADM2_659,West Bengal,Murshidabad,IND.36.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+19,334,WEST BENGAL,Birbhum,GADM2_650,West Bengal,Birbhum,IND.36.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+19,335,WEST BENGAL,Barddhaman,GADM2_649,West Bengal,Barddhaman,IND.36.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+19,336,WEST BENGAL,Nadia,GADM2_660,West Bengal,Nadia,IND.36.14_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+19,337,WEST BENGAL,North Twenty Four Parganas,GADM2_661,West Bengal,North24Parganas,IND.36.15_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'North Twenty Four Parganas' -> GADM 'North24Parganas')
+19,338,WEST BENGAL,Hugli,GADM2_654,West Bengal,Hugli,IND.36.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+19,339,WEST BENGAL,Bankura,GADM2_648,West Bengal,Bankura,IND.36.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+19,340,WEST BENGAL,Puruliya,GADM2_664,West Bengal,Puruliya,IND.36.18_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+19,341,WEST BENGAL,Haora,GADM2_653,West Bengal,Haora,IND.36.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+19,342,WEST BENGAL,Kolkata,GADM2_657,West Bengal,Kolkata,IND.36.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+19,343,WEST BENGAL,South Twenty Four Parganas,GADM2_665,West Bengal,South24Parganas,IND.36.19_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'South Twenty Four Parganas' -> GADM 'South24Parganas')
+19,344,WEST BENGAL,Paschim Medinipur,GADM2_662,West Bengal,Pashchim Medinipur,IND.36.16_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+19,345,WEST BENGAL,Purba Medinipur,GADM2_663,West Bengal,Purba Medinipur,IND.36.17_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,346,JHARKHAND,Garhwa,GADM2_226,Jharkhand,Garhwa,IND.15.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,347,JHARKHAND,Chatra,GADM2_222,Jharkhand,Chatra,IND.15.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,348,JHARKHAND,Kodarma,GADM2_233,Jharkhand,Kodarma,IND.15.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,349,JHARKHAND,Giridih,GADM2_227,Jharkhand,Giridih,IND.15.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,350,JHARKHAND,Deoghar,GADM2_223,Jharkhand,Deoghar,IND.15.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,351,JHARKHAND,Godda,GADM2_228,Jharkhand,Godda,IND.15.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,352,JHARKHAND,Sahibganj,GADM2_242,Jharkhand,Sahibganj,IND.15.22_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,353,JHARKHAND,Pakur,GADM2_236,Jharkhand,Pakur,IND.15.16_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,354,JHARKHAND,Dhanbad,GADM2_224,Jharkhand,Dhanbad,IND.15.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,355,JHARKHAND,Bokaro,GADM2_221,Jharkhand,Bokaro,IND.15.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,356,JHARKHAND,Lohardaga,GADM2_235,Jharkhand,Lohardaga,IND.15.15_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,357,JHARKHAND,Purbi Singhbhum,GADM2_239,Jharkhand,Purbi Singhbhum,IND.15.19_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,358,JHARKHAND,Palamu,GADM2_237,Jharkhand,Palamu,IND.15.17_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,359,JHARKHAND,Latehar,GADM2_234,Jharkhand,Latehar,IND.15.14_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,360,JHARKHAND,Hazaribagh,GADM2_230,Jharkhand,Hazaribagh,IND.15.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,361,JHARKHAND,Ramgarh,GADM2_240,Jharkhand,Ramgarh,IND.15.20_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,362,JHARKHAND,Dumka,GADM2_225,Jharkhand,Dumka,IND.15.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,363,JHARKHAND,Jamtara,GADM2_231,Jharkhand,Jamtara,IND.15.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,364,JHARKHAND,Ranchi,GADM2_241,Jharkhand,Ranchi,IND.15.21_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,365,JHARKHAND,Khunti,GADM2_232,Jharkhand,Khunti,IND.15.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,366,JHARKHAND,Gumla,GADM2_229,Jharkhand,Gumla,IND.15.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,367,JHARKHAND,Simdega,GADM2_244,Jharkhand,Simdega,IND.15.24_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,368,JHARKHAND,Pashchimi Singhbhum,GADM2_238,Jharkhand,Pashchimi Singhbhum,IND.15.18_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+20,369,JHARKHAND,Saraikela-Kharsawan,GADM2_243,Jharkhand,Saraikela-kharsawan,IND.15.23_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,370,ODISHA,Bargarh,GADM2_419,Odisha,Bargarh,IND.26.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,371,ODISHA,Jharsuguda,GADM2_429,Odisha,Jharsuguda,IND.26.14_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,372,ODISHA,Sambalpur,GADM2_443,Odisha,Sambalpur,IND.26.28_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,373,ODISHA,Debagarh,GADM2_423,Odisha,Debagarh,IND.26.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,374,ODISHA,Sundargarh,GADM2_445,Odisha,Sundargarh,IND.26.30_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,375,ODISHA,Kendujhar,GADM2_433,Odisha,Kendujhar,IND.26.18_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,376,ODISHA,Mayurbhanj,GADM2_437,Odisha,Mayurbhanj,IND.26.22_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,377,ODISHA,Baleshwar,GADM2_418,Odisha,Baleshwar,IND.26.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,378,ODISHA,Bhadrak,GADM2_421,Odisha,Bhadrak,IND.26.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,379,ODISHA,Kendrapara,GADM2_432,Odisha,Kendrapara,IND.26.17_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,380,ODISHA,Jagatsinghapur,GADM2_427,Odisha,Jagatsinghapur,IND.26.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,381,ODISHA,Cuttack,GADM2_422,Odisha,Cuttack,IND.26.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,382,ODISHA,Jajapur,GADM2_428,Odisha,Jajapur,IND.26.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,383,ODISHA,Dhenkanal,GADM2_424,Odisha,Dhenkanal,IND.26.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,384,ODISHA,Anugul,GADM2_416,Odisha,Anugul,IND.26.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,385,ODISHA,Nayagarh,GADM2_439,Odisha,Nayagarh,IND.26.24_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,386,ODISHA,Khordha,GADM2_434,Odisha,Khordha,IND.26.19_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,387,ODISHA,Puri,GADM2_441,Odisha,Puri,IND.26.26_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,388,ODISHA,Ganjam,GADM2_426,Odisha,Ganjam,IND.26.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,389,ODISHA,Gajapati,GADM2_425,Odisha,Gajapati,IND.26.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,390,ODISHA,Kandhamal,GADM2_431,Odisha,Kandhamal,IND.26.16_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,391,ODISHA,Baudh,GADM2_420,Odisha,Bauda,IND.26.5_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Baudh' -> GADM 'Bauda')
+21,392,ODISHA,Subarnapur,GADM2_444,Odisha,Subarnapur,IND.26.29_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,393,ODISHA,Balangir,GADM2_417,Odisha,Balangir,IND.26.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,394,ODISHA,Nuapada,GADM2_440,Odisha,Nuapada,IND.26.25_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,395,ODISHA,Kalahandi,GADM2_430,Odisha,Kalahandi,IND.26.15_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,396,ODISHA,Rayagada,GADM2_442,Odisha,Rayagada,IND.26.27_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,397,ODISHA,Nabarangapur,GADM2_438,Odisha,Nabarangapur,IND.26.23_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,398,ODISHA,Koraput,GADM2_435,Odisha,Koraput,IND.26.20_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+21,399,ODISHA,Malkangiri,GADM2_436,Odisha,Malkangiri,IND.26.21_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+22,400,CHHATTISGARH,Koriya,GADM2_117,Chhattisgarh,Koriya,IND.7.17_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+22,401,CHHATTISGARH,Surguja,GADM2_126,Chhattisgarh,Surguja,IND.7.26_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+22,402,CHHATTISGARH,Jashpur,GADM2_113,Chhattisgarh,Jashpur,IND.7.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+22,403,CHHATTISGARH,Raigarh,GADM2_121,Chhattisgarh,Raigarh,IND.7.21_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+22,404,CHHATTISGARH,Korba,GADM2_116,Chhattisgarh,Korba,IND.7.16_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+22,405,CHHATTISGARH,Janjgir - Champa,GADM2_112,Chhattisgarh,Janjgir-Champa,IND.7.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+22,406,CHHATTISGARH,Bilaspur,GADM2_107,Chhattisgarh,Bilaspur,IND.7.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+22,407,CHHATTISGARH,Kabeerdham,GADM2_114,Chhattisgarh,Kabeerdham,IND.7.14_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+22,408,CHHATTISGARH,Rajnandgaon,GADM2_123,Chhattisgarh,Rajnandgaon,IND.7.23_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+22,409,CHHATTISGARH,Durg,GADM2_110,Chhattisgarh,Durg,IND.7.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+22,410,CHHATTISGARH,Raipur,GADM2_122,Chhattisgarh,Raipur,IND.7.22_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+22,411,CHHATTISGARH,Mahasamund,GADM2_118,Chhattisgarh,Mahasamund,IND.7.18_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+22,412,CHHATTISGARH,Dhamtari,GADM2_109,Chhattisgarh,Dhamtari,IND.7.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+22,413,CHHATTISGARH,Uttar Bastar Kanker,GADM2_127,Chhattisgarh,Uttar Bastar Kanker,IND.7.27_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+22,414,CHHATTISGARH,Bastar,GADM2_104,Chhattisgarh,Bastar,IND.7.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+22,415,CHHATTISGARH,Narayanpur,GADM2_120,Chhattisgarh,Narayanpur,IND.7.20_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+22,416,CHHATTISGARH,Dakshin Bastar Dantewada,GADM2_108,Chhattisgarh,Dantewada,IND.7.8_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Dakshin Bastar Dantewada' -> GADM 'Dantewada')
+22,417,CHHATTISGARH,Bijapur,GADM2_106,Chhattisgarh,Bijapur,IND.7.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,418,MADHYA PRADESH,Sheopur,GADM2_332,Madhya Pradesh,Sheopur,IND.19.43_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,419,MADHYA PRADESH,Morena,GADM2_318,Madhya Pradesh,Morena,IND.19.29_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,420,MADHYA PRADESH,Bhind,GADM2_297,Madhya Pradesh,Bhind,IND.19.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,421,MADHYA PRADESH,Gwalior,GADM2_309,Madhya Pradesh,Gwalior,IND.19.20_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,422,MADHYA PRADESH,Datia,GADM2_303,Madhya Pradesh,Datia,IND.19.14_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,423,MADHYA PRADESH,Shivpuri,GADM2_333,Madhya Pradesh,Shivpuri,IND.19.44_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,424,MADHYA PRADESH,Tikamgarh,GADM2_336,Madhya Pradesh,Tikamgarh,IND.19.47_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,425,MADHYA PRADESH,Chhatarpur,GADM2_300,Madhya Pradesh,Chhatarpur,IND.19.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,426,MADHYA PRADESH,Panna,GADM2_321,Madhya Pradesh,Panna,IND.19.32_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,427,MADHYA PRADESH,Sagar,GADM2_326,Madhya Pradesh,Sagar,IND.19.37_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,428,MADHYA PRADESH,Damoh,GADM2_302,Madhya Pradesh,Damoh,IND.19.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,429,MADHYA PRADESH,Satna,GADM2_327,Madhya Pradesh,Satna,IND.19.38_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,430,MADHYA PRADESH,Rewa,GADM2_325,Madhya Pradesh,Rewa,IND.19.36_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,431,MADHYA PRADESH,Umaria,GADM2_338,Madhya Pradesh,Umaria,IND.19.49_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,432,MADHYA PRADESH,Neemuch,GADM2_320,Madhya Pradesh,Neemuch,IND.19.31_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,433,MADHYA PRADESH,Mandsaur,GADM2_317,Madhya Pradesh,Mandsaur,IND.19.28_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,434,MADHYA PRADESH,Ratlam,GADM2_324,Madhya Pradesh,Ratlam,IND.19.35_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,435,MADHYA PRADESH,Ujjain,GADM2_337,Madhya Pradesh,Ujjain,IND.19.48_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,436,MADHYA PRADESH,Shajapur,GADM2_331,Madhya Pradesh,Shajapur,IND.19.42_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,437,MADHYA PRADESH,Dewas,GADM2_304,Madhya Pradesh,Dewas,IND.19.15_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,438,MADHYA PRADESH,Dhar,GADM2_305,Madhya Pradesh,Dhar,IND.19.16_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,439,MADHYA PRADESH,Indore,GADM2_312,Madhya Pradesh,Indore,IND.19.23_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,440,MADHYA PRADESH,Khargone (West Nimar),GADM2_340,Madhya Pradesh,West Nimar,IND.19.51_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Khargone (West Nimar)' -> GADM 'West Nimar')
+23,441,MADHYA PRADESH,Barwani,GADM2_295,Madhya Pradesh,Barwani,IND.19.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,442,MADHYA PRADESH,Rajgarh,GADM2_323,Madhya Pradesh,Rajgarh,IND.19.34_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,443,MADHYA PRADESH,Vidisha,GADM2_339,Madhya Pradesh,Vidisha,IND.19.50_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,444,MADHYA PRADESH,Bhopal,GADM2_298,Madhya Pradesh,Bhopal,IND.19.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,445,MADHYA PRADESH,Sehore,GADM2_328,Madhya Pradesh,Sehore,IND.19.39_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,446,MADHYA PRADESH,Raisen,GADM2_322,Madhya Pradesh,Raisen,IND.19.33_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,447,MADHYA PRADESH,Betul,GADM2_296,Madhya Pradesh,Betul,IND.19.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,448,MADHYA PRADESH,Harda,GADM2_310,Madhya Pradesh,Harda,IND.19.21_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,449,MADHYA PRADESH,Hoshangabad,GADM2_311,Madhya Pradesh,Hoshangabad,IND.19.22_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,450,MADHYA PRADESH,Katni,GADM2_315,Madhya Pradesh,Katni,IND.19.26_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,451,MADHYA PRADESH,Jabalpur,GADM2_313,Madhya Pradesh,Jabalpur,IND.19.24_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,452,MADHYA PRADESH,Narsimhapur,GADM2_319,Madhya Pradesh,Narsimhapur,IND.19.30_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,453,MADHYA PRADESH,Dindori,GADM2_306,Madhya Pradesh,Dindori,IND.19.17_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,454,MADHYA PRADESH,Mandla,GADM2_316,Madhya Pradesh,Mandla,IND.19.27_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,455,MADHYA PRADESH,Chhindwara,GADM2_301,Madhya Pradesh,Chhindwara,IND.19.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,456,MADHYA PRADESH,Seoni,GADM2_329,Madhya Pradesh,Seoni,IND.19.40_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,457,MADHYA PRADESH,Balaghat,GADM2_294,Madhya Pradesh,Balaghat,IND.19.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,458,MADHYA PRADESH,Guna,GADM2_308,Madhya Pradesh,Guna,IND.19.19_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,459,MADHYA PRADESH,Ashoknagar,GADM2_293,Madhya Pradesh,Ashoknagar,IND.19.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,460,MADHYA PRADESH,Shahdol,GADM2_330,Madhya Pradesh,Shahdol,IND.19.41_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,461,MADHYA PRADESH,Anuppur,GADM2_292,Madhya Pradesh,Anuppur,IND.19.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,462,MADHYA PRADESH,Sidhi,GADM2_334,Madhya Pradesh,Sidhi,IND.19.45_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,463,MADHYA PRADESH,Singrauli,GADM2_335,Madhya Pradesh,Singrauli,IND.19.46_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,464,MADHYA PRADESH,Jhabua,GADM2_314,Madhya Pradesh,Jhabua,IND.19.25_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,465,MADHYA PRADESH,Alirajpur,GADM2_291,Madhya Pradesh,Alirajpur,IND.19.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+23,466,MADHYA PRADESH,Khandwa (East Nimar),GADM2_307,Madhya Pradesh,East Nimar,IND.19.18_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Khandwa (East Nimar)' -> GADM 'East Nimar')
+23,467,MADHYA PRADESH,Burhanpur,GADM2_299,Madhya Pradesh,Burhanpur,IND.19.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,468,GUJARAT,Kachchh,GADM2_148,Gujarat,Kachchh,IND.11.16_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,469,GUJARAT,Banas Kantha,GADM2_137,Gujarat,Banas Kantha,IND.11.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,470,GUJARAT,Patan,GADM2_156,Gujarat,Patan,IND.11.24_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,471,GUJARAT,Mahesana,GADM2_150,Gujarat,Mahesana,IND.11.18_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,472,GUJARAT,Sabar Kantha,GADM2_159,Gujarat,Sabar Kantha,IND.11.27_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,473,GUJARAT,Gandhinagar,GADM2_144,Gujarat,Gandhinagar,IND.11.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,474,GUJARAT,Ahmadabad,GADM2_133,Gujarat,Ahmadabad,IND.11.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,475,GUJARAT,Surendranagar,GADM2_161,Gujarat,Surendranagar,IND.11.29_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,476,GUJARAT,Rajkot,GADM2_158,Gujarat,Rajkot,IND.11.26_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,477,GUJARAT,Jamnagar,GADM2_146,Gujarat,Jamnagar,IND.11.14_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,478,GUJARAT,Porbandar,GADM2_157,Gujarat,Porbandar,IND.11.25_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,479,GUJARAT,Junagadh,GADM2_147,Gujarat,Junagadh,IND.11.15_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,480,GUJARAT,Amreli,GADM2_134,Gujarat,Amreli,IND.11.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,481,GUJARAT,Bhavnagar,GADM2_139,Gujarat,Bhavnagar,IND.11.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,482,GUJARAT,Anand,GADM2_135,Gujarat,Anand,IND.11.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,483,GUJARAT,Kheda,GADM2_149,Gujarat,Kheda,IND.11.17_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,484,GUJARAT,Panch Mahals,GADM2_155,Gujarat,Panch Mahals,IND.11.23_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,485,GUJARAT,Dohad,GADM2_142,Gujarat,Dahod,IND.11.10_1,Direct,varname_normalized,AUTO_VERIFIED,Matched via varname_normalized (Census 'Dohad' -> GADM 'Dahod')
+24,486,GUJARAT,Vadodara,GADM2_164,Gujarat,Vadodara,IND.11.32_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,487,GUJARAT,Narmada,GADM2_153,Gujarat,Narmada,IND.11.21_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,488,GUJARAT,Bharuch,GADM2_138,Gujarat,Bharuch,IND.11.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,489,GUJARAT,The Dangs,GADM2_163,Gujarat,The Dangs,IND.11.31_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,490,GUJARAT,Navsari,GADM2_154,Gujarat,Navsari,IND.11.22_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,491,GUJARAT,Valsad,GADM2_165,Gujarat,Valsad,IND.11.33_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,492,GUJARAT,Surat,GADM2_160,Gujarat,Surat,IND.11.28_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+24,493,GUJARAT,Tapi,GADM2_162,Gujarat,Tapi,IND.11.30_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+25,494,DAMAN & DIU,Diu,GADM2_130,Daman and Diu,Diu,IND.9.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+25,495,DAMAN & DIU,Daman,GADM2_129,Daman and Diu,Daman,IND.9.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+26,496,DADRA & NAGAR HAVELI,Dadra & Nagar Haveli,GADM2_128,Dadra and Nagar Haveli,Dadra and Nagar Haveli,IND.8.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,497,MAHARASHTRA,Nandurbar,GADM2_361,Maharashtra,Nandurbar,IND.20.21_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,498,MAHARASHTRA,Dhule,GADM2_349,Maharashtra,Dhule,IND.20.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,499,MAHARASHTRA,Jalgaon,GADM2_353,Maharashtra,Jalgaon,IND.20.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,500,MAHARASHTRA,Buldana,GADM2_347,Maharashtra,Buldana,IND.20.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,501,MAHARASHTRA,Akola,GADM2_342,Maharashtra,Akola,IND.20.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,502,MAHARASHTRA,Washim,GADM2_375,Maharashtra,Washim,IND.20.35_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,503,MAHARASHTRA,Amravati,GADM2_343,Maharashtra,Amravati,IND.20.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,504,MAHARASHTRA,Wardha,GADM2_374,Maharashtra,Wardha,IND.20.34_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,505,MAHARASHTRA,Nagpur,GADM2_359,Maharashtra,Nagpur,IND.20.19_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,506,MAHARASHTRA,Bhandara,GADM2_345,Maharashtra,Bhandara,IND.20.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,507,MAHARASHTRA,Gondiya,GADM2_351,Maharashtra,Gondiya,IND.20.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,508,MAHARASHTRA,Gadchiroli,GADM2_350,Maharashtra,Garhchiroli,IND.20.10_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Gadchiroli' -> GADM 'Garhchiroli')
+27,509,MAHARASHTRA,Chandrapur,GADM2_348,Maharashtra,Chandrapur,IND.20.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,510,MAHARASHTRA,Yavatmal,GADM2_376,Maharashtra,Yavatmal,IND.20.36_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,511,MAHARASHTRA,Nanded,GADM2_360,Maharashtra,Nanded,IND.20.20_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,512,MAHARASHTRA,Hingoli,GADM2_352,Maharashtra,Hingoli,IND.20.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,513,MAHARASHTRA,Parbhani,GADM2_365,Maharashtra,Parbhani,IND.20.25_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,514,MAHARASHTRA,Jalna,GADM2_354,Maharashtra,Jalna,IND.20.14_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,515,MAHARASHTRA,Aurangabad,GADM2_344,Maharashtra,Aurangabad,IND.20.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,516,MAHARASHTRA,Nashik,GADM2_362,Maharashtra,Nashik,IND.20.22_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,517,MAHARASHTRA,Thane,GADM2_373,Maharashtra,Thane,IND.20.33_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,518,MAHARASHTRA,Mumbai Suburban,GADM2_358,Maharashtra,Mumbai Suburban,IND.20.18_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,519,MAHARASHTRA,Mumbai,GADM2_357,Maharashtra,Mumbai City,IND.20.17_1,Many-to-One,explicit_verified_mapping,NEEDS_MANUAL_REVIEW,Census district spans 2 GADM districts; verify boundary/split allocation.
+27,519,MAHARASHTRA,Mumbai,GADM2_358,Maharashtra,Mumbai Suburban,IND.20.18_1,Many-to-One,explicit_verified_mapping,NEEDS_MANUAL_REVIEW,Census district spans 2 GADM districts; verify boundary/split allocation.
+27,520,MAHARASHTRA,Raigarh,GADM2_367,Maharashtra,Raigarh,IND.20.27_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,521,MAHARASHTRA,Pune,GADM2_366,Maharashtra,Pune,IND.20.26_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,522,MAHARASHTRA,Ahmadnagar,GADM2_341,Maharashtra,Ahmadnagar,IND.20.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,523,MAHARASHTRA,Bid,GADM2_346,Maharashtra,Bid,IND.20.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,524,MAHARASHTRA,Latur,GADM2_356,Maharashtra,Latur,IND.20.16_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,525,MAHARASHTRA,Osmanabad,GADM2_363,Maharashtra,Osmanabad,IND.20.23_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,526,MAHARASHTRA,Solapur,GADM2_372,Maharashtra,Solapur,IND.20.32_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,527,MAHARASHTRA,Satara,GADM2_370,Maharashtra,Satara,IND.20.30_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,528,MAHARASHTRA,Ratnagiri,GADM2_368,Maharashtra,Ratnagiri,IND.20.28_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,529,MAHARASHTRA,Sindhudurg,GADM2_371,Maharashtra,Sindhudurg,IND.20.31_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,530,MAHARASHTRA,Kolhapur,GADM2_355,Maharashtra,Kolhapur,IND.20.15_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+27,531,MAHARASHTRA,Sangli,GADM2_369,Maharashtra,Sangli,IND.20.29_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,532,ANDHRA PRADESH,Adilabad,GADM2_541,Telangana,Adilabad,IND.32.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,533,ANDHRA PRADESH,Nizamabad,GADM2_548,Telangana,Nizamabad,IND.32.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,534,ANDHRA PRADESH,Karimnagar,GADM2_543,Telangana,Karimnagar,IND.32.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,535,ANDHRA PRADESH,Medak,GADM2_546,Telangana,Medak,IND.32.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,536,ANDHRA PRADESH,Hyderabad,GADM2_542,Telangana,Hyderabad,IND.32.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,537,ANDHRA PRADESH,Rangareddy,GADM2_549,Telangana,Ranga Reddy,IND.32.9_1,Direct,varname_normalized,AUTO_VERIFIED,Matched via varname_normalized (Census 'Rangareddy' -> GADM 'Ranga Reddy')
+28,538,ANDHRA PRADESH,Mahbubnagar,GADM2_545,Telangana,Mahbubnagar,IND.32.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,539,ANDHRA PRADESH,Nalgonda,GADM2_547,Telangana,Nalgonda,IND.32.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,540,ANDHRA PRADESH,Warangal,GADM2_550,Telangana,Warangal,IND.32.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,541,ANDHRA PRADESH,Khammam,GADM2_544,Telangana,Khammam,IND.32.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,542,ANDHRA PRADESH,Srikakulam,GADM2_012,Andhra Pradesh,Srikakulam,IND.2.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,543,ANDHRA PRADESH,Vizianagaram,GADM2_014,Andhra Pradesh,Vizianagaram,IND.2.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,544,ANDHRA PRADESH,Visakhapatnam,GADM2_013,Andhra Pradesh,Visakhapatnam,IND.2.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,545,ANDHRA PRADESH,East Godavari,GADM2_006,Andhra Pradesh,East Godavari,IND.2.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,546,ANDHRA PRADESH,West Godavari,GADM2_015,Andhra Pradesh,West Godavari,IND.2.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,547,ANDHRA PRADESH,Krishna,GADM2_008,Andhra Pradesh,Krishna,IND.2.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,548,ANDHRA PRADESH,Guntur,GADM2_007,Andhra Pradesh,Guntur,IND.2.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,549,ANDHRA PRADESH,Prakasam,GADM2_011,Andhra Pradesh,Prakasam,IND.2.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,550,ANDHRA PRADESH,Sri Potti Sriramulu Nellore,GADM2_010,Andhra Pradesh,Nellore,IND.2.7_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Sri Potti Sriramulu Nellore' -> GADM 'Nellore')
+28,551,ANDHRA PRADESH,Y.S.R.,GADM2_016,Andhra Pradesh,Y.S.R.,IND.2.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,552,ANDHRA PRADESH,Kurnool,GADM2_009,Andhra Pradesh,Kurnool,IND.2.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,553,ANDHRA PRADESH,Anantapur,GADM2_004,Andhra Pradesh,Anantapur,IND.2.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+28,554,ANDHRA PRADESH,Chittoor,GADM2_005,Andhra Pradesh,Chittoor,IND.2.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,555,KARNATAKA,Belgaum,GADM2_248,Karnataka,Belgaum,IND.16.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,556,KARNATAKA,Bagalkot,GADM2_245,Karnataka,Bagalkot,IND.16.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,557,KARNATAKA,Bijapur,GADM2_251,Karnataka,Bijapur,IND.16.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,558,KARNATAKA,Bidar,GADM2_250,Karnataka,Bidar,IND.16.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,559,KARNATAKA,Raichur,GADM2_268,Karnataka,Raichur,IND.16.24_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,560,KARNATAKA,Koppal,GADM2_265,Karnataka,Koppal,IND.16.21_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,561,KARNATAKA,Gadag,GADM2_259,Karnataka,Gadag,IND.16.15_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,562,KARNATAKA,Dharwad,GADM2_258,Karnataka,Dharwad,IND.16.14_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,563,KARNATAKA,Uttara Kannada,GADM2_273,Karnataka,Uttara Kannada,IND.16.29_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,564,KARNATAKA,Haveri,GADM2_262,Karnataka,Haveri,IND.16.18_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,565,KARNATAKA,Bellary,GADM2_249,Karnataka,Bellary,IND.16.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,566,KARNATAKA,Chitradurga,GADM2_255,Karnataka,Chitradurga,IND.16.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,567,KARNATAKA,Davanagere,GADM2_257,Karnataka,Davanagere,IND.16.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,568,KARNATAKA,Shimoga,GADM2_270,Karnataka,Shimoga,IND.16.26_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,569,KARNATAKA,Udupi,GADM2_272,Karnataka,Udupi,IND.16.28_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,570,KARNATAKA,Chikmagalur,GADM2_254,Karnataka,Chikmagalur,IND.16.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,571,KARNATAKA,Tumkur,GADM2_271,Karnataka,Tumkur,IND.16.27_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,572,KARNATAKA,Bangalore,GADM2_246,Karnataka,Bangalore,IND.16.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,573,KARNATAKA,Mandya,GADM2_266,Karnataka,Mandya,IND.16.22_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,574,KARNATAKA,Hassan,GADM2_261,Karnataka,Hassan,IND.16.17_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,575,KARNATAKA,Dakshina Kannada,GADM2_256,Karnataka,Dakshina Kannada,IND.16.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,576,KARNATAKA,Kodagu,GADM2_263,Karnataka,Kodagu,IND.16.19_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,577,KARNATAKA,Mysore,GADM2_267,Karnataka,Mysore,IND.16.23_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,578,KARNATAKA,Chamarajanagar,GADM2_252,Karnataka,Chamrajnagar,IND.16.8_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Chamarajanagar' -> GADM 'Chamrajnagar')
+29,579,KARNATAKA,Gulbarga,GADM2_260,Karnataka,Gulbarga,IND.16.16_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,580,KARNATAKA,Yadgir,GADM2_274,Karnataka,Yadgir,IND.16.30_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,581,KARNATAKA,Kolar,GADM2_264,Karnataka,Kolar,IND.16.20_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,582,KARNATAKA,Chikkaballapura,GADM2_253,Karnataka,Chikballapura,IND.16.9_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Chikkaballapura' -> GADM 'Chikballapura')
+29,583,KARNATAKA,Bangalore Rural,GADM2_247,Karnataka,Bangalore Rural,IND.16.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+29,584,KARNATAKA,Ramanagara,GADM2_269,Karnataka,Ramanagara,IND.16.25_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+30,585,GOA,North Goa,GADM2_131,Goa,North Goa,IND.10.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+30,586,GOA,South Goa,GADM2_132,Goa,South Goa,IND.10.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+31,587,LAKSHADWEEP,Lakshadweep,GADM2_289,Lakshadweep,Lakshadweep,IND.18.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+32,588,KERALA,Kasaragod,GADM2_279,Kerala,Kasaragod,IND.17.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+32,589,KERALA,Kannur,GADM2_278,Kerala,Kannur,IND.17.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+32,590,KERALA,Wayanad,GADM2_288,Kerala,Wayanad,IND.17.14_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+32,591,KERALA,Kozhikode,GADM2_282,Kerala,Kozhikode,IND.17.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+32,592,KERALA,Malappuram,GADM2_283,Kerala,Malappuram,IND.17.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+32,593,KERALA,Palakkad,GADM2_284,Kerala,Palakkad,IND.17.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+32,594,KERALA,Thrissur,GADM2_287,Kerala,Thrissur,IND.17.13_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+32,595,KERALA,Ernakulam,GADM2_276,Kerala,Ernakulam,IND.17.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+32,596,KERALA,Idukki,GADM2_277,Kerala,Idukki,IND.17.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+32,597,KERALA,Kottayam,GADM2_281,Kerala,Kottayam,IND.17.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+32,598,KERALA,Alappuzha,GADM2_275,Kerala,Alappuzha,IND.17.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+32,599,KERALA,Pathanamthitta,GADM2_285,Kerala,Pathanamthitta,IND.17.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+32,600,KERALA,Kollam,GADM2_280,Kerala,Kollam,IND.17.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+32,601,KERALA,Thiruvananthapuram,GADM2_286,Kerala,Thiruvananthapuram,IND.17.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,602,TAMIL NADU,Thiruvallur,GADM2_531,Tamil Nadu,Thiruvallur,IND.31.23_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,603,TAMIL NADU,Chennai,GADM2_510,Tamil Nadu,Chennai,IND.31.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,604,TAMIL NADU,Kancheepuram,GADM2_516,Tamil Nadu,Kancheepuram,IND.31.8_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,605,TAMIL NADU,Vellore,GADM2_538,Tamil Nadu,Vellore,IND.31.30_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,606,TAMIL NADU,Tiruvannamalai,GADM2_537,Tamil Nadu,Tiruvannamalai,IND.31.29_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,607,TAMIL NADU,Viluppuram,GADM2_539,Tamil Nadu,Viluppuram,IND.31.31_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,608,TAMIL NADU,Salem,GADM2_526,Tamil Nadu,Salem,IND.31.18_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,609,TAMIL NADU,Namakkal,GADM2_522,Tamil Nadu,Namakkal,IND.31.14_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,610,TAMIL NADU,Erode,GADM2_515,Tamil Nadu,Erode,IND.31.7_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,611,TAMIL NADU,The Nilgiris,GADM2_529,Tamil Nadu,The Nilgiris,IND.31.21_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,612,TAMIL NADU,Dindigul,GADM2_514,Tamil Nadu,Dindigul,IND.31.6_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,613,TAMIL NADU,Karur,GADM2_518,Tamil Nadu,Karur,IND.31.10_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,614,TAMIL NADU,Tiruchirappalli,GADM2_534,Tamil Nadu,Tiruchirappalli,IND.31.26_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,615,TAMIL NADU,Perambalur,GADM2_523,Tamil Nadu,Perambalur,IND.31.15_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,616,TAMIL NADU,Ariyalur,GADM2_509,Tamil Nadu,Ariyalur,IND.31.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,617,TAMIL NADU,Cuddalore,GADM2_512,Tamil Nadu,Cuddalore,IND.31.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,618,TAMIL NADU,Nagapattinam,GADM2_521,Tamil Nadu,Nagappattinam,IND.31.13_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Nagapattinam' -> GADM 'Nagappattinam')
+33,619,TAMIL NADU,Thiruvarur,GADM2_532,Tamil Nadu,Thiruvarur,IND.31.24_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,620,TAMIL NADU,Thanjavur,GADM2_528,Tamil Nadu,Thanjavur,IND.31.20_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,621,TAMIL NADU,Pudukkottai,GADM2_524,Tamil Nadu,Pudukkottai,IND.31.16_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,622,TAMIL NADU,Sivaganga,GADM2_527,Tamil Nadu,Sivaganga,IND.31.19_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,623,TAMIL NADU,Madurai,GADM2_520,Tamil Nadu,Madurai,IND.31.12_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,624,TAMIL NADU,Theni,GADM2_530,Tamil Nadu,Theni,IND.31.22_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,625,TAMIL NADU,Virudhunagar,GADM2_540,Tamil Nadu,Virudunagar,IND.31.32_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Virudhunagar' -> GADM 'Virudunagar')
+33,626,TAMIL NADU,Ramanathapuram,GADM2_525,Tamil Nadu,Ramanathapuram,IND.31.17_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,627,TAMIL NADU,Thoothukkudi,GADM2_533,Tamil Nadu,Thoothukkudi,IND.31.25_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,628,TAMIL NADU,Tirunelveli,GADM2_535,Tamil Nadu,Tirunelveli,IND.31.27_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,629,TAMIL NADU,Kanniyakumari,GADM2_517,Tamil Nadu,Kanniyakumari,IND.31.9_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,630,TAMIL NADU,Dharmapuri,GADM2_513,Tamil Nadu,Dharmapuri,IND.31.5_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,631,TAMIL NADU,Krishnagiri,GADM2_519,Tamil Nadu,Krishnagiri,IND.31.11_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,632,TAMIL NADU,Coimbatore,GADM2_511,Tamil Nadu,Coimbatore,IND.31.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+33,633,TAMIL NADU,Tiruppur,GADM2_536,Tamil Nadu,Tiruppur,IND.31.28_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+34,634,PUDUCHERRY,Yanam,GADM2_449,Puducherry,Yanam,IND.27.4_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+34,635,PUDUCHERRY,Puducherry,GADM2_448,Puducherry,Puducherry,IND.27.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+34,636,PUDUCHERRY,Mahe,GADM2_447,Puducherry,Mahe,IND.27.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+34,637,PUDUCHERRY,Karaikal,GADM2_446,Puducherry,Karaikal,IND.27.1_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+35,638,ANDAMAN & NICOBAR ISLANDS,Nicobars,GADM2_001,Andaman and Nicobar Islands,Nicobar Islands,IND.1.1_1,Direct,explicit_verified_mapping,AUTO_VERIFIED,Matched via explicit_verified_mapping (Census 'Nicobars' -> GADM 'Nicobar Islands')
+35,639,ANDAMAN & NICOBAR ISLANDS,North & Middle Andaman,GADM2_002,Andaman and Nicobar Islands,North and Middle Andaman,IND.1.2_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized
+35,640,ANDAMAN & NICOBAR ISLANDS,South Andaman,GADM2_003,Andaman and Nicobar Islands,South Andaman,IND.1.3_1,Direct,exact_normalized,AUTO_VERIFIED,Matched via exact_normalized

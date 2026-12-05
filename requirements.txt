@@ -1,0 +1,18 @@
+# Phase 1: Raw CPCB NWMP PDF & Census Excel Ingestion
+pdfplumber==0.11.11
+openpyxl==3.1.5
+
+# Phase 2–4: Data Wrangling, Geospatial Joins & Spatial Econometrics (SAR / Moran's I)
+pandas==3.0.3
+numpy==2.4.6
+pyarrow==24.0.0
+scipy==1.17.1
+geopandas==1.2.0
+pyogrio==0.13.0
+pyproj==3.8.0
+shapely==2.2.0
+geopy==2.5.0
+
+# Phase 5–6: Static 300-DPI Maps, Diagnostics & Publication Charts
+matplotlib==3.10.9
+seaborn==0.13.2

@@ -1,0 +1,113 @@
+{
+  "processing_phase": "Phase 3 - Spatial Joins, Centroid Coordinates, Moran's I & Choropleth Maps",
+  "processing_date_utc": "2026-11-26T11:05:42.371016+00:00",
+  "total_canonical_districts": 632,
+  "monitored_districts_2019": 312,
+  "monitored_districts_2022": 359,
+  "monitored_districts_2024": 366,
+  "global_morans_i_2019": {
+    "n_connected_districts": 300,
+    "morans_i": 0.4391,
+    "expected_i": -0.0033,
+    "z_score": 8.747,
+    "pseudo_p_value": 0.001
+  },
+  "global_morans_i_2024": {
+    "n_connected_districts": 361,
+    "morans_i": 0.4504,
+    "expected_i": -0.0028,
+    "z_score": 10.948,
+    "pseudo_p_value": 0.001
+  },
+  "lisa_cluster_counts_2024": {
+    "UNMONITORED_DISTRICT": 266,
+    "LOW-LOW (Clean Cluster)": 186,
+    "HIGH-HIGH (Pollution Hotspot)": 81,
+    "LOW-HIGH (Clean Pocket in Polluted Zone)": 50,
+    "HIGH-LOW (Localized Outlier)": 44,
+    "ISLAND_NO_NEIGHBOR": 5
+  },
+  "socioeconomic_correlations_2024": {},
+  "top_10_most_polluted_districts_2024": [
+    {
+      "Census_State_Name": "UTTAR PRADESH",
+      "Census_District_Name": "Bulandshahr",
+      "stations_2024": 1.0,
+      "wqi_2024": 204.01,
+      "bod_2024": 52.0,
+      "bathing_pct_2024": 0.0
+    },
+    {
+      "Census_State_Name": "UTTAR PRADESH",
+      "Census_District_Name": "Meerut",
+      "stations_2024": 3.0,
+      "wqi_2024": 201.27,
+      "bod_2024": 42.5,
+      "bathing_pct_2024": 0.0
+    },
+    {
+      "Census_State_Name": "UTTAR PRADESH",
+      "Census_District_Name": "Baghpat",
+      "stations_2024": 2.0,
+      "wqi_2024": 200.93,
+      "bod_2024": 39.5,
+      "bathing_pct_2024": 0.0
+    },
+    {
+      "Census_State_Name": "UTTAR PRADESH",
+      "Census_District_Name": "Gautam Buddha Nagar",
+      "stations_2024": 2.0,
+      "wqi_2024": 172.83,
+      "bod_2024": 20.5,
+      "bathing_pct_2024": 0.0
+    },
+    {
+      "Census_State_Name": "UTTAR PRADESH",
+      "Census_District_Name": "Mathura",
+      "stations_2024": 4.0,
+      "wqi_2024": 169.38,
+      "bod_2024": 11.12,
+      "bathing_pct_2024": 0.0
+    },
+    {
+      "Census_State_Name": "RAJASTHAN",
+      "Census_District_Name": "Hanumangarh",
+      "stations_2024": 1.0,
+      "wqi_2024": 161.84,
+      "bod_2024": 9.0,
+      "bathing_pct_2024": 0.0
+    },
+    {
+      "Census_State_Name": "PUNJAB",
+      "Census_District_Name": "Sahibzada Ajit Singh Nagar",
+      "stations_2024": 3.0,
+      "wqi_2024": 161.47,
+      "bod_2024": 27.67,
+      "bathing_pct_2024": 0.0
+    },
+    {
+      "Census_State_Name": "PUNJAB",
+      "Census_District_Name": "Sangrur",
+      "stations_2024": 1.0,
+      "wqi_2024": 157.17,
+      "bod_2024": 18.5,
+      "bathing_pct_2024": 0.0
+    },
+    {
+      "Census_State_Name": "HARYANA",
+      "Census_District_Name": "Ambala",
+      "stations_2024": 2.0,
+      "wqi_2024": 155.66,
+      "bod_2024": 37.75,
+      "bathing_pct_2024": 0.0
+    },
+    {
+      "Census_State_Name": "RAJASTHAN",
+      "Census_District_Name": "Jaipur",
+      "stations_2024": 1.0,
+      "wqi_2024": 155.58,
+      "bod_2024": 22.75,
+      "bathing_pct_2024": 0.0
+    }
+  ]
+}

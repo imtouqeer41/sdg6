@@ -1,0 +1,25 @@
+{
+  "output_name": "census2011_town_subdistrict_lookup.csv",
+  "processing_phase": "Phase 1 - Step 3 (Census 2011 Town Directory Normalization)",
+  "source_dataset": "D:\\6sdg6\\data\\raw\\census\\2011-IndiaStateDistSbDistTwn-0000.xlsx",
+  "source_authority": "Census of India 2011 Town / Sub-District Directory",
+  "processing_date_utc": "2026-11-22T05:10:00.987051+00:00",
+  "raw_data_rows_read": 28389,
+  "cleaned_lookup_rows": 26361,
+  "quarantined_unmapped_rows": 0,
+  "unique_districts_covered": 640,
+  "locality_level_counts": {
+    "SUB-DISTRICT": 17964,
+    "TOWN": 8397
+  },
+  "saved_locations": {
+    "primary_interim_csv": "D:\\6sdg6\\data\\interim\\census2011_town_subdistrict_lookup.csv",
+    "backup_csv": "D:\\6sdg6\\cleaned_datasets\\census2011_town_subdistrict_lookup.csv",
+    "quarantine_csv": "D:\\6sdg6\\audits\\step03_town_directory_unmapped_quarantine.csv"
+  },
+  "completion_status": "PASSED",
+  "data_quality_warnings": [
+    "Any row whose (State_Code, District_Code) did not map cleanly to the 640 Census 2011 PCA districts was quarantined to audits/ rather than guessed.",
+    "Always read this CSV with dtype=str so leading zeros in State_Code, District_Code, Subdistrict_Code, and Locality_Code are preserved."
+  ]
+}

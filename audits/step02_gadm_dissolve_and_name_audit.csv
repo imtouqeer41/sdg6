@@ -1,0 +1,93 @@
+GADM_District_ID,State_Name_GADM,District_Name_GADM,GADM_District_Raw,GID_2,GID_0,Polygon_Count_Merged
+GADM2_001,Andaman and Nicobar Islands,Nicobar Islands,NicobarIslands,IND.1.1_1,IND,1
+GADM2_002,Andaman and Nicobar Islands,North and Middle Andaman,NorthandMiddleAndaman,IND.1.2_1,IND,1
+GADM2_003,Andaman and Nicobar Islands,South Andaman,SouthAndaman,IND.1.3_1,IND,1
+GADM2_006,Andhra Pradesh,East Godavari,EastGodavari,IND.2.3_1,IND,1
+GADM2_015,Andhra Pradesh,West Godavari,WestGodavari,IND.2.12_1,IND,1
+GADM2_017,Arunachal Pradesh,Anjaw,Anjaw,IND.3.1_1; Z07.3.1_1,IND; Z07,2
+GADM2_019,Arunachal Pradesh,Dibang Valley,DibangValley,Z07.3.3_1,Z07,1
+GADM2_020,Arunachal Pradesh,East Kameng,EastKameng,Z07.3.4_1,Z07,1
+GADM2_021,Arunachal Pradesh,East Siang,EastSiang,IND.3.5_1; Z07.3.5_1,IND; Z07,2
+GADM2_022,Arunachal Pradesh,Kurung Kumey,KurungKumey,Z07.3.6_1,Z07,1
+GADM2_023,Arunachal Pradesh,Lohit,Lohit,IND.3.7_1; Z07.3.7_1,IND; Z07,2
+GADM2_025,Arunachal Pradesh,Lower Dibang Valley,LowerDibangValley,IND.3.9_1; Z07.3.9_1,IND; Z07,2
+GADM2_026,Arunachal Pradesh,Lower Subansiri,LowerSubansiri,Z07.3.10_1,Z07,1
+GADM2_028,Arunachal Pradesh,Papum Pare,PapumPare,Z07.3.12_1,Z07,1
+GADM2_031,Arunachal Pradesh,Upper Siang,UpperSiang,Z07.3.15_1,Z07,1
+GADM2_032,Arunachal Pradesh,Upper Subansiri,UpperSubansiri,Z07.3.16_1,Z07,1
+GADM2_033,Arunachal Pradesh,West Kameng,WestKameng,Z07.3.17_1,Z07,1
+GADM2_034,Arunachal Pradesh,West Siang,WestSiang,Z07.3.18_1,Z07,1
+GADM2_044,Assam,Dima Hasao,DimaHasao,IND.4.10_1,IND,1
+GADM2_050,Assam,Kamrup Metropolitan,KamrupMetropolitan,IND.4.15_1,IND,1
+GADM2_051,Assam,Karbi Anglong,KarbiAnglong,IND.4.17_1,IND,1
+GADM2_086,Bihar,Pashchim Champaran,PashchimChamparan,IND.5.25_1,IND,1
+GADM2_088,Bihar,Purba Champaran,PurbaChamparan,IND.5.27_1,IND,1
+GADM2_102,Chhattisgarh,Baloda Bazar,BalodaBazar,IND.7.1_1,IND,1
+GADM2_127,Chhattisgarh,Uttar Bastar Kanker,UttarBastarKanker,IND.7.27_1,IND,1
+GADM2_128,Dadra and Nagar Haveli,Dadra and Nagar Haveli,DadraandNagarHaveli,IND.8.1_1,IND,1
+GADM2_131,Goa,North Goa,NorthGoa,IND.10.1_1,IND,1
+GADM2_132,Goa,South Goa,SouthGoa,IND.10.2_1,IND,1
+GADM2_137,Gujarat,Banas Kantha,BanasKantha,IND.11.5_1,IND,1
+GADM2_141,Gujarat,Chhota Udaipur,ChhotaUdaipur,IND.11.9_1,IND,1
+GADM2_143,Gujarat,Devbhumi Dwarka,DevbhumiDwarka,IND.11.11_1,IND,1
+GADM2_145,Gujarat,Gir Somnath,GirSomnath,IND.11.13_1,IND,1
+GADM2_155,Gujarat,Panch Mahals,PanchMahals,IND.11.23_1,IND,1
+GADM2_159,Gujarat,Sabar Kantha,SabarKantha,IND.11.27_1,IND,1
+GADM2_163,Gujarat,The Dangs,TheDangs,IND.11.31_1,IND,1
+GADM2_191,Himachal Pradesh,Kinnaur,Kinnaur,IND.13.5_1; Z04.13.5_1; Z09.13.5_1,IND; Z04; Z09,3
+GADM2_193,Himachal Pradesh,Lahul & Spiti,Lahul&Spiti,IND.13.7_1; Z04.13.7_1,IND; Z04,2
+GADM2_238,Jharkhand,Pashchimi Singhbhum,PashchimiSinghbhum,IND.15.18_1,IND,1
+GADM2_239,Jharkhand,Purbi Singhbhum,PurbiSinghbhum,IND.15.19_1,IND,1
+GADM2_247,Karnataka,Bangalore Rural,BangaloreRural,IND.16.2_1,IND,1
+GADM2_256,Karnataka,Dakshina Kannada,DakshinaKannada,IND.16.12_1,IND,1
+GADM2_273,Karnataka,Uttara Kannada,UttaraKannada,IND.16.29_1,IND,1
+GADM2_290,Madhya Pradesh,Agar Malwa,AgarMalwa,IND.19.1_1,IND,1
+GADM2_307,Madhya Pradesh,East Nimar,EastNimar,IND.19.18_1,IND,1
+GADM2_340,Madhya Pradesh,West Nimar,WestNimar,IND.19.51_1,IND,1
+GADM2_357,Maharashtra,Mumbai City,MumbaiCity,IND.20.17_1,IND,1
+GADM2_358,Maharashtra,Mumbai Suburban,MumbaiSuburban,IND.20.18_1,IND,1
+GADM2_380,Manipur,Imphal East,ImphalEast,IND.21.4_1,IND,1
+GADM2_381,Manipur,Imphal West,ImphalWest,IND.21.5_1,IND,1
+GADM2_386,Meghalaya,East Garo Hills,EastGaroHills,IND.22.1_1,IND,1
+GADM2_387,Meghalaya,East Khasi Hills,EastKhasiHills,IND.22.2_1,IND,1
+GADM2_388,Meghalaya,Jaintia Hills,JaintiaHills,IND.22.3_1,IND,1
+GADM2_389,Meghalaya,North Garo Hills,NorthGaroHills,IND.22.4_1,IND,1
+GADM2_390,Meghalaya,Ri Bhoi,RiBhoi,IND.22.5_1,IND,1
+GADM2_391,Meghalaya,South Garo Hills,SouthGaroHills,IND.22.6_1,IND,1
+GADM2_392,Meghalaya,South West Garo Hills,SouthWestGaroHills,IND.22.7_1,IND,1
+GADM2_393,Meghalaya,South West Khasi Hills,SouthWestKhasiHills,IND.22.8_1,IND,1
+GADM2_394,Meghalaya,West Garo Hills,WestGaroHills,IND.22.9_1,IND,1
+GADM2_395,Meghalaya,West Khasi Hills,WestKhasiHills,IND.22.10_1,IND,1
+GADM2_454,Punjab,Fatehgarh Sahib,FatehgarhSahib,IND.28.5_1,IND,1
+GADM2_468,Punjab,Sahibzada Ajit Singh Nagar,SahibzadaAjitSinghNagar,IND.28.19_1,IND,1
+GADM2_470,Punjab,Shahid Bhagat Singh Nagar,ShahidBhagatSinghNagar,IND.28.21_1,IND,1
+GADM2_471,Punjab,Tarn Taran,TarnTaran,IND.28.22_1,IND,1
+GADM2_500,Rajasthan,Sawai Madhopur,SawaiMadhopur,IND.29.29_1,IND,1
+GADM2_505,Sikkim,East Sikkim,EastSikkim,IND.30.1_1,IND,1
+GADM2_506,Sikkim,North Sikkim,NorthSikkim,IND.30.2_1,IND,1
+GADM2_507,Sikkim,South Sikkim,SouthSikkim,IND.30.3_1,IND,1
+GADM2_508,Sikkim,West Sikkim,WestSikkim,IND.30.4_1,IND,1
+GADM2_529,Tamil Nadu,The Nilgiris,TheNilgiris,IND.31.21_1,IND,1
+GADM2_549,Telangana,Ranga Reddy,RangaReddy,IND.32.9_1,IND,1
+GADM2_554,Tripura,North Tripura,NorthTripura,IND.33.4_1,IND,1
+GADM2_556,Tripura,South Tripura,SouthTripura,IND.33.6_1,IND,1
+GADM2_558,Tripura,West Tripura,WestTripura,IND.33.8_1,IND,1
+GADM2_562,Uttar Pradesh,Ambedkar Nagar,AmbedkarNagar,IND.34.4_1,IND,1
+GADM2_587,Uttar Pradesh,Gautam Buddha Nagar,GautamBuddhaNagar,IND.34.29_1,IND,1
+GADM2_600,Uttar Pradesh,Kanpur Dehat,KanpurDehat,IND.34.42_1,IND,1
+GADM2_601,Uttar Pradesh,Kanpur Nagar,KanpurNagar,IND.34.43_1,IND,1
+GADM2_605,Uttar Pradesh,Lakhimpur Kheri,LakhimpurKheri,IND.34.47_1,IND,1
+GADM2_619,Uttar Pradesh,Rae Bareli,RaeBareli,IND.34.61_1,IND,1
+GADM2_623,Uttar Pradesh,Sant Kabir Nagar,SantKabirNagar,IND.34.65_1,IND,1
+GADM2_624,Uttar Pradesh,Sant Ravi Das Nagar,SantRaviDasNagar,IND.34.66_1,IND,1
+GADM2_628,Uttar Pradesh,Siddharth Nagar,SiddharthNagar,IND.34.70_1,IND,1
+GADM2_636,Uttarakhand,Chamoli,Chamoli,IND.35.3_1; Z05.35.3_1,IND; Z05,2
+GADM2_642,Uttarakhand,Pithoragarh,Pithoragarh,IND.35.9_1; Z05.35.9_1,IND; Z05,2
+GADM2_644,Uttarakhand,Tehri Garhwal,TehriGarhwal,IND.35.11_1,IND,1
+GADM2_645,Uttarakhand,Udham Singh Nagar,UdhamSinghNagar,IND.35.12_1,IND,1
+GADM2_646,Uttarakhand,Uttarkashi,Uttarkashi,IND.35.13_1; Z09.35.13_1,IND; Z09,2
+GADM2_651,West Bengal,Dakshin Dinajpur,DakshinDinajpur,IND.36.5_1,IND,1
+GADM2_656,West Bengal,Koch Bihar,KochBihar,IND.36.10_1,IND,1
+GADM2_662,West Bengal,Pashchim Medinipur,PashchimMedinipur,IND.36.16_1,IND,1
+GADM2_663,West Bengal,Purba Medinipur,PurbaMedinipur,IND.36.17_1,IND,1
+GADM2_666,West Bengal,Uttar Dinajpur,UttarDinajpur,IND.36.20_1,IND,1

@@ -1,0 +1,190 @@
+{
+  "processing_phase": "Phase 4 - Spatial Econometrics (OLS vs SAR) & SDG 6 Exposure Risk Scoring",
+  "processing_date_utc": "2026-12-01T05:44:14.513988+00:00",
+  "ols_model_2024_wqi": {
+    "n": 361,
+    "k": 4,
+    "r2": 0.1857,
+    "sigma2": 649.9625,
+    "log_likelihood": -1681.32,
+    "aic": 3370.64,
+    "coefficients": {
+      "intercept": {
+        "estimate": 29.2872,
+        "std_err": 14.7393,
+        "t_stat": 1.987,
+        "p_value": 0.047684
+      },
+      "urbanization_pct": {
+        "estimate": 0.3048,
+        "std_err": 0.0838,
+        "t_stat": 3.638,
+        "p_value": 0.000315
+      },
+      "log10_pop_density": {
+        "estimate": 20.7225,
+        "std_err": 3.5667,
+        "t_stat": 5.81,
+        "p_value": 0.0
+      },
+      "effective_literacy_pct": {
+        "estimate": -0.2451,
+        "std_err": 0.1537,
+        "t_stat": -1.595,
+        "p_value": 0.111629
+      }
+    }
+  },
+  "spatial_lag_sar_model_2024_wqi": {
+    "n": 361,
+    "rho_spatial_lag": 0.4296,
+    "lr_test_stat_vs_ols": 68.147,
+    "lr_test_p_value": 0.0,
+    "sigma2": 507.315,
+    "log_likelihood": -1647.25,
+    "aic": 3304.49,
+    "spillover_multipliers": {
+      "direct_multiplier": 1.0648,
+      "indirect_spillover_multiplier": 0.6884,
+      "total_multiplier": 1.7532
+    },
+    "coefficients": {
+      "intercept": {
+        "estimate": 8.5194,
+        "std_err": 13.0218,
+        "z_stat": 0.654,
+        "p_value": 0.512957
+      },
+      "urbanization_pct": {
+        "estimate": 0.2249,
+        "std_err": 0.074,
+        "z_stat": 3.038,
+        "p_value": 0.002378
+      },
+      "log10_pop_density": {
+        "estimate": 13.8917,
+        "std_err": 3.1511,
+        "z_stat": 4.408,
+        "p_value": 1e-05
+      },
+      "effective_literacy_pct": {
+        "estimate": -0.1267,
+        "std_err": 0.1358,
+        "z_stat": -0.933,
+        "p_value": 0.350849
+      }
+    }
+  },
+  "trajectory_regime_counts": {
+    "UNMONITORED_2024": 266,
+    "STABLE_MODERATE_STRESS": 149,
+    "NEWLY_MONITORED_POST_2019": 70,
+    "CHRONICALLY_CRITICAL": 50,
+    "RECOVERING_IMPROVING": 46,
+    "RAPIDLY_DETERIORATING": 30,
+    "CONSISTENTLY_COMPLIANT": 21
+  },
+  "bottleneck_pollutant_counts_2024": {
+    "UNMONITORED": 266,
+    "MEETS_CLASS_B_BATHING": 230,
+    "BOD": 57,
+    "FECAL_COLIFORM": 31,
+    "FECAL_COLIFORM + BOD": 15,
+    "FECAL_COLIFORM + BOD + LOW_DO": 14,
+    "BOD + LOW_DO": 14,
+    "FECAL_COLIFORM + LOW_DO": 3,
+    "LOW_DO": 2
+  },
+  "top_10_population_weighted_exposure_2024": [
+    {
+      "Census_State_Name": "MAHARASHTRA",
+      "Census_District_Name": "Pune",
+      "census2011_total_pop": 9429408,
+      "wqi_2024": 129.11,
+      "pop_weighted_exposure_2024": 1217.43,
+      "trajectory_regime": "CHRONICALLY_CRITICAL",
+      "primary_bottleneck_2024": "BOD + LOW_DO"
+    },
+    {
+      "Census_State_Name": "WEST BENGAL",
+      "Census_District_Name": "North Twenty Four Parganas",
+      "census2011_total_pop": 10009781,
+      "wqi_2024": 121.25,
+      "pop_weighted_exposure_2024": 1213.69,
+      "trajectory_regime": "CHRONICALLY_CRITICAL",
+      "primary_bottleneck_2024": "FECAL_COLIFORM + BOD + LOW_DO"
+    },
+    {
+      "Census_State_Name": "RAJASTHAN",
+      "Census_District_Name": "Jaipur",
+      "census2011_total_pop": 6626178,
+      "wqi_2024": 155.58,
+      "pop_weighted_exposure_2024": 1030.9,
+      "trajectory_regime": "CHRONICALLY_CRITICAL",
+      "primary_bottleneck_2024": "BOD + LOW_DO"
+    },
+    {
+      "Census_State_Name": "KARNATAKA",
+      "Census_District_Name": "Bangalore",
+      "census2011_total_pop": 9621551,
+      "wqi_2024": 94.57,
+      "pop_weighted_exposure_2024": 909.91,
+      "trajectory_regime": "NEWLY_MONITORED_POST_2019",
+      "primary_bottleneck_2024": "BOD"
+    },
+    {
+      "Census_State_Name": "GUJARAT",
+      "Census_District_Name": "Ahmadabad",
+      "census2011_total_pop": 7214225,
+      "wqi_2024": 111.4,
+      "pop_weighted_exposure_2024": 803.66,
+      "trajectory_regime": "STABLE_MODERATE_STRESS",
+      "primary_bottleneck_2024": "BOD + LOW_DO"
+    },
+    {
+      "Census_State_Name": "MAHARASHTRA",
+      "Census_District_Name": "Thane",
+      "census2011_total_pop": 11060148,
+      "wqi_2024": 68.76,
+      "pop_weighted_exposure_2024": 760.5,
+      "trajectory_regime": "RECOVERING_IMPROVING",
+      "primary_bottleneck_2024": "BOD"
+    },
+    {
+      "Census_State_Name": "ANDHRA PRADESH",
+      "Census_District_Name": "Rangareddy",
+      "census2011_total_pop": 5296741,
+      "wqi_2024": 143.46,
+      "pop_weighted_exposure_2024": 759.87,
+      "trajectory_regime": "RECOVERING_IMPROVING",
+      "primary_bottleneck_2024": "BOD + LOW_DO"
+    },
+    {
+      "Census_State_Name": "UTTAR PRADESH",
+      "Census_District_Name": "Bulandshahr",
+      "census2011_total_pop": 3499171,
+      "wqi_2024": 204.01,
+      "pop_weighted_exposure_2024": 713.87,
+      "trajectory_regime": "NEWLY_MONITORED_POST_2019",
+      "primary_bottleneck_2024": "FECAL_COLIFORM + BOD + LOW_DO"
+    },
+    {
+      "Census_State_Name": "TAMIL NADU",
+      "Census_District_Name": "Chennai",
+      "census2011_total_pop": 4646732,
+      "wqi_2024": 151.3,
+      "pop_weighted_exposure_2024": 703.05,
+      "trajectory_regime": "NEWLY_MONITORED_POST_2019",
+      "primary_bottleneck_2024": "BOD + LOW_DO"
+    },
+    {
+      "Census_State_Name": "UTTAR PRADESH",
+      "Census_District_Name": "Meerut",
+      "census2011_total_pop": 3443689,
+      "wqi_2024": 201.27,
+      "pop_weighted_exposure_2024": 693.11,
+      "trajectory_regime": "CHRONICALLY_CRITICAL",
+      "primary_bottleneck_2024": "FECAL_COLIFORM + BOD + LOW_DO"
+    }
+  ]
+}

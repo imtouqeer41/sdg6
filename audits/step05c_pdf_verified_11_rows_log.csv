@@ -1,0 +1,12 @@
+dataset,nwmp_record_id,station_code,state_name_raw,pdf_source,fix_note
+nwmp_medium_2019,NWMP_2019_MED_2878_0387,2878,MANIPUR,Water_Quality_data_of_River_2019 Med_Min.pdf (Page 14),"Restored unmonitored Nitrate ('-','-') and Fecal Streptococci ('-','-') bounds per PDF p.14"
+nwmp_medium_2019,NWMP_2019_MED_2870_0387,2870,MANIPUR,Water_Quality_data_of_River_2019 Med_Min.pdf (Page 15),"Restored unmonitored Nitrate ('-','-') and Fecal Streptococci ('-','-') bounds per PDF p.15"
+nwmp_major_2019,NWMP_2019_MAJ_1236_1088,1236,MADHYA PRADESH,"WQuality_River-Data-2019.pdf (Page 40, Table 8.1)",Restored trailing Fecal Streptococci max '-' per PDF p.40
+nwmp_major_2019,NWMP_2019_MAJ_2100_1088,2100,MADHYA PRADESH,"WQuality_River-Data-2019.pdf (Page 40, Table 8.1)",Restored trailing Fecal Streptococci max '-' per PDF p.40
+nwmp_major_2019,NWMP_2019_MAJ_2114_1088,2114,MADHYA PRADESH,"WQuality_River-Data-2019.pdf (Page 40, Table 8.1)",Restored trailing Fecal Streptococci max '-' per PDF p.40
+nwmp_major_2019,NWMP_2019_MAJ_3305_1088,3305,MADHYA PRADESH,"WQuality_River-Data-2019.pdf (Page 40, Table 8.1)",Restored trailing Fecal Streptococci max '-' per PDF p.40
+nwmp_major_2022,NWMP_2022_MAJ_1409_1601,1409,GUJARAT,"WQuality_River-Data-2022.pdf (Page 92, Table 7)",Restored missing Temp_min '-' before Temp_max=30 per PDF p.92
+nwmp_major_2022,NWMP_2022_MAJ_2_1601,2,GUJARAT,"WQuality_River-Data-2022.pdf (Page 92, Table 7)",Restored missing Temp_min '-' before Temp_max=31 per PDF p.92
+nwmp_major_2022,NWMP_2022_MAJ_2419_1601,2419,ODISHA,"WQuality_River-Data-2022.pdf (Page 118, Table 11.1)","Restored trailing Fecal Streptococci ('-','-') per PDF p.118"
+nwmp_major_2022,NWMP_2022_MAJ_3925_1601,3925,ODISHA,"WQuality_River-Data-2022.pdf (Page 120, Table 11.1)","Restored DO_max=8.8, pH_min=7.1, and trailing FS_max='-' per PDF p.120"
+nwmp_major_2022,NWMP_2022_MAJ_1184_1601,1184,KARNATAKA,WQuality_River-Data-2022.pdf (Page 140),Restored Conductivity_min=724 before Conductivity_max=2147 per PDF p.140

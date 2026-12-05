@@ -1,0 +1,28 @@
+{
+  "output_names": [
+    "gadm41_ind2_districts_clean.gpkg",
+    "gadm41_ind2_districts_clean.csv",
+    "gadm41_ind3_subdistricts_lookup.csv"
+  ],
+  "processing_phase": "Phase 1 - Step 2 (GADM v4.1 Level 2 & Level 3 Cleaning)",
+  "source_datasets": [
+    "D:\\6sdg6\\data\\raw\\gadm\\gadm41_IND_2.json",
+    "D:\\6sdg6\\data\\raw\\gadm\\gadm41_IND_3.json"
+  ],
+  "source_authority": "Global Administrative Areas (GADM) v4.1",
+  "processing_date_utc": "2026-11-22T04:37:44.877362+00:00",
+  "crs_geographic": "EPSG:4326",
+  "crs_projected_centroids": "EPSG:7755",
+  "gadm_l2_raw_features": 676,
+  "gadm_l2_cleaned_districts": 666,
+  "gadm_l2_merged_border_districts": 9,
+  "gadm_l2_invalid_geometries_repaired": 0,
+  "gadm_l3_raw_features": 2347,
+  "gadm_l3_na_placeholders_removed": 147,
+  "gadm_l3_cleaned_unique_subdistricts": 2190,
+  "completion_status": "PASSED",
+  "data_quality_warnings": [
+    "GADM v4.1 geometries are linked to Census 2011 district keys via crosswalk (Step 4) and must not be described as official Census polygons.",
+    "GADM v4.1 already separates Telangana from Andhra Pradesh, whereas Ladakh remains inside Jammu and Kashmir."
+  ]
+}

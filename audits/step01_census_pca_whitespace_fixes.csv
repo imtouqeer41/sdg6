@@ -1,0 +1,184 @@
+State_Code,District_Code,TRU,District_Name_Raw,District_Name
+03,036,Total,Kapurthala ,Kapurthala
+03,036,Rural,Kapurthala ,Kapurthala
+03,036,Urban,Kapurthala ,Kapurthala
+03,039,Total,Shahid Bhagat Singh Nagar ,Shahid Bhagat Singh Nagar
+03,039,Rural,Shahid Bhagat Singh Nagar ,Shahid Bhagat Singh Nagar
+03,039,Urban,Shahid Bhagat Singh Nagar ,Shahid Bhagat Singh Nagar
+03,049,Total,Amritsar ,Amritsar
+03,049,Rural,Amritsar ,Amritsar
+03,049,Urban,Amritsar ,Amritsar
+05,064,Total,"Almora
+",Almora
+05,064,Rural,"Almora
+",Almora
+05,064,Urban,"Almora
+",Almora
+06,087,Total,Mewat ,Mewat
+06,087,Rural,Mewat ,Mewat
+06,087,Urban,Mewat ,Mewat
+06,089,Total,Palwal ,Palwal
+06,089,Rural,Palwal ,Palwal
+06,089,Urban,Palwal ,Palwal
+08,099,Total,Ganganagar ,Ganganagar
+08,099,Rural,Ganganagar ,Ganganagar
+08,099,Urban,Ganganagar ,Ganganagar
+09,142,Total,Bulandshahr ,Bulandshahr
+09,142,Rural,Bulandshahr ,Bulandshahr
+09,142,Urban,Bulandshahr ,Bulandshahr
+09,165,Total,Jalaun ,Jalaun
+09,165,Rural,Jalaun ,Jalaun
+09,165,Urban,Jalaun ,Jalaun
+09,175,Total,Allahabad ,Allahabad
+09,175,Rural,Allahabad ,Allahabad
+09,175,Urban,Allahabad ,Allahabad
+10,239,Total,Jehanabad ,Jehanabad
+10,239,Rural,Jehanabad ,Jehanabad
+10,239,Urban,Jehanabad ,Jehanabad
+11,241,Total,North  District,North District
+11,241,Rural,North  District,North District
+11,241,Urban,North  District,North District
+13,265,Total,Dimapur ,Dimapur
+13,265,Rural,Dimapur ,Dimapur
+13,265,Urban,Dimapur ,Dimapur
+14,273,Total,Tamenglong ,Tamenglong
+14,273,Rural,Tamenglong ,Tamenglong
+14,273,Urban,Tamenglong ,Tamenglong
+16,289,Total,West Tripura ,West Tripura
+16,289,Rural,West Tripura ,West Tripura
+16,289,Urban,West Tripura ,West Tripura
+16,290,Total,South Tripura ,South Tripura
+16,290,Rural,South Tripura ,South Tripura
+16,290,Urban,South Tripura ,South Tripura
+19,327,Total,Darjiling ,Darjiling
+19,327,Rural,Darjiling ,Darjiling
+19,327,Urban,Darjiling ,Darjiling
+19,328,Total,Jalpaiguri ,Jalpaiguri
+19,328,Rural,Jalpaiguri ,Jalpaiguri
+19,328,Urban,Jalpaiguri ,Jalpaiguri
+19,329,Total,Koch Bihar ,Koch Bihar
+19,329,Rural,Koch Bihar ,Koch Bihar
+19,329,Urban,Koch Bihar ,Koch Bihar
+19,332,Total,Maldah ,Maldah
+19,332,Rural,Maldah ,Maldah
+19,332,Urban,Maldah ,Maldah
+19,333,Total,Murshidabad ,Murshidabad
+19,333,Rural,Murshidabad ,Murshidabad
+19,333,Urban,Murshidabad ,Murshidabad
+19,335,Total,Barddhaman ,Barddhaman
+19,335,Rural,Barddhaman ,Barddhaman
+19,335,Urban,Barddhaman ,Barddhaman
+19,336,Total,Nadia ,Nadia
+19,336,Rural,Nadia ,Nadia
+19,336,Urban,Nadia ,Nadia
+19,338,Total,Hugli ,Hugli
+19,338,Rural,Hugli ,Hugli
+19,338,Urban,Hugli ,Hugli
+19,339,Total,Bankura ,Bankura
+19,339,Rural,Bankura ,Bankura
+19,339,Urban,Bankura ,Bankura
+19,341,Total,Haora ,Haora
+19,341,Rural,Haora ,Haora
+19,341,Urban,Haora ,Haora
+20,346,Total,Garhwa ,Garhwa
+20,346,Rural,Garhwa ,Garhwa
+20,346,Urban,Garhwa ,Garhwa
+21,379,Total,Kendrapara ,Kendrapara
+21,379,Rural,Kendrapara ,Kendrapara
+21,379,Urban,Kendrapara ,Kendrapara
+21,380,Total,Jagatsinghapur ,Jagatsinghapur
+21,380,Rural,Jagatsinghapur ,Jagatsinghapur
+21,380,Urban,Jagatsinghapur ,Jagatsinghapur
+21,382,Total,Jajapur  ,Jajapur
+21,382,Rural,Jajapur  ,Jajapur
+21,382,Urban,Jajapur  ,Jajapur
+21,384,Total,Anugul  ,Anugul
+21,384,Rural,Anugul  ,Anugul
+21,384,Urban,Anugul  ,Anugul
+21,385,Total,Nayagarh  ,Nayagarh
+21,385,Rural,Nayagarh  ,Nayagarh
+21,385,Urban,Nayagarh  ,Nayagarh
+21,386,Total,Khordha ,Khordha
+21,386,Rural,Khordha ,Khordha
+21,386,Urban,Khordha ,Khordha
+21,396,Total,Rayagada  ,Rayagada
+21,396,Rural,Rayagada  ,Rayagada
+21,396,Urban,Rayagada  ,Rayagada
+21,397,Total,Nabarangapur ,Nabarangapur
+21,397,Rural,Nabarangapur ,Nabarangapur
+21,397,Urban,Nabarangapur ,Nabarangapur
+21,399,Total,Malkangiri  ,Malkangiri
+21,399,Rural,Malkangiri  ,Malkangiri
+21,399,Urban,Malkangiri  ,Malkangiri
+22,402,Total,Jashpur ,Jashpur
+22,402,Rural,Jashpur ,Jashpur
+22,402,Urban,Jashpur ,Jashpur
+22,404,Total,Korba ,Korba
+22,404,Rural,Korba ,Korba
+22,404,Urban,Korba ,Korba
+22,412,Total,Dhamtari ,Dhamtari
+22,412,Rural,Dhamtari ,Dhamtari
+22,412,Urban,Dhamtari ,Dhamtari
+23,418,Total,Sheopur ,Sheopur
+23,418,Rural,Sheopur ,Sheopur
+23,418,Urban,Sheopur ,Sheopur
+23,432,Total,Neemuch ,Neemuch
+23,432,Rural,Neemuch ,Neemuch
+23,432,Urban,Neemuch ,Neemuch
+23,441,Total,Barwani ,Barwani
+23,441,Rural,Barwani ,Barwani
+23,441,Urban,Barwani ,Barwani
+23,448,Total,Harda ,Harda
+23,448,Rural,Harda ,Harda
+23,448,Urban,Harda ,Harda
+23,450,Total,Katni ,Katni
+23,450,Rural,Katni ,Katni
+23,450,Urban,Katni ,Katni
+23,453,Total,Dindori ,Dindori
+23,453,Rural,Dindori ,Dindori
+23,453,Urban,Dindori ,Dindori
+24,470,Total,Patan  ,Patan
+24,470,Rural,Patan  ,Patan
+24,470,Urban,Patan  ,Patan
+24,478,Total,Porbandar ,Porbandar
+24,478,Rural,Porbandar ,Porbandar
+24,478,Urban,Porbandar ,Porbandar
+24,482,Total,Anand  ,Anand
+24,482,Rural,Anand  ,Anand
+24,482,Urban,Anand  ,Anand
+24,485,Total,Dohad  ,Dohad
+24,485,Rural,Dohad  ,Dohad
+24,485,Urban,Dohad  ,Dohad
+24,490,Total,Navsari  ,Navsari
+24,490,Rural,Navsari  ,Navsari
+24,490,Urban,Navsari  ,Navsari
+29,556,Total,Bagalkot ,Bagalkot
+29,556,Rural,Bagalkot ,Bagalkot
+29,556,Urban,Bagalkot ,Bagalkot
+32,596,Total,Idukki ,Idukki
+32,596,Rural,Idukki ,Idukki
+32,596,Urban,Idukki ,Idukki
+33,609,Total,Namakkal   ,Namakkal
+33,609,Rural,Namakkal   ,Namakkal
+33,609,Urban,Namakkal   ,Namakkal
+33,613,Total,Karur ,Karur
+33,613,Rural,Karur ,Karur
+33,613,Urban,Karur ,Karur
+33,615,Total,Perambalur  ,Perambalur
+33,615,Rural,Perambalur  ,Perambalur
+33,615,Urban,Perambalur  ,Perambalur
+33,616,Total,Ariyalur  ,Ariyalur
+33,616,Rural,Ariyalur  ,Ariyalur
+33,616,Urban,Ariyalur  ,Ariyalur
+33,618,Total,Nagapattinam  ,Nagapattinam
+33,618,Rural,Nagapattinam  ,Nagapattinam
+33,618,Urban,Nagapattinam  ,Nagapattinam
+33,624,Total,Theni  ,Theni
+33,624,Rural,Theni  ,Theni
+33,624,Urban,Theni  ,Theni
+33,628,Total,Tirunelveli ,Tirunelveli
+33,628,Rural,Tirunelveli ,Tirunelveli
+33,628,Urban,Tirunelveli ,Tirunelveli
+35,639,Total,North  & Middle Andaman,North & Middle Andaman
+35,639,Rural,North  & Middle Andaman,North & Middle Andaman
+35,639,Urban,North  & Middle Andaman,North & Middle Andaman

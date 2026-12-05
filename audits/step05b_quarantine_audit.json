@@ -1,0 +1,10 @@
+{
+  "processing_phase": "Phase 1 - Step 5b (Deterministic Typo Recovery & Shifted-Cell Audit)",
+  "processing_date_utc": "2026-11-23T11:37:23.180617+00:00",
+  "total_quarantined_rows": 44,
+  "group_a_exact_col_typo_repaired_and_merged": 33,
+  "group_b_shifted_cells_retained_for_pdf_review": 11,
+  "repaired_log_csv": "D:\\6sdg6\\audits\\step05b_typo_repaired_rows_log.csv",
+  "manual_pdf_checklist_csv": "D:\\6sdg6\\audits\\step05b_shifted_cells_manual_pdf_checklist.csv",
+  "completion_status": "PASSED_VERIFIED_ON_DISK"
+}

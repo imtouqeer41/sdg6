@@ -1,0 +1,54 @@
+{
+  "output_name": "nwmp_medium_2022_clean.csv",
+  "processing_phase": "Phase 1 - Step 5a-2 (Single File: nwmp_medium_2022.xlsx)",
+  "source_file": "D:\\6sdg6\\data\\raw\\nwmp_excel\\nwmp_medium_2022.xlsx",
+  "processing_date_utc": "2026-11-22T06:50:18.865531+00:00",
+  "raw_sheet_rows_total": 377,
+  "empty_rows_count": 1,
+  "skipped_non_data_rows": [
+    {
+      "sheet_name": "Table 1",
+      "excel_row_num": 1,
+      "preview": "Water Quality of Medium & Minor Rivers under NWMP-2022"
+    },
+    {
+      "sheet_name": "Table 1",
+      "excel_row_num": 3,
+      "preview": "STN Code | Monitoring Location | State | Temperature (\u00b0C)"
+    },
+    {
+      "sheet_name": "Table 1",
+      "excel_row_num": 4,
+      "preview": "Min | Max | Min | Max"
+    },
+    {
+      "sheet_name": "Table 2",
+      "excel_row_num": 1,
+      "preview": "STN Code | Monitoring Location | State | Temperature (\u00b0C)"
+    },
+    {
+      "sheet_name": "Table 2",
+      "excel_row_num": 2,
+      "preview": "Min | Max | Min | Max"
+    },
+    {
+      "sheet_name": "Table 2",
+      "excel_row_num": 364,
+      "preview": "Note: -ABOVE DATA IS AS PER THE INFORMATION PROVIDED BY THE SPCBS/PCCS THROUGH EWQDES PORTAL."
+    },
+    {
+      "sheet_name": "Table 2",
+      "excel_row_num": 365,
+      "preview": "FURTHER CLARIFICATIONS, IF ANY MAY PLEASE BE OBTAINED FROM RESPECTIVE SPCB/PCC. \uf0b7 (-) DATA NOT AVAILABLE. \uf0b7 DATA DOWNLOAD FROM EWQDES PORTAL ON 06, JULY 2023."
+    }
+  ],
+  "clean_station_rows": 369,
+  "unique_station_codes": 369,
+  "quarantined_anomaly_rows": 0,
+  "saved_locations": {
+    "primary_csv": "D:\\6sdg6\\data\\interim\\nwmp_medium_2022_clean.csv",
+    "backup_csv": "D:\\6sdg6\\cleaned_datasets\\nwmp_medium_2022_clean.csv",
+    "quarantine_csv": "D:\\6sdg6\\audits\\step05a2_nwmp_medium_2022_quarantine.csv"
+  },
+  "completion_status": "PASSED_VERIFIED_ON_DISK"
+}

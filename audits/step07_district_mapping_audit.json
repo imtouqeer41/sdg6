@@ -1,0 +1,22 @@
+{
+  "processing_phase": "Phase 1 - Step 7B (Enriched Station-to-District Assignment)",
+  "processing_date_utc": "2026-11-23T15:24:17.670621+00:00",
+  "newly_resolved_in_step07b": 233,
+  "total_physical_stations": 2101,
+  "resolved_physical_stations": 1551,
+  "unresolved_physical_stations": 550,
+  "overall_resolution_rate_pct": 73.82,
+  "active_2024_stations_total": 1977,
+  "active_2024_stations_resolved": 1463,
+  "active_2024_resolution_rate_pct": 74.0,
+  "match_tier_breakdown": {
+    "TIER2_DISTRICT_NAME": 717,
+    "UNMATCHED_TEXT": 548,
+    "TIER3_SUBDIST_TOWN_GAZETTEER": 318,
+    "TIER1_CITY_HUB_BRIDGE": 268,
+    "TIER1B_CURATED_VARIANT_DAM": 233,
+    "TIER2_EXPLICIT_DIST_TAG": 15,
+    "CONFLICT_MULTI_STATE": 2
+  },
+  "distinct_districts_with_resolved_stations": 405
+}

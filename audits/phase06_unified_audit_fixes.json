@@ -1,0 +1,16 @@
+{
+  "processing_phase": "Phase 6 - Unified Audit Remediation",
+  "processing_date_utc": "2026-12-01T07:51:43.392138+00:00",
+  "total_canonical_census_districts": 640,
+  "delhi_districts_recovered": 0,
+  "additional_stations_resolved": 0,
+  "total_stations_resolved": 1556,
+  "balanced_panel_2019_2024_districts": 299,
+  "balanced_panel_mean_wqi_2019": 76.19,
+  "balanced_panel_mean_wqi_2024": 75.32,
+  "balanced_panel_paired_t_p": 0.377383,
+  "balanced_panel_wilcoxon_p": 0.67567,
+  "updated_sar_rho": 0.4459,
+  "updated_sar_total_multiplier": 1.8047,
+  "interactive_map_populated_2024_stations": 1402
+}
