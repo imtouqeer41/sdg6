@@ -1,0 +1,155 @@
+{
+  "processing_phase": "Phase 6 - Publication Tables & Spatial Robustness Checks",
+  "processing_date_utc": "2026-12-08T10:00:08.562962+00:00",
+  "locked_baseline_assertions": {
+    "total_canonical_districts": 640,
+    "total_resolved_stations": 1556,
+    "interactive_map_populated_2024_stations": 1402,
+    "balanced_panel_districts": 299,
+    "balanced_panel_mean_wqi_2019": 76.19,
+    "balanced_panel_mean_wqi_2024": 75.32,
+    "balanced_panel_paired_t": -0.884,
+    "balanced_panel_paired_t_p": 0.3774,
+    "balanced_panel_wilcoxon_p": 0.6757,
+    "queen_sar_n": 364,
+    "queen_sar_rho": 0.4459,
+    "queen_sar_total_multiplier": 1.8047,
+    "queen_morans_i_2024": 0.4467,
+    "queen_morans_p_2024": 0.001,
+    "zero_nan_across_all_tables": true,
+    "protected_files_unmodified": true
+  },
+  "robustness_models": {
+    "queen_contiguity": {
+      "n_districts": 364,
+      "rho": 0.4459,
+      "total_spillover_multiplier": 1.8047,
+      "direct_multiplier": 1.0703,
+      "indirect_spillover_multiplier": 0.7344,
+      "beta_intercept": -0.8126,
+      "beta_log1p_pop_density": 5.9209,
+      "beta_urbanization_pct": 0.1973,
+      "log_likelihood": -1649.32,
+      "aic": 3306.63,
+      "lr_test_vs_ols": 72.731,
+      "lr_p_value": 0.0,
+      "morans_i": 0.4467,
+      "morans_p_value": 0.001
+    },
+    "knn_4": {
+      "n_districts": 364,
+      "rho": 0.5109,
+      "total_spillover_multiplier": 2.0445,
+      "direct_multiplier": 1.0763,
+      "indirect_spillover_multiplier": 0.9682,
+      "beta_intercept": -5.2871,
+      "beta_log1p_pop_density": 5.8388,
+      "beta_urbanization_pct": 0.2082,
+      "log_likelihood": -1643.3,
+      "aic": 3294.59,
+      "lr_test_vs_ols": 84.77,
+      "lr_p_value": 0.0,
+      "morans_i": 0.4254,
+      "morans_p_value": 0.001
+    },
+    "knn_6": {
+      "n_districts": 364,
+      "rho": 0.5959,
+      "total_spillover_multiplier": 2.4746,
+      "direct_multiplier": 1.0825,
+      "indirect_spillover_multiplier": 1.3922,
+      "beta_intercept": -11.3788,
+      "beta_log1p_pop_density": 5.7931,
+      "beta_urbanization_pct": 0.2174,
+      "log_likelihood": -1640.47,
+      "aic": 3288.95,
+      "lr_test_vs_ols": 90.415,
+      "lr_p_value": 0.0,
+      "morans_i": 0.3737,
+      "morans_p_value": 0.001
+    }
+  },
+  "exported_tables": {
+    "table01": {
+      "rows": 17,
+      "columns": [
+        "section",
+        "metric",
+        "n_districts",
+        "value",
+        "detail"
+      ],
+      "csv_path": "outputs/tables/table01_national_wqi_temporal_summary.csv",
+      "md_path": "outputs/tables/table01_national_wqi_temporal_summary.md",
+      "csv_sha256": "2f236eab3141851665f8010a11dc42402a650d32297d0e7f62204a20c3f3bd19"
+    },
+    "table02": {
+      "rows": 3,
+      "columns": [
+        "specification",
+        "n_districts",
+        "rho",
+        "total_spillover_multiplier",
+        "direct_multiplier",
+        "indirect_spillover_multiplier",
+        "beta_intercept",
+        "beta_log1p_pop_density",
+        "beta_urbanization_pct",
+        "log_likelihood",
+        "aic",
+        "lr_test_vs_ols",
+        "lr_p_value",
+        "morans_i",
+        "morans_p_value"
+      ],
+      "csv_path": "outputs/tables/table02_spatial_econometrics_and_robustness.csv",
+      "md_path": "outputs/tables/table02_spatial_econometrics_and_robustness.md",
+      "csv_sha256": "f21f29db4f71a69f673237ddec91a2e10b5f5339c56a35c0758288ead8d6924b"
+    },
+    "table03": {
+      "rows": 31,
+      "columns": [
+        "State_Code",
+        "Census_State_Name",
+        "monitored_districts_2024",
+        "active_stations_2024",
+        "mean_wqi_2024",
+        "cpcb_bathing_compliance_pct",
+        "lisa_high_high_count",
+        "total_pop_weighted_exposure_2024"
+      ],
+      "csv_path": "outputs/tables/table03_state_compliance_and_exposure_2024.csv",
+      "md_path": "outputs/tables/table03_state_compliance_and_exposure_2024.md",
+      "csv_sha256": "5780ba38c39c6e69b31f9c4b986eae05b373ceaf57b8ee94791d1f173871586d"
+    },
+    "table04": {
+      "rows": 25,
+      "columns": [
+        "priority_rank",
+        "State_Code",
+        "District_Code",
+        "Census_State_Name",
+        "Census_District_Name",
+        "wqi_2024",
+        "spatial_lag_wqi",
+        "pop_weighted_exposure_2024",
+        "trajectory_regime",
+        "primary_bottleneck_2024"
+      ],
+      "csv_path": "outputs/tables/table04_top25_priority_districts_2024.csv",
+      "md_path": "outputs/tables/table04_top25_priority_districts_2024.md",
+      "csv_sha256": "01852f918d44500d61cd84eb53241bed5fe416e172e4d7180de99f2a85739556"
+    }
+  },
+  "protected_file_sha256": {
+    "D:\\6sdg6\\data\\processed\\india_districts_sdg6_spatial.gpkg": "634f5ea79d3de5ad81603e91bc8a50b4b2861b427835aaddc23923dee1d784d3",
+    "D:\\6sdg6\\data\\processed\\district_sdg6_panel_2019_2024.csv": "d4c27bbac6a3a28c19b2739bd8ccf75b3f9df72be8b2571417c0037284b34340",
+    "D:\\6sdg6\\data\\processed\\district_sdg6_risk_and_trajectories.csv": "d4c27bbac6a3a28c19b2739bd8ccf75b3f9df72be8b2571417c0037284b34340",
+    "D:\\6sdg6\\data\\processed\\india_districts_sdg6_spatial_summary.csv": "d4c27bbac6a3a28c19b2739bd8ccf75b3f9df72be8b2571417c0037284b34340",
+    "D:\\6sdg6\\outputs\\maps\\map01_india_district_wqi_2024.png": "ef6ab4bbecdd0772d735114aec6e59821c9fcdb4794456f9cd2a598f3477c054",
+    "D:\\6sdg6\\outputs\\maps\\map02_india_wqi_comparison_2019_vs_2024.png": "dcac848069d4e4b84773eb1f41b13d3bd63d2ade63431098e782123061ace3d2",
+    "D:\\6sdg6\\outputs\\maps\\map03_india_bathing_compliance_2024.png": "37d58dbb1acba1f20968621be84f6b6550d3155835adeeec9b075e6d9772fbd1",
+    "D:\\6sdg6\\outputs\\maps\\map04_india_lisa_hotspots_2024.png": "b66eb249af3d50b949f333eb71721d7925a76759fda6af89a365942190872a79",
+    "D:\\6sdg6\\outputs\\maps\\india_sdg6_interactive_explorer.html": "92c62c970df6d690c9f4bd76dd7383df2a843eee9550f6756e3afc536be28340"
+  }
+}
