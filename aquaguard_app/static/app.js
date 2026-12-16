@@ -23,6 +23,10 @@ let plannerTileLayer = null;
 let plannerExistingLayer = null;
 let plannerNewLayer = null;
 
+let citizenVerifyMap = null;
+let citizenVerifyTileLayer = null;
+let citizenVerifyPin = null;
+
 let paretoChart = null;
 
 const ESRI_DARK = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}";
@@ -76,6 +80,12 @@ function syncMapBasemaps() {
     plannerTileLayer = createBasemapLayer(isDark).addTo(plannerMap);
     plannerTileLayer.bringToBack();
     if (isDark && plannerMap.getZoom() > 9) plannerMap.setZoom(9);
+  }
+  if (citizenVerifyMap) {
+    if (citizenVerifyTileLayer) citizenVerifyTileLayer.remove();
+    citizenVerifyTileLayer = createBasemapLayer(isDark).addTo(citizenVerifyMap);
+    citizenVerifyTileLayer.bringToBack();
+    if (isDark && citizenVerifyMap.getZoom() > 9) citizenVerifyMap.setZoom(9);
   }
 }
 
@@ -461,6 +471,8 @@ function switchView(viewId) {
     } else if (viewId === "view-optimizer" && plannerMap) {
       plannerMap.invalidateSize();
       if (indiaBounds) plannerMap.fitBounds(indiaBounds, { padding: [20, 20], maxZoom: 5 });
+    } else if (viewId === "view-citizen-verify" && citizenVerifyMap) {
+      citizenVerifyMap.invalidateSize();
     }
   }, 80);
 }
@@ -472,6 +484,20 @@ function selectDistrictOnMap(sc, dc) {
 }
 
 async function init() {
+  // Force Dark Mode & Collapsed Left Drawer on every initial page load
+  try {
+    localStorage.removeItem("aquaguard_theme");
+    localStorage.removeItem("theme");
+    localStorage.removeItem("themeMode");
+  } catch (e) {}
+  isDark = true;
+  document.body.classList.remove("theme-light");
+  document.body.classList.add("theme-dark");
+  const initThemeBtn = document.getElementById("themeToggle");
+  if (initThemeBtn) initThemeBtn.textContent = "Light";
+  const initDrawer = document.getElementById("navDrawer");
+  if (initDrawer) initDrawer.classList.add("collapsed");
+
   const [gj, dists, sts, scheds, sar, aud] = await Promise.all([
     fetch("/data/india_districts.geojson").then(r => r.json()),
     fetch("/data/districts_master.json").then(r => r.json()),
@@ -539,6 +565,7 @@ async function init() {
     setTimeout(() => {
       if (hotspotsMap) hotspotsMap.invalidateSize();
       if (plannerMap) plannerMap.invalidateSize();
+      if (citizenVerifyMap) citizenVerifyMap.invalidateSize();
     }, 220);
   });
   document.querySelectorAll(".drawer-item").forEach(b => {
@@ -635,6 +662,482 @@ async function init() {
   ["budgetSlider", "alphaSlider"].forEach(id =>
     document.getElementById(id).addEventListener("input", updatePlannerView)
   );
+
+  // Supporting Field Modules (Views 5 & 6)
+  initSupportingModules(def);
+}
+
+/* =========================================================================
+   SUPPORTING MODULE 1: FARMER & CITIZEN ADVISORY (VIEW 5)
+   ========================================================================= */
+let advLang = "en";
+let advSelectedKey = null;
+let advCompareKey = null;
+let advIsComparing = false;
+let advActiveTopic = null;
+
+function populateSelectStatesAndDistricts(stateSelId, distSelId, preferredState = null, preferredKey = null) {
+  const states = [...new Set(districtsData.map(d => d.Census_State_Name))].sort();
+  const stateSel = document.getElementById(stateSelId);
+  stateSel.innerHTML = states.map(s => `<option value="${s}">${s}</option>`).join("");
+  if (preferredState && states.includes(preferredState)) {
+    stateSel.value = preferredState;
+  }
+  populateSelectDistrictsOnly(stateSel.value, distSelId, preferredKey);
+}
+
+function populateSelectDistrictsOnly(stateName, distSelId, preferredKey = null) {
+  const pool = districtsData
+    .filter(d => d.Census_State_Name === stateName)
+    .sort((a, b) => a.Census_District_Name.localeCompare(b.Census_District_Name));
+  const distSel = document.getElementById(distSelId);
+  distSel.innerHTML = pool
+    .map(d => `<option value="${keyOf(d.State_Code, d.District_Code)}">${d.Census_District_Name}</option>`)
+    .join("");
+  if (preferredKey && pool.some(d => keyOf(d.State_Code, d.District_Code) === preferredKey)) {
+    distSel.value = preferredKey;
+  }
+  return distSel.value;
+}
+
+function getLangField(d, baseField, lang) {
+  return d[`${baseField}_${lang}`] || d[`${baseField}_en`] || "—";
+}
+
+function renderAdvWatchlist() {
+  const list = JSON.parse(localStorage.getItem("aquaguard_watchlist") || "[]");
+  const container = document.getElementById("advWatchlistChips");
+  if (!list.length) {
+    container.innerHTML = `<span class="hint">None saved yet.</span>`;
+    return;
+  }
+  container.innerHTML = list
+    .map(k => {
+      const d = districtsByKey[k];
+      return d ? `<button type="button" class="chip" data-adv-wl="${k}">${d.Census_District_Name}</button>` : "";
+    })
+    .join("");
+  container.querySelectorAll("[data-adv-wl]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const k = btn.dataset.advWl;
+      const d = districtsByKey[k];
+      if (!d) return;
+      advSelectedKey = k;
+      document.getElementById("advState").value = d.Census_State_Name;
+      populateSelectDistrictsOnly(d.Census_State_Name, "advDistrict", k);
+      renderAdvisoryView();
+    });
+  });
+}
+
+function updateAdvTopicPanelsVisibility() {
+  const panelMap = {
+    water: "advPanelWater",
+    farmer: "advPanelFarmer",
+    health: "advPanelHealth",
+    drivers: "advPanelDrivers",
+  };
+  document.querySelectorAll(".adv-topic-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.topic === advActiveTopic);
+  });
+  Object.entries(panelMap).forEach(([topic, panelId]) => {
+    const el = document.getElementById(panelId);
+    if (el) el.classList.toggle("hidden", topic !== advActiveTopic);
+  });
+}
+
+function renderAdvisoryView() {
+  const d = districtsByKey[advSelectedKey];
+  if (!d) return;
+  const isMon = d.wqi_2024 !== null && d.wqi_2024 !== undefined;
+  const wqiVal = isMon ? d.wqi_2024 : d.pred_wqi_2024;
+
+  document.getElementById("advTitle").textContent = d.Census_District_Name;
+  document.getElementById("advSubtitle").textContent = `${d.Census_State_Name} • ${d.spcb_acronym || "SPCB"}`;
+  document.getElementById("advModeBadge").textContent = isMon ? "Monitored CPCB District" : "Unmonitored Gap District (AI Forecast)";
+
+  const wqiBadge = document.getElementById("advWqiBadge");
+  wqiBadge.textContent = wqiVal !== null && wqiVal !== undefined ? Number(wqiVal).toFixed(1) : "N/A";
+  wqiBadge.style.color = wqiColor(wqiVal);
+
+  const badges = [
+    wqiTierLabel(wqiVal),
+    d.irrigation_suitability_tier || "Irrigation Info",
+    d.health_risk_tier || "Health Advisory",
+  ];
+  document.getElementById("advBadges").innerHTML = badges.map(b => `<span class="mini-badge">${b}</span>`).join("");
+
+  document.getElementById("advTxtWater").textContent = getLangField(d, "water_summary", advLang);
+  document.getElementById("advIrrTier").textContent = d.irrigation_suitability_tier || "—";
+  document.getElementById("advTxtFarmer").textContent = getLangField(d, "farmer_advice", advLang);
+  document.getElementById("advHealthTier").textContent = d.health_risk_tier || "—";
+  document.getElementById("advTxtHealth").textContent = getLangField(d, "health_advice", advLang);
+  document.getElementById("advTxtDrivers").textContent = getLangField(d, "xai_reason", advLang);
+
+  updateAdvTopicPanelsVisibility();
+}
+
+function renderAdvisoryCompare() {
+  if (!advIsComparing) return;
+  const d = districtsByKey[advCompareKey];
+  if (!d) return;
+  const isMon = d.wqi_2024 !== null && d.wqi_2024 !== undefined;
+  const wqiVal = isMon ? d.wqi_2024 : d.pred_wqi_2024;
+
+  document.getElementById("advCmpTitle").textContent = d.Census_District_Name;
+  document.getElementById("advCmpSubtitle").textContent = `${d.Census_State_Name} • ${isMon ? "Monitored" : "AI Forecast"}`;
+  const badge = document.getElementById("advCmpWqiBadge");
+  badge.textContent = wqiVal !== null && wqiVal !== undefined ? Number(wqiVal).toFixed(1) : "N/A";
+  badge.style.color = wqiColor(wqiVal);
+
+  document.getElementById("advCmpBadges").innerHTML = [wqiTierLabel(wqiVal), d.irrigation_suitability_tier || ""]
+    .filter(Boolean)
+    .map(b => `<span class="mini-badge">${b}</span>`)
+    .join("");
+
+  document.getElementById("advCmpWater").textContent = getLangField(d, "water_summary", advLang);
+  document.getElementById("advCmpIrrTier").textContent = d.irrigation_suitability_tier || "—";
+  document.getElementById("advCmpFarmer").textContent = getLangField(d, "farmer_advice", advLang);
+  document.getElementById("advCmpHealthTier").textContent = d.health_risk_tier || "—";
+  document.getElementById("advCmpHealth").textContent = getLangField(d, "health_advice", advLang);
+  document.getElementById("advCmpDrivers").textContent = getLangField(d, "xai_reason", advLang);
+}
+
+function answerAdvQuestion(qType) {
+  const d = districtsByKey[advSelectedKey];
+  if (!d) return;
+  let ans = "";
+  if (qType === "crops") {
+    ans = getLangField(d, "farmer_advice", advLang);
+  } else if (qType === "bathing" || qType === "treatment") {
+    ans = getLangField(d, "health_advice", advLang);
+  } else if (qType === "station") {
+    const stName = d.nearest_station_name || "Nearest CPCB Station";
+    const distKm = d.nearest_station_distance_km ?? "N/A";
+    if (advLang === "kn") {
+      ans = `ಹತ್ತಿರದ CPCB ಕೇಂದ್ರ: ${stName} (${distKm} ಕಿ.ಮೀ ದೂರ). ${getLangField(d, "water_summary", "kn")}`;
+    } else if (advLang === "hi") {
+      ans = `निकटतम CPCB केंद्र: ${stName} (${distKm} किमी दूर)। ${getLangField(d, "water_summary", "hi")}`;
+    } else {
+      ans = `Nearest CPCB Station: ${stName} (${distKm} km away). ${getLangField(d, "water_summary", "en")}`;
+    }
+  }
+  document.getElementById("advVoiceAnswer").textContent = ans;
+}
+
+/* =========================================================================
+   SUPPORTING MODULE 2: CITIZEN FIELD VERIFICATION (VIEW 6)
+   ========================================================================= */
+let lastCvPayload = null;
+
+function setCitizenPin(lat, lon, panMap = false) {
+  if (!citizenVerifyMap) return;
+  if (citizenVerifyPin) {
+    citizenVerifyPin.setLatLng([lat, lon]);
+  } else {
+    citizenVerifyPin = L.circleMarker([lat, lon], {
+      radius: 7,
+      color: "#ffffff",
+      weight: 2,
+      fillColor: "#f97316",
+      fillOpacity: 0.95,
+    }).addTo(citizenVerifyMap);
+  }
+  if (panMap) {
+    citizenVerifyMap.setView([lat, lon], isDark ? 8 : 9);
+  }
+}
+
+function renderCvComparison(payload) {
+  lastCvPayload = payload;
+  const card = document.getElementById("cvCompareCard");
+  card.classList.remove("hidden");
+  document.getElementById("cvCaseId").textContent = payload.report_id;
+
+  const obs = payload.citizen_field_observation;
+  const lab = payload.cpcb_laboratory_reference;
+  document.getElementById("cvCompareBody").innerHTML = `
+    <div class="cmp-box">
+      <span class="cmp-status-unverified">CITIZEN FIELD OBSERVATION (UNVERIFIED)</span>
+      <strong>${obs.observed_concern}</strong>
+      <div>Observer: ${obs.observer_name}</div>
+      <div>Coordinates: ${obs.coordinates.lat}, ${obs.coordinates.lon}</div>
+      <div>Notes: ${obs.field_notes}</div>
+    </div>
+    <div class="cmp-box">
+      <span class="cmp-status-official">NEAREST CPCB LABORATORY RECORD</span>
+      <strong>${lab.nearest_station_name} (${lab.nearest_station_code})</strong>
+      <div>River: ${lab.river_name} (${lab.distance_km} km away)</div>
+      <div>WQI: <strong>${lab.wqi_score}</strong> | DO: ${lab.do_mgl ?? "N/A"} mg/L | BOD: ${lab.bod_mgl ?? "N/A"} mg/L | pH: ${lab.ph ?? "N/A"}</div>
+      <div>Source Profile: ${lab.pollution_archetype}</div>
+    </div>
+  `;
+}
+
+function renderCvHistory() {
+  const list = JSON.parse(localStorage.getItem("aquaguard_citizen_reports") || "[]");
+  const container = document.getElementById("cvHistoryList");
+  if (!list.length) {
+    container.innerHTML = `<span class="hint">No citizen field observations logged yet.</span>`;
+    return;
+  }
+  container.innerHTML = list
+    .map(
+      (item, idx) => `
+      <div class="history-item" data-cv-idx="${idx}">
+        <div>
+          <strong>${item.report_id}</strong> &bull; ${item.citizen_field_observation.observed_concern}
+          <div class="hint">${item.spcb_authority.district}, ${item.spcb_authority.state} (${item.citizen_field_observation.coordinates.lat}, ${item.citizen_field_observation.coordinates.lon})</div>
+        </div>
+        <span class="mini-badge">View</span>
+      </div>`
+    )
+    .join("");
+  container.querySelectorAll("[data-cv-idx]").forEach(el => {
+    el.addEventListener("click", () => {
+      const item = list[Number(el.dataset.cvIdx)];
+      if (item) renderCvComparison(item);
+    });
+  });
+}
+
+function buildSpcbComplaintHtml(p) {
+  const spcb = p.spcb_authority;
+  const obs = p.citizen_field_observation;
+  const lab = p.cpcb_laboratory_reference;
+  return `<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>${p.report_id} — Official SPCB Complaint</title>
+<style>
+  body { font-family: Georgia, serif; max-width: 780px; margin: 28px auto; color: #0f172a; line-height: 1.55; }
+  h1 { font-size: 1.25rem; border-bottom: 2px solid #0f172a; padding-bottom: 6px; }
+  .meta { font-size: 0.9rem; color: #334155; margin-bottom: 16px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0; }
+  .box { border: 1px solid #94a3b8; padding: 12px; border-radius: 6px; font-size: 0.92rem; }
+  .tag { font-size: 0.75rem; font-weight: bold; text-transform: uppercase; color: #475569; }
+</style></head><body>
+  <h1>Citizen Water Pollution Verification &amp; Complaint</h1>
+  <div class="meta"><strong>Case ID:</strong> ${p.report_id} &nbsp;|&nbsp; <strong>Date (UTC):</strong> ${p.generated_utc}</div>
+  <p><strong>To:</strong> The Member Secretary, ${spcb.name} (${spcb.acronym})<br/>
+     <strong>Jurisdiction:</strong> ${spcb.district}, ${spcb.state}</p>
+  <div class="grid">
+    <div class="box">
+      <div class="tag">Citizen Field Observation (Unverified)</div>
+      <p><strong>Issue:</strong> ${obs.observed_concern}<br/>
+         <strong>Coordinates:</strong> ${obs.coordinates.lat}, ${obs.coordinates.lon}<br/>
+         <strong>Observer:</strong> ${obs.observer_name}<br/>
+         <strong>Notes:</strong> ${obs.field_notes}</p>
+    </div>
+    <div class="box">
+      <div class="tag">Nearest CPCB Laboratory Record</div>
+      <p><strong>Station:</strong> ${lab.nearest_station_name} (${lab.nearest_station_code})<br/>
+         <strong>River:</strong> ${lab.river_name} (${lab.distance_km} km)<br/>
+         <strong>Measured WQI:</strong> ${lab.wqi_score}<br/>
+         <strong>DO / BOD / pH:</strong> ${lab.do_mgl ?? "N/A"} / ${lab.bod_mgl ?? "N/A"} / ${lab.ph ?? "N/A"}<br/>
+         <strong>Source Profile:</strong> ${lab.pollution_archetype}</p>
+    </div>
+  </div>
+  <p>Requested Action: Field inspection and water quality sampling at the reported coordinates in ${spcb.district} District.</p>
+</body></html>`;
+}
+
+function initSupportingModules(def) {
+  const defKey = keyOf(def.State_Code, def.District_Code);
+  advSelectedKey = defKey;
+  advCompareKey = defKey;
+
+  // Initialize View 5: Farmer & Citizen Advisory
+  populateSelectStatesAndDistricts("advState", "advDistrict", def.Census_State_Name, defKey);
+  populateSelectStatesAndDistricts("advCmpState", "advCmpDistrict", def.Census_State_Name, defKey);
+  renderAdvWatchlist();
+  renderAdvisoryView();
+
+  document.getElementById("advState").addEventListener("change", e => {
+    advSelectedKey = populateSelectDistrictsOnly(e.target.value, "advDistrict");
+    renderAdvisoryView();
+  });
+  document.getElementById("advDistrict").addEventListener("change", e => {
+    advSelectedKey = e.target.value;
+    renderAdvisoryView();
+  });
+
+  document.getElementById("advCmpState").addEventListener("change", e => {
+    advCompareKey = populateSelectDistrictsOnly(e.target.value, "advCmpDistrict");
+    renderAdvisoryCompare();
+  });
+  document.getElementById("advCmpDistrict").addEventListener("change", e => {
+    advCompareKey = e.target.value;
+    renderAdvisoryCompare();
+  });
+
+  document.getElementById("advSaveWatchlistBtn").addEventListener("click", () => {
+    if (!advSelectedKey) return;
+    const list = JSON.parse(localStorage.getItem("aquaguard_watchlist") || "[]");
+    if (!list.includes(advSelectedKey)) {
+      list.push(advSelectedKey);
+      localStorage.setItem("aquaguard_watchlist", JSON.stringify(list));
+    }
+    renderAdvWatchlist();
+  });
+
+  document.getElementById("advToggleCompareBtn").addEventListener("click", () => {
+    advIsComparing = !advIsComparing;
+    document.getElementById("advCompareControls").classList.toggle("hidden", !advIsComparing);
+    document.getElementById("advCompareCol").classList.toggle("hidden", !advIsComparing);
+    document.getElementById("advColumns").classList.toggle("comparing", advIsComparing);
+    document.getElementById("advToggleCompareBtn").textContent = advIsComparing
+      ? "Hide Comparison"
+      : "Compare With Another District";
+    if (advIsComparing) renderAdvisoryCompare();
+  });
+
+  // Language Toggle strictly inside Farmer & Citizen Advisory header
+  document.querySelectorAll("#view-advisory .lang-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      advLang = btn.dataset.lang;
+      document.querySelectorAll("#view-advisory .lang-btn").forEach(b => b.classList.toggle("active", b === btn));
+      renderAdvisoryView();
+      renderAdvisoryCompare();
+    });
+  });
+
+  // 4 Subheading Buttons (all panels hidden on load until clicked)
+  document.querySelectorAll(".adv-topic-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const topic = btn.dataset.topic;
+      advActiveTopic = advActiveTopic === topic ? null : topic;
+      updateAdvTopicPanelsVisibility();
+    });
+  });
+
+  // Quick Question Chips & Voice/Alert Companion
+  document.querySelectorAll(".adv-q-chip").forEach(btn => {
+    btn.addEventListener("click", () => answerAdvQuestion(btn.dataset.q));
+  });
+
+  document.getElementById("advSpeakBtn").addEventListener("click", () => {
+    const notice = document.getElementById("advVoiceNotice");
+    if (!("speechSynthesis" in window)) {
+      notice.textContent = "Audio playback is not supported in this browser.";
+      notice.classList.remove("hidden");
+      return;
+    }
+    notice.classList.add("hidden");
+    const d = districtsByKey[advSelectedKey];
+    if (!d) return;
+    const text =
+      advActiveTopic === "farmer"
+        ? getLangField(d, "farmer_advice", advLang)
+        : advActiveTopic === "health"
+        ? getLangField(d, "health_advice", advLang)
+        : advActiveTopic === "drivers"
+        ? getLangField(d, "xai_reason", advLang)
+        : `${getLangField(d, "water_summary", advLang)} ${getLangField(d, "farmer_advice", advLang)}`;
+    window.speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.lang = advLang === "kn" ? "kn-IN" : advLang === "hi" ? "hi-IN" : "en-IN";
+    window.speechSynthesis.speak(utter);
+  });
+
+  document.getElementById("advCopyAlertBtn").addEventListener("click", async () => {
+    const d = districtsByKey[advSelectedKey];
+    if (!d) return;
+    const alertTxt = `[AquaGuard Alert — ${d.Census_District_Name}, ${d.Census_State_Name}]\n${getLangField(d, "water_summary", advLang)}\n${getLangField(d, "farmer_advice", advLang)}\n${getLangField(d, "health_advice", advLang)}`;
+    try {
+      await navigator.clipboard.writeText(alertTxt);
+    } catch (e) {
+      const ta = document.createElement("textarea");
+      ta.value = alertTxt;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+    }
+    const btn = document.getElementById("advCopyAlertBtn");
+    const orig = btn.textContent;
+    btn.textContent = "Copied Alert!";
+    setTimeout(() => { btn.textContent = orig; }, 1600);
+  });
+
+  // Initialize View 6: Citizen Field Verification
+  citizenVerifyMap = L.map("citizenVerifyMap", { preferCanvas: true }).setView([def.centroid_lat || 20.5937, def.centroid_lon || 78.9629], 6);
+  citizenVerifyTileLayer = createBasemapLayer(isDark).addTo(citizenVerifyMap);
+  populateSelectStatesAndDistricts("cvState", "cvDistrict", def.Census_State_Name, defKey);
+  document.getElementById("cvLat").value = Number(def.centroid_lat || 20.5937).toFixed(4);
+  document.getElementById("cvLon").value = Number(def.centroid_lon || 78.9629).toFixed(4);
+  setCitizenPin(def.centroid_lat || 20.5937, def.centroid_lon || 78.9629, false);
+
+  citizenVerifyMap.on("click", e => {
+    const lat = Number(e.latlng.lat.toFixed(4));
+    const lon = Number(e.latlng.lng.toFixed(4));
+    document.getElementById("cvLat").value = lat;
+    document.getElementById("cvLon").value = lon;
+    setCitizenPin(lat, lon, false);
+  });
+
+  const syncCvDistrictToMap = k => {
+    const d = districtsByKey[k];
+    if (!d) return;
+    const lat = Number((d.centroid_lat || 20.5937).toFixed(4));
+    const lon = Number((d.centroid_lon || 78.9629).toFixed(4));
+    document.getElementById("cvLat").value = lat;
+    document.getElementById("cvLon").value = lon;
+    setCitizenPin(lat, lon, true);
+  };
+
+  document.getElementById("cvState").addEventListener("change", e => {
+    const k = populateSelectDistrictsOnly(e.target.value, "cvDistrict");
+    syncCvDistrictToMap(k);
+  });
+  document.getElementById("cvDistrict").addEventListener("change", e => {
+    syncCvDistrictToMap(e.target.value);
+  });
+
+  document.getElementById("cvSubmitBtn").addEventListener("click", async () => {
+    const k = document.getElementById("cvDistrict").value;
+    const [sc, dc] = k.split("_");
+    const body = {
+      state_code: sc,
+      district_code: dc,
+      lat: Number(document.getElementById("cvLat").value),
+      lon: Number(document.getElementById("cvLon").value),
+      concern_type: document.getElementById("cvConcern").value,
+      observer_name: document.getElementById("cvObserver").value,
+      notes: document.getElementById("cvNotes").value,
+    };
+    const resp = await fetch("/api/complaint-report", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
+    if (!resp.ok) return;
+    const payload = await resp.json();
+    const list = JSON.parse(localStorage.getItem("aquaguard_citizen_reports") || "[]");
+    list.unshift(payload);
+    localStorage.setItem("aquaguard_citizen_reports", JSON.stringify(list.slice(0, 15)));
+    renderCvComparison(payload);
+    renderCvHistory();
+  });
+
+  document.getElementById("cvPrintBtn").addEventListener("click", () => {
+    if (!lastCvPayload) return;
+    const w = window.open("", "_blank", "width=860,height=900");
+    if (!w) {
+      alert("Please allow pop-ups to print or save the official SPCB complaint.");
+      return;
+    }
+    w.document.open();
+    w.document.write(buildSpcbComplaintHtml(lastCvPayload));
+    w.document.close();
+    w.focus();
+    setTimeout(() => w.print(), 250);
+  });
+
+  document.getElementById("cvClearHistoryBtn").addEventListener("click", () => {
+    localStorage.removeItem("aquaguard_citizen_reports");
+    renderCvHistory();
+  });
+
+  renderCvHistory();
 }
 
 window.addEventListener("DOMContentLoaded", init);

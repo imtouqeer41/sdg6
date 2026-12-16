@@ -394,7 +394,16 @@ INDEX_HTML = '''<!DOCTYPE html>
 
       <div class="drawer-divider"></div>
       <div class="drawer-section-label">SUPPORTING FIELD MODULES</div>
-      <div id="supportingModulesSlot" class="drawer-nav"></div>
+      <div id="supportingModulesSlot" class="drawer-nav">
+        <button class="drawer-item" data-view="view-advisory">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+          <span>Farmer &amp; Citizen Advisory</span>
+        </button>
+        <button class="drawer-item" data-view="view-citizen-verify">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span>Citizen Field Verification</span>
+        </button>
+      </div>
     </aside>
 
     <main class="views-container">
@@ -631,6 +640,228 @@ INDEX_HTML = '''<!DOCTYPE html>
               <strong>Gap-Closure Network Map</strong><br/>
               <span class="leg-dot leg-new"></span> Optimal New Station &nbsp;|&nbsp;
               <span class="leg-dot leg-existing"></span> Existing CPCB Station (1,402)
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 5: FARMER & CITIZEN ADVISORY -->
+      <section id="view-advisory" class="view">
+        <div class="card adv-header-card">
+          <div class="adv-header-top">
+            <div>
+              <span class="gov-kicker">MULTILINGUAL DISTRICT DECISION SUPPORT</span>
+              <h2>Farmer &amp; Citizen Advisory</h2>
+            </div>
+            <div class="lang-switch" role="group" aria-label="Advisory Language">
+              <button class="lang-btn active" data-lang="en">English</button>
+              <button class="lang-btn" data-lang="kn">ಕನ್ನಡ</button>
+              <button class="lang-btn" data-lang="hi">हिन्दी</button>
+            </div>
+          </div>
+
+          <div class="control-row">
+            <div class="field-grp">
+              <label for="advState">State / UT</label>
+              <select id="advState"></select>
+            </div>
+            <div class="field-grp">
+              <label for="advDistrict">District</label>
+              <select id="advDistrict"></select>
+            </div>
+            <div class="adv-action-btns">
+              <button id="advSaveWatchlistBtn" class="btn-outline">+ Save to Watchlist</button>
+              <button id="advToggleCompareBtn" class="btn-outline">Compare With Another District</button>
+            </div>
+          </div>
+
+          <div id="advCompareControls" class="control-row hidden">
+            <div class="field-grp">
+              <label for="advCmpState">Compare State / UT</label>
+              <select id="advCmpState"></select>
+            </div>
+            <div class="field-grp">
+              <label for="advCmpDistrict">Compare District</label>
+              <select id="advCmpDistrict"></select>
+            </div>
+          </div>
+
+          <div class="adv-watchlist-bar">
+            <span class="hint"><strong>Saved Watchlist:</strong></span>
+            <div id="advWatchlistChips" class="adv-watchlist-chips"></div>
+          </div>
+        </div>
+
+        <div id="advColumns" class="adv-columns">
+          <div class="adv-col" id="advPrimaryCol">
+            <div class="card dist-banner-card">
+              <div class="dist-header">
+                <div>
+                  <h2 id="advTitle">Select a District</h2>
+                  <p id="advSubtitle" class="hint">—</p>
+                </div>
+                <div class="wqi-pill-wrap">
+                  <span id="advModeBadge" class="mode-badge">—</span>
+                  <div class="wqi-badge" id="advWqiBadge">—</div>
+                </div>
+              </div>
+              <div class="badges-row" id="advBadges"></div>
+            </div>
+
+            <!-- ONE CLEAN CARD WITH 4 CLICKABLE SUBHEADING BUTTONS (ALL PANELS HIDDEN ON LOAD) -->
+            <div class="card adv-topics-card">
+              <div class="card-head">
+                <h3>District Advisory Topics</h3>
+                <span class="hint">Click a topic below to view explanation</span>
+              </div>
+              <div class="adv-topic-chips" role="tablist" aria-label="Advisory Topics">
+                <button type="button" class="chip adv-topic-btn" data-topic="water">Water Quality &amp; Gap Status</button>
+                <button type="button" class="chip adv-topic-btn" data-topic="farmer">Farmer Irrigation &amp; Crop Suitability</button>
+                <button type="button" class="chip adv-topic-btn" data-topic="health">Public Health &amp; Safety Risk</button>
+                <button type="button" class="chip adv-topic-btn" data-topic="drivers">Pollution Drivers &amp; Action</button>
+              </div>
+              <div id="advPanelWater" class="adv-topic-panel hidden">
+                <h4>Water Quality &amp; Gap Status</h4>
+                <p id="advTxtWater">—</p>
+              </div>
+              <div id="advPanelFarmer" class="adv-topic-panel hidden">
+                <h4>Farmer Irrigation &amp; Crop Suitability</h4>
+                <p class="tier-pill" id="advIrrTier">—</p>
+                <p id="advTxtFarmer">—</p>
+              </div>
+              <div id="advPanelHealth" class="adv-topic-panel hidden">
+                <h4>Public Health &amp; Safety Risk</h4>
+                <p class="tier-pill" id="advHealthTier">—</p>
+                <p id="advTxtHealth">—</p>
+              </div>
+              <div id="advPanelDrivers" class="adv-topic-panel hidden">
+                <h4>Pollution Drivers &amp; Action</h4>
+                <p id="advTxtDrivers">—</p>
+              </div>
+            </div>
+
+            <!-- COMPACT AI VOICE & ALERT COMPANION -->
+            <div class="card voice-card">
+              <div class="voice-header">
+                <h3>AI Voice &amp; Alert Companion</h3>
+                <div class="voice-btns">
+                  <button type="button" id="advSpeakBtn" class="btn-outline btn-small">&#128266; Speak</button>
+                  <button type="button" id="advCopyAlertBtn" class="btn-outline btn-small">&#128203; Copy Citizen/Farmer Alert</button>
+                </div>
+              </div>
+              <p id="advVoiceNotice" class="hint hidden"></p>
+              <div class="quick-chips">
+                <button type="button" class="chip adv-q-chip" data-q="crops">Safe for crops?</button>
+                <button type="button" class="chip adv-q-chip" data-q="bathing">Safe for bathing?</button>
+                <button type="button" class="chip adv-q-chip" data-q="treatment">What treatment is needed?</button>
+                <button type="button" class="chip adv-q-chip" data-q="station">Nearest station?</button>
+              </div>
+              <p id="advVoiceAnswer" class="voice-answer">Click a quick question chip above or press Speak for audio guidance.</p>
+            </div>
+          </div>
+
+          <div class="adv-col hidden" id="advCompareCol">
+            <div class="card dist-banner-card">
+              <div class="dist-header">
+                <div>
+                  <h2 id="advCmpTitle">Comparison District</h2>
+                  <p id="advCmpSubtitle" class="hint">—</p>
+                </div>
+                <div class="wqi-badge" id="advCmpWqiBadge">—</div>
+              </div>
+              <div class="badges-row" id="advCmpBadges"></div>
+            </div>
+            <div class="card">
+              <h3>Comparison Summary</h3>
+              <div class="adv-cmp-block">
+                <strong>Water Quality &amp; Gap Status</strong>
+                <p id="advCmpWater">—</p>
+              </div>
+              <div class="adv-cmp-block">
+                <strong>Farmer Irrigation &amp; Crop Suitability</strong>
+                <p class="tier-pill" id="advCmpIrrTier">—</p>
+                <p id="advCmpFarmer">—</p>
+              </div>
+              <div class="adv-cmp-block">
+                <strong>Public Health &amp; Safety Risk</strong>
+                <p class="tier-pill" id="advCmpHealthTier">—</p>
+                <p id="advCmpHealth">—</p>
+              </div>
+              <div class="adv-cmp-block">
+                <strong>Pollution Drivers &amp; Action</strong>
+                <p id="advCmpDrivers">—</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 6: CITIZEN FIELD VERIFICATION -->
+      <section id="view-citizen-verify" class="view">
+        <div class="cv-layout">
+          <div class="card cv-form-card">
+            <span class="gov-kicker">UNMONITORED &amp; FIELD OBSERVATION REPORTING</span>
+            <h3>Citizen Field Verification</h3>
+            <p class="hint">Select a district or click the map to pin coordinates, log an observed water issue, and compare against the nearest CPCB laboratory record.</p>
+            <div class="control-row">
+              <div class="field-grp">
+                <label for="cvState">State / UT</label>
+                <select id="cvState"></select>
+              </div>
+              <div class="field-grp">
+                <label for="cvDistrict">District</label>
+                <select id="cvDistrict"></select>
+              </div>
+            </div>
+            <div class="coord-row">
+              <div class="field-grp">
+                <label for="cvLat">Latitude</label>
+                <input type="number" step="0.0001" id="cvLat" value="20.5937" />
+              </div>
+              <div class="field-grp">
+                <label for="cvLon">Longitude</label>
+                <input type="number" step="0.0001" id="cvLon" value="78.9629" />
+              </div>
+            </div>
+            <label for="cvConcern">Observed Issue</label>
+            <select id="cvConcern">
+              <option value="Sewage Discharge">Sewage Discharge</option>
+              <option value="Chemical Foam/Odor">Chemical Foam/Odor</option>
+              <option value="Fish Mortality">Fish Mortality</option>
+              <option value="Discolored Water">Discolored Water</option>
+              <option value="Industrial Effluent">Industrial Effluent</option>
+              <option value="Solid Waste Dumping">Solid Waste Dumping</option>
+            </select>
+            <label for="cvObserver">Citizen / Observer Name (Optional)</label>
+            <input type="text" id="cvObserver" placeholder="Optional name" />
+            <label for="cvNotes">Field Observation Notes</label>
+            <textarea id="cvNotes" rows="3" placeholder="Describe visible discharge, foam, odor, or landmark..."></textarea>
+            <button type="button" id="cvSubmitBtn" class="btn-primary full-width">Compare with Nearest CPCB Lab &amp; Save</button>
+          </div>
+
+          <div class="cv-right">
+            <div class="card">
+              <div class="card-head">
+                <h3>Field Location Mini Map</h3>
+                <span class="hint">Click map to set observation pin</span>
+              </div>
+              <div id="citizenVerifyMap" class="cv-mini-map"></div>
+            </div>
+
+            <div id="cvCompareCard" class="card hidden">
+              <div class="card-head">
+                <h3>Side-by-Side Verification (<span id="cvCaseId">—</span>)</h3>
+                <button type="button" id="cvPrintBtn" class="btn-primary btn-small">Print / Save Official SPCB Complaint</button>
+              </div>
+              <div id="cvCompareBody" class="compare-boxes"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <h3>Saved Field Reports (Local History)</h3>
+                <button type="button" id="cvClearHistoryBtn" class="btn-outline btn-small">Clear History</button>
+              </div>
+              <div id="cvHistoryList" class="history-list"></div>
             </div>
           </div>
         </div>
@@ -1040,6 +1271,167 @@ select, input[type="text"], input[type="number"] {
   .kpi-row-5 { grid-template-columns: repeat(2, 1fr); }
   .home-two-col, .forecaster-two-col, .split-map-layout, .planner-layout, .kpi-row-3 { grid-template-columns: 1fr; }
 }
+
+/* SUPPORTING FIELD MODULES: ADVISORY & CITIZEN VERIFICATION */
+.btn-primary {
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.btn-primary:hover { filter: brightness(1.06); }
+.btn-small { padding: 5px 10px; font-size: 0.75rem; }
+.full-width { width: 100%; margin-top: 6px; }
+
+textarea {
+  width: 100%;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 7px 9px;
+  font-size: 0.82rem;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.adv-header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.lang-switch {
+  display: inline-flex;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--bg);
+}
+.lang-btn {
+  background: transparent;
+  color: var(--muted);
+  border: none;
+  padding: 6px 11px;
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.lang-btn.active {
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+
+.adv-action-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.adv-watchlist-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding-top: 4px;
+  border-top: 1px solid var(--border);
+}
+.adv-watchlist-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+
+.adv-columns { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.adv-columns.comparing { grid-template-columns: 1fr 1fr; }
+.adv-col { display: flex; flex-direction: column; gap: 12px; }
+
+.chip {
+  background: var(--bg);
+  color: var(--accent);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.chip:hover { border-color: var(--accent); }
+.chip.active, .adv-topic-btn.active {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+
+.adv-topic-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.adv-topic-panel {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+.adv-topic-panel h4 { font-size: 0.86rem; color: var(--accent); }
+.tier-pill { font-size: 0.78rem; font-weight: 700; color: var(--accent); }
+
+.adv-cmp-block {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 0.8rem;
+  line-height: 1.48;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.voice-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.voice-btns, .quick-chips, .coord-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.voice-answer {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  background: var(--bg);
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+}
+
+.cv-layout { display: grid; grid-template-columns: 400px 1fr; gap: 14px; align-items: start; }
+.cv-right { display: flex; flex-direction: column; gap: 12px; }
+.cv-mini-map { height: 260px; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); background: var(--bg); }
+.compare-boxes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; font-size: 0.8rem; }
+.cmp-box {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.cmp-status-unverified { font-size: 0.7rem; font-weight: 800; color: var(--high); letter-spacing: 0.04em; }
+.cmp-status-official { font-size: 0.7rem; font-weight: 800; color: var(--success); letter-spacing: 0.04em; }
+.history-list { display: flex; flex-direction: column; gap: 6px; font-size: 0.78rem; }
+.history-item {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.history-item:hover { border-color: var(--accent); }
+
+@media (max-width: 1100px) {
+  .adv-columns.comparing, .cv-layout, .compare-boxes { grid-template-columns: 1fr; }
+}
 '''
 
 
@@ -1067,6 +1459,10 @@ let plannerMap = null;
 let plannerTileLayer = null;
 let plannerExistingLayer = null;
 let plannerNewLayer = null;
+
+let citizenVerifyMap = null;
+let citizenVerifyTileLayer = null;
+let citizenVerifyPin = null;
 
 let paretoChart = null;
 
@@ -1121,6 +1517,12 @@ function syncMapBasemaps() {
     plannerTileLayer = createBasemapLayer(isDark).addTo(plannerMap);
     plannerTileLayer.bringToBack();
     if (isDark && plannerMap.getZoom() > 9) plannerMap.setZoom(9);
+  }
+  if (citizenVerifyMap) {
+    if (citizenVerifyTileLayer) citizenVerifyTileLayer.remove();
+    citizenVerifyTileLayer = createBasemapLayer(isDark).addTo(citizenVerifyMap);
+    citizenVerifyTileLayer.bringToBack();
+    if (isDark && citizenVerifyMap.getZoom() > 9) citizenVerifyMap.setZoom(9);
   }
 }
 
@@ -1506,6 +1908,8 @@ function switchView(viewId) {
     } else if (viewId === "view-optimizer" && plannerMap) {
       plannerMap.invalidateSize();
       if (indiaBounds) plannerMap.fitBounds(indiaBounds, { padding: [20, 20], maxZoom: 5 });
+    } else if (viewId === "view-citizen-verify" && citizenVerifyMap) {
+      citizenVerifyMap.invalidateSize();
     }
   }, 80);
 }
@@ -1517,6 +1921,20 @@ function selectDistrictOnMap(sc, dc) {
 }
 
 async function init() {
+  // Force Dark Mode & Collapsed Left Drawer on every initial page load
+  try {
+    localStorage.removeItem("aquaguard_theme");
+    localStorage.removeItem("theme");
+    localStorage.removeItem("themeMode");
+  } catch (e) {}
+  isDark = true;
+  document.body.classList.remove("theme-light");
+  document.body.classList.add("theme-dark");
+  const initThemeBtn = document.getElementById("themeToggle");
+  if (initThemeBtn) initThemeBtn.textContent = "Light";
+  const initDrawer = document.getElementById("navDrawer");
+  if (initDrawer) initDrawer.classList.add("collapsed");
+
   const [gj, dists, sts, scheds, sar, aud] = await Promise.all([
     fetch("/data/india_districts.geojson").then(r => r.json()),
     fetch("/data/districts_master.json").then(r => r.json()),
@@ -1584,6 +2002,7 @@ async function init() {
     setTimeout(() => {
       if (hotspotsMap) hotspotsMap.invalidateSize();
       if (plannerMap) plannerMap.invalidateSize();
+      if (citizenVerifyMap) citizenVerifyMap.invalidateSize();
     }, 220);
   });
   document.querySelectorAll(".drawer-item").forEach(b => {
@@ -1680,6 +2099,482 @@ async function init() {
   ["budgetSlider", "alphaSlider"].forEach(id =>
     document.getElementById(id).addEventListener("input", updatePlannerView)
   );
+
+  // Supporting Field Modules (Views 5 & 6)
+  initSupportingModules(def);
+}
+
+/* =========================================================================
+   SUPPORTING MODULE 1: FARMER & CITIZEN ADVISORY (VIEW 5)
+   ========================================================================= */
+let advLang = "en";
+let advSelectedKey = null;
+let advCompareKey = null;
+let advIsComparing = false;
+let advActiveTopic = null;
+
+function populateSelectStatesAndDistricts(stateSelId, distSelId, preferredState = null, preferredKey = null) {
+  const states = [...new Set(districtsData.map(d => d.Census_State_Name))].sort();
+  const stateSel = document.getElementById(stateSelId);
+  stateSel.innerHTML = states.map(s => `<option value="${s}">${s}</option>`).join("");
+  if (preferredState && states.includes(preferredState)) {
+    stateSel.value = preferredState;
+  }
+  populateSelectDistrictsOnly(stateSel.value, distSelId, preferredKey);
+}
+
+function populateSelectDistrictsOnly(stateName, distSelId, preferredKey = null) {
+  const pool = districtsData
+    .filter(d => d.Census_State_Name === stateName)
+    .sort((a, b) => a.Census_District_Name.localeCompare(b.Census_District_Name));
+  const distSel = document.getElementById(distSelId);
+  distSel.innerHTML = pool
+    .map(d => `<option value="${keyOf(d.State_Code, d.District_Code)}">${d.Census_District_Name}</option>`)
+    .join("");
+  if (preferredKey && pool.some(d => keyOf(d.State_Code, d.District_Code) === preferredKey)) {
+    distSel.value = preferredKey;
+  }
+  return distSel.value;
+}
+
+function getLangField(d, baseField, lang) {
+  return d[`${baseField}_${lang}`] || d[`${baseField}_en`] || "—";
+}
+
+function renderAdvWatchlist() {
+  const list = JSON.parse(localStorage.getItem("aquaguard_watchlist") || "[]");
+  const container = document.getElementById("advWatchlistChips");
+  if (!list.length) {
+    container.innerHTML = `<span class="hint">None saved yet.</span>`;
+    return;
+  }
+  container.innerHTML = list
+    .map(k => {
+      const d = districtsByKey[k];
+      return d ? `<button type="button" class="chip" data-adv-wl="${k}">${d.Census_District_Name}</button>` : "";
+    })
+    .join("");
+  container.querySelectorAll("[data-adv-wl]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const k = btn.dataset.advWl;
+      const d = districtsByKey[k];
+      if (!d) return;
+      advSelectedKey = k;
+      document.getElementById("advState").value = d.Census_State_Name;
+      populateSelectDistrictsOnly(d.Census_State_Name, "advDistrict", k);
+      renderAdvisoryView();
+    });
+  });
+}
+
+function updateAdvTopicPanelsVisibility() {
+  const panelMap = {
+    water: "advPanelWater",
+    farmer: "advPanelFarmer",
+    health: "advPanelHealth",
+    drivers: "advPanelDrivers",
+  };
+  document.querySelectorAll(".adv-topic-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.topic === advActiveTopic);
+  });
+  Object.entries(panelMap).forEach(([topic, panelId]) => {
+    const el = document.getElementById(panelId);
+    if (el) el.classList.toggle("hidden", topic !== advActiveTopic);
+  });
+}
+
+function renderAdvisoryView() {
+  const d = districtsByKey[advSelectedKey];
+  if (!d) return;
+  const isMon = d.wqi_2024 !== null && d.wqi_2024 !== undefined;
+  const wqiVal = isMon ? d.wqi_2024 : d.pred_wqi_2024;
+
+  document.getElementById("advTitle").textContent = d.Census_District_Name;
+  document.getElementById("advSubtitle").textContent = `${d.Census_State_Name} • ${d.spcb_acronym || "SPCB"}`;
+  document.getElementById("advModeBadge").textContent = isMon ? "Monitored CPCB District" : "Unmonitored Gap District (AI Forecast)";
+
+  const wqiBadge = document.getElementById("advWqiBadge");
+  wqiBadge.textContent = wqiVal !== null && wqiVal !== undefined ? Number(wqiVal).toFixed(1) : "N/A";
+  wqiBadge.style.color = wqiColor(wqiVal);
+
+  const badges = [
+    wqiTierLabel(wqiVal),
+    d.irrigation_suitability_tier || "Irrigation Info",
+    d.health_risk_tier || "Health Advisory",
+  ];
+  document.getElementById("advBadges").innerHTML = badges.map(b => `<span class="mini-badge">${b}</span>`).join("");
+
+  document.getElementById("advTxtWater").textContent = getLangField(d, "water_summary", advLang);
+  document.getElementById("advIrrTier").textContent = d.irrigation_suitability_tier || "—";
+  document.getElementById("advTxtFarmer").textContent = getLangField(d, "farmer_advice", advLang);
+  document.getElementById("advHealthTier").textContent = d.health_risk_tier || "—";
+  document.getElementById("advTxtHealth").textContent = getLangField(d, "health_advice", advLang);
+  document.getElementById("advTxtDrivers").textContent = getLangField(d, "xai_reason", advLang);
+
+  updateAdvTopicPanelsVisibility();
+}
+
+function renderAdvisoryCompare() {
+  if (!advIsComparing) return;
+  const d = districtsByKey[advCompareKey];
+  if (!d) return;
+  const isMon = d.wqi_2024 !== null && d.wqi_2024 !== undefined;
+  const wqiVal = isMon ? d.wqi_2024 : d.pred_wqi_2024;
+
+  document.getElementById("advCmpTitle").textContent = d.Census_District_Name;
+  document.getElementById("advCmpSubtitle").textContent = `${d.Census_State_Name} • ${isMon ? "Monitored" : "AI Forecast"}`;
+  const badge = document.getElementById("advCmpWqiBadge");
+  badge.textContent = wqiVal !== null && wqiVal !== undefined ? Number(wqiVal).toFixed(1) : "N/A";
+  badge.style.color = wqiColor(wqiVal);
+
+  document.getElementById("advCmpBadges").innerHTML = [wqiTierLabel(wqiVal), d.irrigation_suitability_tier || ""]
+    .filter(Boolean)
+    .map(b => `<span class="mini-badge">${b}</span>`)
+    .join("");
+
+  document.getElementById("advCmpWater").textContent = getLangField(d, "water_summary", advLang);
+  document.getElementById("advCmpIrrTier").textContent = d.irrigation_suitability_tier || "—";
+  document.getElementById("advCmpFarmer").textContent = getLangField(d, "farmer_advice", advLang);
+  document.getElementById("advCmpHealthTier").textContent = d.health_risk_tier || "—";
+  document.getElementById("advCmpHealth").textContent = getLangField(d, "health_advice", advLang);
+  document.getElementById("advCmpDrivers").textContent = getLangField(d, "xai_reason", advLang);
+}
+
+function answerAdvQuestion(qType) {
+  const d = districtsByKey[advSelectedKey];
+  if (!d) return;
+  let ans = "";
+  if (qType === "crops") {
+    ans = getLangField(d, "farmer_advice", advLang);
+  } else if (qType === "bathing" || qType === "treatment") {
+    ans = getLangField(d, "health_advice", advLang);
+  } else if (qType === "station") {
+    const stName = d.nearest_station_name || "Nearest CPCB Station";
+    const distKm = d.nearest_station_distance_km ?? "N/A";
+    if (advLang === "kn") {
+      ans = `ಹತ್ತಿರದ CPCB ಕೇಂದ್ರ: ${stName} (${distKm} ಕಿ.ಮೀ ದೂರ). ${getLangField(d, "water_summary", "kn")}`;
+    } else if (advLang === "hi") {
+      ans = `निकटतम CPCB केंद्र: ${stName} (${distKm} किमी दूर)। ${getLangField(d, "water_summary", "hi")}`;
+    } else {
+      ans = `Nearest CPCB Station: ${stName} (${distKm} km away). ${getLangField(d, "water_summary", "en")}`;
+    }
+  }
+  document.getElementById("advVoiceAnswer").textContent = ans;
+}
+
+/* =========================================================================
+   SUPPORTING MODULE 2: CITIZEN FIELD VERIFICATION (VIEW 6)
+   ========================================================================= */
+let lastCvPayload = null;
+
+function setCitizenPin(lat, lon, panMap = false) {
+  if (!citizenVerifyMap) return;
+  if (citizenVerifyPin) {
+    citizenVerifyPin.setLatLng([lat, lon]);
+  } else {
+    citizenVerifyPin = L.circleMarker([lat, lon], {
+      radius: 7,
+      color: "#ffffff",
+      weight: 2,
+      fillColor: "#f97316",
+      fillOpacity: 0.95,
+    }).addTo(citizenVerifyMap);
+  }
+  if (panMap) {
+    citizenVerifyMap.setView([lat, lon], isDark ? 8 : 9);
+  }
+}
+
+function renderCvComparison(payload) {
+  lastCvPayload = payload;
+  const card = document.getElementById("cvCompareCard");
+  card.classList.remove("hidden");
+  document.getElementById("cvCaseId").textContent = payload.report_id;
+
+  const obs = payload.citizen_field_observation;
+  const lab = payload.cpcb_laboratory_reference;
+  document.getElementById("cvCompareBody").innerHTML = `
+    <div class="cmp-box">
+      <span class="cmp-status-unverified">CITIZEN FIELD OBSERVATION (UNVERIFIED)</span>
+      <strong>${obs.observed_concern}</strong>
+      <div>Observer: ${obs.observer_name}</div>
+      <div>Coordinates: ${obs.coordinates.lat}, ${obs.coordinates.lon}</div>
+      <div>Notes: ${obs.field_notes}</div>
+    </div>
+    <div class="cmp-box">
+      <span class="cmp-status-official">NEAREST CPCB LABORATORY RECORD</span>
+      <strong>${lab.nearest_station_name} (${lab.nearest_station_code})</strong>
+      <div>River: ${lab.river_name} (${lab.distance_km} km away)</div>
+      <div>WQI: <strong>${lab.wqi_score}</strong> | DO: ${lab.do_mgl ?? "N/A"} mg/L | BOD: ${lab.bod_mgl ?? "N/A"} mg/L | pH: ${lab.ph ?? "N/A"}</div>
+      <div>Source Profile: ${lab.pollution_archetype}</div>
+    </div>
+  `;
+}
+
+function renderCvHistory() {
+  const list = JSON.parse(localStorage.getItem("aquaguard_citizen_reports") || "[]");
+  const container = document.getElementById("cvHistoryList");
+  if (!list.length) {
+    container.innerHTML = `<span class="hint">No citizen field observations logged yet.</span>`;
+    return;
+  }
+  container.innerHTML = list
+    .map(
+      (item, idx) => `
+      <div class="history-item" data-cv-idx="${idx}">
+        <div>
+          <strong>${item.report_id}</strong> &bull; ${item.citizen_field_observation.observed_concern}
+          <div class="hint">${item.spcb_authority.district}, ${item.spcb_authority.state} (${item.citizen_field_observation.coordinates.lat}, ${item.citizen_field_observation.coordinates.lon})</div>
+        </div>
+        <span class="mini-badge">View</span>
+      </div>`
+    )
+    .join("");
+  container.querySelectorAll("[data-cv-idx]").forEach(el => {
+    el.addEventListener("click", () => {
+      const item = list[Number(el.dataset.cvIdx)];
+      if (item) renderCvComparison(item);
+    });
+  });
+}
+
+function buildSpcbComplaintHtml(p) {
+  const spcb = p.spcb_authority;
+  const obs = p.citizen_field_observation;
+  const lab = p.cpcb_laboratory_reference;
+  return `<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>${p.report_id} — Official SPCB Complaint</title>
+<style>
+  body { font-family: Georgia, serif; max-width: 780px; margin: 28px auto; color: #0f172a; line-height: 1.55; }
+  h1 { font-size: 1.25rem; border-bottom: 2px solid #0f172a; padding-bottom: 6px; }
+  .meta { font-size: 0.9rem; color: #334155; margin-bottom: 16px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0; }
+  .box { border: 1px solid #94a3b8; padding: 12px; border-radius: 6px; font-size: 0.92rem; }
+  .tag { font-size: 0.75rem; font-weight: bold; text-transform: uppercase; color: #475569; }
+</style></head><body>
+  <h1>Citizen Water Pollution Verification &amp; Complaint</h1>
+  <div class="meta"><strong>Case ID:</strong> ${p.report_id} &nbsp;|&nbsp; <strong>Date (UTC):</strong> ${p.generated_utc}</div>
+  <p><strong>To:</strong> The Member Secretary, ${spcb.name} (${spcb.acronym})<br/>
+     <strong>Jurisdiction:</strong> ${spcb.district}, ${spcb.state}</p>
+  <div class="grid">
+    <div class="box">
+      <div class="tag">Citizen Field Observation (Unverified)</div>
+      <p><strong>Issue:</strong> ${obs.observed_concern}<br/>
+         <strong>Coordinates:</strong> ${obs.coordinates.lat}, ${obs.coordinates.lon}<br/>
+         <strong>Observer:</strong> ${obs.observer_name}<br/>
+         <strong>Notes:</strong> ${obs.field_notes}</p>
+    </div>
+    <div class="box">
+      <div class="tag">Nearest CPCB Laboratory Record</div>
+      <p><strong>Station:</strong> ${lab.nearest_station_name} (${lab.nearest_station_code})<br/>
+         <strong>River:</strong> ${lab.river_name} (${lab.distance_km} km)<br/>
+         <strong>Measured WQI:</strong> ${lab.wqi_score}<br/>
+         <strong>DO / BOD / pH:</strong> ${lab.do_mgl ?? "N/A"} / ${lab.bod_mgl ?? "N/A"} / ${lab.ph ?? "N/A"}<br/>
+         <strong>Source Profile:</strong> ${lab.pollution_archetype}</p>
+    </div>
+  </div>
+  <p>Requested Action: Field inspection and water quality sampling at the reported coordinates in ${spcb.district} District.</p>
+</body></html>`;
+}
+
+function initSupportingModules(def) {
+  const defKey = keyOf(def.State_Code, def.District_Code);
+  advSelectedKey = defKey;
+  advCompareKey = defKey;
+
+  // Initialize View 5: Farmer & Citizen Advisory
+  populateSelectStatesAndDistricts("advState", "advDistrict", def.Census_State_Name, defKey);
+  populateSelectStatesAndDistricts("advCmpState", "advCmpDistrict", def.Census_State_Name, defKey);
+  renderAdvWatchlist();
+  renderAdvisoryView();
+
+  document.getElementById("advState").addEventListener("change", e => {
+    advSelectedKey = populateSelectDistrictsOnly(e.target.value, "advDistrict");
+    renderAdvisoryView();
+  });
+  document.getElementById("advDistrict").addEventListener("change", e => {
+    advSelectedKey = e.target.value;
+    renderAdvisoryView();
+  });
+
+  document.getElementById("advCmpState").addEventListener("change", e => {
+    advCompareKey = populateSelectDistrictsOnly(e.target.value, "advCmpDistrict");
+    renderAdvisoryCompare();
+  });
+  document.getElementById("advCmpDistrict").addEventListener("change", e => {
+    advCompareKey = e.target.value;
+    renderAdvisoryCompare();
+  });
+
+  document.getElementById("advSaveWatchlistBtn").addEventListener("click", () => {
+    if (!advSelectedKey) return;
+    const list = JSON.parse(localStorage.getItem("aquaguard_watchlist") || "[]");
+    if (!list.includes(advSelectedKey)) {
+      list.push(advSelectedKey);
+      localStorage.setItem("aquaguard_watchlist", JSON.stringify(list));
+    }
+    renderAdvWatchlist();
+  });
+
+  document.getElementById("advToggleCompareBtn").addEventListener("click", () => {
+    advIsComparing = !advIsComparing;
+    document.getElementById("advCompareControls").classList.toggle("hidden", !advIsComparing);
+    document.getElementById("advCompareCol").classList.toggle("hidden", !advIsComparing);
+    document.getElementById("advColumns").classList.toggle("comparing", advIsComparing);
+    document.getElementById("advToggleCompareBtn").textContent = advIsComparing
+      ? "Hide Comparison"
+      : "Compare With Another District";
+    if (advIsComparing) renderAdvisoryCompare();
+  });
+
+  // Language Toggle strictly inside Farmer & Citizen Advisory header
+  document.querySelectorAll("#view-advisory .lang-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      advLang = btn.dataset.lang;
+      document.querySelectorAll("#view-advisory .lang-btn").forEach(b => b.classList.toggle("active", b === btn));
+      renderAdvisoryView();
+      renderAdvisoryCompare();
+    });
+  });
+
+  // 4 Subheading Buttons (all panels hidden on load until clicked)
+  document.querySelectorAll(".adv-topic-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const topic = btn.dataset.topic;
+      advActiveTopic = advActiveTopic === topic ? null : topic;
+      updateAdvTopicPanelsVisibility();
+    });
+  });
+
+  // Quick Question Chips & Voice/Alert Companion
+  document.querySelectorAll(".adv-q-chip").forEach(btn => {
+    btn.addEventListener("click", () => answerAdvQuestion(btn.dataset.q));
+  });
+
+  document.getElementById("advSpeakBtn").addEventListener("click", () => {
+    const notice = document.getElementById("advVoiceNotice");
+    if (!("speechSynthesis" in window)) {
+      notice.textContent = "Audio playback is not supported in this browser.";
+      notice.classList.remove("hidden");
+      return;
+    }
+    notice.classList.add("hidden");
+    const d = districtsByKey[advSelectedKey];
+    if (!d) return;
+    const text =
+      advActiveTopic === "farmer"
+        ? getLangField(d, "farmer_advice", advLang)
+        : advActiveTopic === "health"
+        ? getLangField(d, "health_advice", advLang)
+        : advActiveTopic === "drivers"
+        ? getLangField(d, "xai_reason", advLang)
+        : `${getLangField(d, "water_summary", advLang)} ${getLangField(d, "farmer_advice", advLang)}`;
+    window.speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.lang = advLang === "kn" ? "kn-IN" : advLang === "hi" ? "hi-IN" : "en-IN";
+    window.speechSynthesis.speak(utter);
+  });
+
+  document.getElementById("advCopyAlertBtn").addEventListener("click", async () => {
+    const d = districtsByKey[advSelectedKey];
+    if (!d) return;
+    const alertTxt = `[AquaGuard Alert — ${d.Census_District_Name}, ${d.Census_State_Name}]\n${getLangField(d, "water_summary", advLang)}\n${getLangField(d, "farmer_advice", advLang)}\n${getLangField(d, "health_advice", advLang)}`;
+    try {
+      await navigator.clipboard.writeText(alertTxt);
+    } catch (e) {
+      const ta = document.createElement("textarea");
+      ta.value = alertTxt;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+    }
+    const btn = document.getElementById("advCopyAlertBtn");
+    const orig = btn.textContent;
+    btn.textContent = "Copied Alert!";
+    setTimeout(() => { btn.textContent = orig; }, 1600);
+  });
+
+  // Initialize View 6: Citizen Field Verification
+  citizenVerifyMap = L.map("citizenVerifyMap", { preferCanvas: true }).setView([def.centroid_lat || 20.5937, def.centroid_lon || 78.9629], 6);
+  citizenVerifyTileLayer = createBasemapLayer(isDark).addTo(citizenVerifyMap);
+  populateSelectStatesAndDistricts("cvState", "cvDistrict", def.Census_State_Name, defKey);
+  document.getElementById("cvLat").value = Number(def.centroid_lat || 20.5937).toFixed(4);
+  document.getElementById("cvLon").value = Number(def.centroid_lon || 78.9629).toFixed(4);
+  setCitizenPin(def.centroid_lat || 20.5937, def.centroid_lon || 78.9629, false);
+
+  citizenVerifyMap.on("click", e => {
+    const lat = Number(e.latlng.lat.toFixed(4));
+    const lon = Number(e.latlng.lng.toFixed(4));
+    document.getElementById("cvLat").value = lat;
+    document.getElementById("cvLon").value = lon;
+    setCitizenPin(lat, lon, false);
+  });
+
+  const syncCvDistrictToMap = k => {
+    const d = districtsByKey[k];
+    if (!d) return;
+    const lat = Number((d.centroid_lat || 20.5937).toFixed(4));
+    const lon = Number((d.centroid_lon || 78.9629).toFixed(4));
+    document.getElementById("cvLat").value = lat;
+    document.getElementById("cvLon").value = lon;
+    setCitizenPin(lat, lon, true);
+  };
+
+  document.getElementById("cvState").addEventListener("change", e => {
+    const k = populateSelectDistrictsOnly(e.target.value, "cvDistrict");
+    syncCvDistrictToMap(k);
+  });
+  document.getElementById("cvDistrict").addEventListener("change", e => {
+    syncCvDistrictToMap(e.target.value);
+  });
+
+  document.getElementById("cvSubmitBtn").addEventListener("click", async () => {
+    const k = document.getElementById("cvDistrict").value;
+    const [sc, dc] = k.split("_");
+    const body = {
+      state_code: sc,
+      district_code: dc,
+      lat: Number(document.getElementById("cvLat").value),
+      lon: Number(document.getElementById("cvLon").value),
+      concern_type: document.getElementById("cvConcern").value,
+      observer_name: document.getElementById("cvObserver").value,
+      notes: document.getElementById("cvNotes").value,
+    };
+    const resp = await fetch("/api/complaint-report", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
+    if (!resp.ok) return;
+    const payload = await resp.json();
+    const list = JSON.parse(localStorage.getItem("aquaguard_citizen_reports") || "[]");
+    list.unshift(payload);
+    localStorage.setItem("aquaguard_citizen_reports", JSON.stringify(list.slice(0, 15)));
+    renderCvComparison(payload);
+    renderCvHistory();
+  });
+
+  document.getElementById("cvPrintBtn").addEventListener("click", () => {
+    if (!lastCvPayload) return;
+    const w = window.open("", "_blank", "width=860,height=900");
+    if (!w) {
+      alert("Please allow pop-ups to print or save the official SPCB complaint.");
+      return;
+    }
+    w.document.open();
+    w.document.write(buildSpcbComplaintHtml(lastCvPayload));
+    w.document.close();
+    w.focus();
+    setTimeout(() => w.print(), 250);
+  });
+
+  document.getElementById("cvClearHistoryBtn").addEventListener("click", () => {
+    localStorage.removeItem("aquaguard_citizen_reports");
+    renderCvHistory();
+  });
+
+  renderCvHistory();
 }
 
 window.addEventListener("DOMContentLoaded", init);
