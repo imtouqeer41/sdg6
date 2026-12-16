@@ -1,0 +1,6 @@
+model,n,k_params,log_likelihood,aic,spatial_param_name,spatial_param_value,beta_intercept,beta_log1p_pop_density,beta_urbanization_pct,beta_wx_log1p_pop_density,beta_wx_urbanization_pct
+OLS,364,3,-1685.6816,3377.3632,none,,11.7605,9.1498,0.2371,,
+SLX,364,5,-1682.6615,3375.323,none,,-1.6248,7.046,0.2256,3.695,0.1449
+SEM,364,4,-1651.6008,3309.2016,lambda,0.456823,25.0483,7.1358,0.1799,,
+SAR,364,4,-1649.3162,3306.6324,rho,0.445877,-0.8127,5.9209,0.1973,,
+SDM,364,6,-1649.2604,3310.5208,rho,0.446414,-1.9229,5.4074,0.214,0.7503,-0.0298

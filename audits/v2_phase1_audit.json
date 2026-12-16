@@ -1,0 +1,282 @@
+{
+  "processing_phase": "V2 Pipeline Phase 1 - Statistical Repairs & Forensics",
+  "processing_date_utc": "2026-12-16T07:36:17.052787+00:00",
+  "active_2024_stations": 1402,
+  "total_districts": 640,
+  "task1_parameter_inventory": [
+    {
+      "column": "rep_do_mgl",
+      "parameter": "Dissolved Oxygen (mg/L)",
+      "non_null_count": 1401,
+      "missing_count": 1,
+      "availability_pct": 99.93
+    },
+    {
+      "column": "rep_bod_mgl",
+      "parameter": "Biochemical Oxygen Demand (mg/L)",
+      "non_null_count": 1402,
+      "missing_count": 0,
+      "availability_pct": 100.0
+    },
+    {
+      "column": "rep_ph",
+      "parameter": "pH",
+      "non_null_count": 1402,
+      "missing_count": 0,
+      "availability_pct": 100.0
+    },
+    {
+      "column": "rep_fc_mpn",
+      "parameter": "Faecal Coliform (MPN/100mL)",
+      "non_null_count": 1322,
+      "missing_count": 80,
+      "availability_pct": 94.29
+    },
+    {
+      "column": "rep_fs_mpn",
+      "parameter": "Faecal Streptococci (MPN/100mL)",
+      "non_null_count": 884,
+      "missing_count": 518,
+      "availability_pct": 63.05
+    },
+    {
+      "column": "rep_cond_umhos",
+      "parameter": "Electrical Conductivity (umhos/cm)",
+      "non_null_count": 1393,
+      "missing_count": 9,
+      "availability_pct": 99.36
+    },
+    {
+      "column": "rep_nitrate_mgl",
+      "parameter": "Nitrate (mg/L)",
+      "non_null_count": 1338,
+      "missing_count": 64,
+      "availability_pct": 95.44
+    },
+    {
+      "column": "rep_tc_mpn",
+      "parameter": "Total Coliform (MPN/100mL)",
+      "non_null_count": 1324,
+      "missing_count": 78,
+      "availability_pct": 94.44
+    },
+    {
+      "column": "rep_temp_c",
+      "parameter": "Temperature (C)",
+      "non_null_count": 1367,
+      "missing_count": 35,
+      "availability_pct": 97.5
+    },
+    {
+      "column": "wqi_score",
+      "parameter": "WQI Score",
+      "non_null_count": 1402,
+      "missing_count": 0,
+      "availability_pct": 100.0
+    },
+    {
+      "column": "cpcb_bathing_compliant",
+      "parameter": "CPCB Class B Bathing Compliant",
+      "non_null_count": 1401,
+      "missing_count": 1,
+      "availability_pct": 99.93
+    }
+  ],
+  "task2_fdr_lisa": {
+    "connected_districts": 364,
+    "island_districts": 4,
+    "unmonitored_districts": 272,
+    "raw_significant_count_p05": 56,
+    "fdr_significant_count_p05": 15,
+    "raw_cluster_counts": {
+      "Not Significant": 308,
+      "Unmonitored": 272,
+      "LL": 29,
+      "HH": 20,
+      "Island": 4,
+      "HL": 4,
+      "LH": 3
+    },
+    "fdr_cluster_counts": {
+      "Not Significant": 349,
+      "Unmonitored": 272,
+      "LL": 8,
+      "HH": 5,
+      "Island": 4,
+      "LH": 2
+    }
+  },
+  "task3_spatial_benchmark_and_lesage_pace": {
+    "best_aic_model": "SAR",
+    "sar_rho": 0.445877,
+    "sar_rho_4dec": 0.4459,
+    "lesage_pace_direct_impact": 1.070281,
+    "lesage_pace_indirect_impact": 0.734371,
+    "lesage_pace_total_impact": 1.804652,
+    "true_total_to_direct_ratio": 1.686148,
+    "unadjusted_multiplier_baseline": 1.8047,
+    "direct_feedback_pct": 7.0281,
+    "indirect_share_of_total_pct": 40.69,
+    "model_comparison": [
+      {
+        "model": "OLS",
+        "n": 364,
+        "k_params": 3,
+        "log_likelihood": -1685.6816,
+        "aic": 3377.3632,
+        "spatial_param_name": "none",
+        "spatial_param_value": NaN,
+        "beta_intercept": 11.7605,
+        "beta_log1p_pop_density": 9.1498,
+        "beta_urbanization_pct": 0.2371,
+        "beta_wx_log1p_pop_density": NaN,
+        "beta_wx_urbanization_pct": NaN
+      },
+      {
+        "model": "SLX",
+        "n": 364,
+        "k_params": 5,
+        "log_likelihood": -1682.6615,
+        "aic": 3375.323,
+        "spatial_param_name": "none",
+        "spatial_param_value": NaN,
+        "beta_intercept": -1.6248,
+        "beta_log1p_pop_density": 7.046,
+        "beta_urbanization_pct": 0.2256,
+        "beta_wx_log1p_pop_density": 3.695,
+        "beta_wx_urbanization_pct": 0.1449
+      },
+      {
+        "model": "SEM",
+        "n": 364,
+        "k_params": 4,
+        "log_likelihood": -1651.6008,
+        "aic": 3309.2016,
+        "spatial_param_name": "lambda",
+        "spatial_param_value": 0.456823,
+        "beta_intercept": 25.0483,
+        "beta_log1p_pop_density": 7.1358,
+        "beta_urbanization_pct": 0.1799,
+        "beta_wx_log1p_pop_density": NaN,
+        "beta_wx_urbanization_pct": NaN
+      },
+      {
+        "model": "SAR",
+        "n": 364,
+        "k_params": 4,
+        "log_likelihood": -1649.3162,
+        "aic": 3306.6324,
+        "spatial_param_name": "rho",
+        "spatial_param_value": 0.445877,
+        "beta_intercept": -0.8127,
+        "beta_log1p_pop_density": 5.9209,
+        "beta_urbanization_pct": 0.1973,
+        "beta_wx_log1p_pop_density": NaN,
+        "beta_wx_urbanization_pct": NaN
+      },
+      {
+        "model": "SDM",
+        "n": 364,
+        "k_params": 6,
+        "log_likelihood": -1649.2604,
+        "aic": 3310.5208,
+        "spatial_param_name": "rho",
+        "spatial_param_value": 0.446414,
+        "beta_intercept": -1.9229,
+        "beta_log1p_pop_density": 5.4074,
+        "beta_urbanization_pct": 0.214,
+        "beta_wx_log1p_pop_density": 0.7503,
+        "beta_wx_urbanization_pct": -0.0298
+      }
+    ]
+  },
+  "task4_maup_confidence_and_archetyping": {
+    "maup_masked_districts_count": 134,
+    "maup_masked_top5": [
+      {
+        "Census_State_Name": "KARNATAKA",
+        "Census_District_Name": "Bangalore",
+        "wqi_2024": 94.57,
+        "max_station_wqi_2024": 189.95,
+        "intra_district_wqi_spread_2024": 133.06
+      },
+      {
+        "Census_State_Name": "MEGHALAYA",
+        "Census_District_Name": "East Khasi Hills",
+        "wqi_2024": 89.2,
+        "max_station_wqi_2024": 160.25,
+        "intra_district_wqi_spread_2024": 124.91
+      },
+      {
+        "Census_State_Name": "PUNJAB",
+        "Census_District_Name": "Rupnagar",
+        "wqi_2024": 93.99,
+        "max_station_wqi_2024": 160.77,
+        "intra_district_wqi_spread_2024": 114.75
+      },
+      {
+        "Census_State_Name": "MIZORAM",
+        "Census_District_Name": "Aizawl",
+        "wqi_2024": 82.68,
+        "max_station_wqi_2024": 158.08,
+        "intra_district_wqi_spread_2024": 111.48
+      },
+      {
+        "Census_State_Name": "HIMACHAL PRADESH",
+        "Census_District_Name": "Sirmaur",
+        "wqi_2024": 62.72,
+        "max_station_wqi_2024": 155.24,
+        "intra_district_wqi_spread_2024": 110.35
+      }
+    ],
+    "lower_confidence_states_count": 28,
+    "lower_confidence_districts_count": 516,
+    "nmf_reconstruction_err": 4.3144,
+    "nmf_component_profiles": {
+      "comp_0": {
+        "do_deficit": 0.3458,
+        "bod": 0.0,
+        "log1p_fc": 0.0,
+        "ph_dev": 2.5837,
+        "log1p_ec": 5.6542,
+        "nitrate": 0.1163
+      },
+      "comp_1": {
+        "do_deficit": 2.9452,
+        "bod": 0.8242,
+        "log1p_fc": 0.0277,
+        "ph_dev": 0.0,
+        "log1p_ec": 0.9136,
+        "nitrate": 0.0957
+      },
+      "comp_2": {
+        "do_deficit": 0.0,
+        "bod": 0.0,
+        "log1p_fc": 2.8831,
+        "ph_dev": 0.1682,
+        "log1p_ec": 0.9036,
+        "nitrate": 0.0
+      }
+    },
+    "gmm_bic_scores": {
+      "2": 14343.4,
+      "3": 12802.56,
+      "4": 12428.32
+    },
+    "gmm_selected_k": 4,
+    "station_archetype_counts": {
+      "Clean/Background": 675,
+      "Sewage-Dominated": 436,
+      "Industrial/Saline-Dominated": 279,
+      "Mixed Severe": 12
+    }
+  },
+  "outputs_written": [
+    "outputs/v2_pipeline/districts_repaired_forensics.csv",
+    "outputs/v2_pipeline/districts_repaired_forensics.gpkg",
+    "outputs/v2_pipeline/stations_archetyped_2024.csv",
+    "outputs/v2_pipeline/spatial_model_comparison.csv",
+    "outputs/v2_pipeline/sar_matrices.npz",
+    "audits/v2_phase1_audit.json"
+  ]
+}

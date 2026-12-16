@@ -1,0 +1,11 @@
+cv_scheme,model,n_samples,cv_r2,cv_rmse,cv_mae
+State_Grouped_5Fold,Baseline_Train_Mean,368,-0.0498,28.2967,19.9955
+State_Grouped_5Fold,Baseline_Nearest_Neighbor,368,-0.5509,34.3932,25.5701
+State_Grouped_5Fold,RF_Exogenous,368,0.0463,26.9697,19.6742
+State_Grouped_5Fold,RFSI_5NN,368,-0.0404,28.1692,20.8874
+State_Grouped_5Fold,GPR_Matern,368,0.0031,27.5747,20.3517
+Spatial_KMeans_5Fold,Baseline_Train_Mean,368,-0.0407,28.1727,19.6836
+Spatial_KMeans_5Fold,Baseline_Nearest_Neighbor,368,-0.3444,32.0213,22.7301
+Spatial_KMeans_5Fold,RF_Exogenous,368,0.0812,26.4715,18.8459
+Spatial_KMeans_5Fold,RFSI_5NN,368,-0.0236,27.9412,20.2084
+Spatial_KMeans_5Fold,GPR_Matern,368,-0.1066,29.052,19.5723

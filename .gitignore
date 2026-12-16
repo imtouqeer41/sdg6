@@ -10,3 +10,6 @@ data/processed_locked_backup/
 *.log
 *.tmp
 data/raw/
+*.pyc
+.DS_Store
+.tmp.driveupload/

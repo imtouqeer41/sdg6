@@ -1,0 +1,32 @@
+{
+  "processing_phase": "V2 Pipeline Phase 3 - Multilingual & Decision Intelligence",
+  "processing_date_utc": "2026-12-16T08:08:33.057525+00:00",
+  "total_districts": 640,
+  "active_stations_exported": 1402,
+  "irrigation_tier_counts": {
+    "Suitable for All Crops": 485,
+    "Moderate Salinity - Salt-Tolerant Crops Only": 109,
+    "High Salinity / Chemical Hazard - Unsuitable for Direct Irrigation": 46
+  },
+  "health_risk_tier_counts": {
+    "Moderate Caution": 405,
+    "High Health Risk - Avoid Direct Contact": 159,
+    "Low Risk (Bathing Compliant)": 38,
+    "Critical Pollution Hazard": 38
+  },
+  "spcb_states_mapped": 37,
+  "multilingual_columns_verified_nonempty": [
+    "water_summary_en",
+    "water_summary_kn",
+    "water_summary_hi",
+    "farmer_advice_en",
+    "farmer_advice_kn",
+    "farmer_advice_hi",
+    "health_advice_en",
+    "health_advice_kn",
+    "health_advice_hi",
+    "xai_reason_en",
+    "xai_reason_kn",
+    "xai_reason_hi"
+  ]
+}

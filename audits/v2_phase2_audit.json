@@ -1,0 +1,252 @@
+{
+  "processing_phase": "V2 Pipeline Phase 2 - Spatial AI, Conformal, AOA, MILP & Corridors",
+  "processing_date_utc": "2026-12-16T08:00:06.245000+00:00",
+  "exogenous_features_used": [
+    "log1p_pop_density",
+    "census2011_urbanization_pct",
+    "census2011_effective_literacy_pct",
+    "log1p_total_pop",
+    "log1p_area_sq_km",
+    "proj_x_km",
+    "proj_y_km"
+  ],
+  "cv_benchmark": [
+    {
+      "cv_scheme": "State_Grouped_5Fold",
+      "model": "Baseline_Train_Mean",
+      "n_samples": 368,
+      "cv_r2": -0.0498,
+      "cv_rmse": 28.2967,
+      "cv_mae": 19.9955
+    },
+    {
+      "cv_scheme": "State_Grouped_5Fold",
+      "model": "Baseline_Nearest_Neighbor",
+      "n_samples": 368,
+      "cv_r2": -0.5509,
+      "cv_rmse": 34.3932,
+      "cv_mae": 25.5701
+    },
+    {
+      "cv_scheme": "State_Grouped_5Fold",
+      "model": "RF_Exogenous",
+      "n_samples": 368,
+      "cv_r2": 0.0463,
+      "cv_rmse": 26.9697,
+      "cv_mae": 19.6742
+    },
+    {
+      "cv_scheme": "State_Grouped_5Fold",
+      "model": "RFSI_5NN",
+      "n_samples": 368,
+      "cv_r2": -0.0404,
+      "cv_rmse": 28.1692,
+      "cv_mae": 20.8874
+    },
+    {
+      "cv_scheme": "State_Grouped_5Fold",
+      "model": "GPR_Matern",
+      "n_samples": 368,
+      "cv_r2": 0.0031,
+      "cv_rmse": 27.5747,
+      "cv_mae": 20.3517
+    },
+    {
+      "cv_scheme": "Spatial_KMeans_5Fold",
+      "model": "Baseline_Train_Mean",
+      "n_samples": 368,
+      "cv_r2": -0.0407,
+      "cv_rmse": 28.1727,
+      "cv_mae": 19.6836
+    },
+    {
+      "cv_scheme": "Spatial_KMeans_5Fold",
+      "model": "Baseline_Nearest_Neighbor",
+      "n_samples": 368,
+      "cv_r2": -0.3444,
+      "cv_rmse": 32.0213,
+      "cv_mae": 22.7301
+    },
+    {
+      "cv_scheme": "Spatial_KMeans_5Fold",
+      "model": "RF_Exogenous",
+      "n_samples": 368,
+      "cv_r2": 0.0812,
+      "cv_rmse": 26.4715,
+      "cv_mae": 18.8459
+    },
+    {
+      "cv_scheme": "Spatial_KMeans_5Fold",
+      "model": "RFSI_5NN",
+      "n_samples": 368,
+      "cv_r2": -0.0236,
+      "cv_rmse": 27.9412,
+      "cv_mae": 20.2084
+    },
+    {
+      "cv_scheme": "Spatial_KMeans_5Fold",
+      "model": "GPR_Matern",
+      "n_samples": 368,
+      "cv_r2": -0.1066,
+      "cv_rmse": 29.052,
+      "cv_mae": 19.5723
+    }
+  ],
+  "ensemble_models_used": {
+    "RF_Exogenous": 0.5135051192093022,
+    "RFSI_5NN": 0.48649488079069775
+  },
+  "aoa_di_threshold": 0.3582,
+  "unmonitored_aoa_counts": {
+    "High Confidence (Inside AOA)": 214,
+    "Caution (Extrapolated Outside AOA)": 39,
+    "Moderate Confidence (Borderline AOA)": 19
+  },
+  "milp_pareto_alpha05_summary": [
+    {
+      "alpha_equity": 0.5,
+      "budget_K": 5,
+      "milp_weighted_coverage_pct": 36.02,
+      "milp_districts_covered": 65,
+      "greedy_weighted_coverage_pct": 36.02,
+      "greedy_districts_covered": 65,
+      "naive_weighted_coverage_pct": 23.97,
+      "naive_districts_covered": 43,
+      "milp_gain_over_naive_pct": 12.05,
+      "milp_gain_over_greedy_pct": 0.0
+    },
+    {
+      "alpha_equity": 0.5,
+      "budget_K": 10,
+      "milp_weighted_coverage_pct": 53.78,
+      "milp_districts_covered": 103,
+      "greedy_weighted_coverage_pct": 52.25,
+      "greedy_districts_covered": 97,
+      "naive_weighted_coverage_pct": 36.65,
+      "naive_districts_covered": 61,
+      "milp_gain_over_naive_pct": 17.13,
+      "milp_gain_over_greedy_pct": 1.53
+    },
+    {
+      "alpha_equity": 0.5,
+      "budget_K": 15,
+      "milp_weighted_coverage_pct": 65.92,
+      "milp_districts_covered": 127,
+      "greedy_weighted_coverage_pct": 63.78,
+      "greedy_districts_covered": 126,
+      "naive_weighted_coverage_pct": 45.03,
+      "naive_districts_covered": 75,
+      "milp_gain_over_naive_pct": 20.89,
+      "milp_gain_over_greedy_pct": 2.14
+    },
+    {
+      "alpha_equity": 0.5,
+      "budget_K": 25,
+      "milp_weighted_coverage_pct": 80.38,
+      "milp_districts_covered": 169,
+      "greedy_weighted_coverage_pct": 78.51,
+      "greedy_districts_covered": 162,
+      "naive_weighted_coverage_pct": 60.11,
+      "naive_districts_covered": 104,
+      "milp_gain_over_naive_pct": 20.27,
+      "milp_gain_over_greedy_pct": 1.87
+    },
+    {
+      "alpha_equity": 0.5,
+      "budget_K": 40,
+      "milp_weighted_coverage_pct": 92.65,
+      "milp_districts_covered": 203,
+      "greedy_weighted_coverage_pct": 90.93,
+      "greedy_districts_covered": 199,
+      "naive_weighted_coverage_pct": 67.42,
+      "naive_districts_covered": 119,
+      "milp_gain_over_naive_pct": 25.23,
+      "milp_gain_over_greedy_pct": 1.72
+    },
+    {
+      "alpha_equity": 0.5,
+      "budget_K": 50,
+      "milp_weighted_coverage_pct": 97.22,
+      "milp_districts_covered": 233,
+      "greedy_weighted_coverage_pct": 96.04,
+      "greedy_districts_covered": 216,
+      "naive_weighted_coverage_pct": 73.86,
+      "naive_districts_covered": 137,
+      "milp_gain_over_naive_pct": 23.36,
+      "milp_gain_over_greedy_pct": 1.18
+    }
+  ],
+  "pollution_corridor_bottlenecks_count": 31,
+  "top_10_pollution_corridors": [
+    {
+      "Census_State_Name": "WEST BENGAL",
+      "Census_District_Name": "Darjiling",
+      "effective_wqi_2024": 77.31,
+      "corridor_betweenness": 0.232392,
+      "corridor_pagerank": 0.002412
+    },
+    {
+      "Census_State_Name": "UTTAR PRADESH",
+      "Census_District_Name": "Agra",
+      "effective_wqi_2024": 153.76,
+      "corridor_betweenness": 0.146958,
+      "corridor_pagerank": 0.002651
+    },
+    {
+      "Census_State_Name": "RAJASTHAN",
+      "Census_District_Name": "Jaipur",
+      "effective_wqi_2024": 155.58,
+      "corridor_betweenness": 0.14424,
+      "corridor_pagerank": 0.002357
+    },
+    {
+      "Census_State_Name": "MAHARASHTRA",
+      "Census_District_Name": "Jalgaon",
+      "effective_wqi_2024": 93.55,
+      "corridor_betweenness": 0.138,
+      "corridor_pagerank": 0.00244
+    },
+    {
+      "Census_State_Name": "CHHATTISGARH",
+      "Census_District_Name": "Bilaspur",
+      "effective_wqi_2024": 134.65,
+      "corridor_betweenness": 0.136175,
+      "corridor_pagerank": 0.0025
+    },
+    {
+      "Census_State_Name": "MAHARASHTRA",
+      "Census_District_Name": "Solapur",
+      "effective_wqi_2024": 126.47,
+      "corridor_betweenness": 0.134394,
+      "corridor_pagerank": 0.002707
+    },
+    {
+      "Census_State_Name": "MAHARASHTRA",
+      "Census_District_Name": "Nashik",
+      "effective_wqi_2024": 100.47,
+      "corridor_betweenness": 0.13015,
+      "corridor_pagerank": 0.002799
+    },
+    {
+      "Census_State_Name": "UTTAR PRADESH",
+      "Census_District_Name": "Kannauj",
+      "effective_wqi_2024": 104.06,
+      "corridor_betweenness": 0.129106,
+      "corridor_pagerank": 0.002003
+    },
+    {
+      "Census_State_Name": "UTTAR PRADESH",
+      "Census_District_Name": "Etawah",
+      "effective_wqi_2024": 140.11,
+      "corridor_betweenness": 0.128267,
+      "corridor_pagerank": 0.001944
+    },
+    {
+      "Census_State_Name": "KARNATAKA",
+      "Census_District_Name": "Tumkur",
+      "effective_wqi_2024": 96.47,
+      "corridor_betweenness": 0.11531,
+      "corridor_pagerank": 0.002381
+    }
+  ]
+}
