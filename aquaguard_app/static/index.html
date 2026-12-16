@@ -26,7 +26,7 @@
 
   <div class="app-shell">
     <!-- LEFT COLLAPSIBLE NAVIGATION DRAWER -->
-    <aside id="navDrawer" class="nav-drawer" aria-label="Primary Navigation">
+    <aside id="navDrawer" class="nav-drawer collapsed" aria-label="Primary Navigation">
       <div class="drawer-section-label">CORE EQUITY &amp; AI MODULES</div>
       <nav class="drawer-nav">
         <button class="drawer-item active" data-view="view-home">
@@ -85,38 +85,6 @@
           <div class="kpi-card">
             <span class="kpi-val">37</span>
             <span class="kpi-lbl">37 State Pollution Control Boards</span>
-          </div>
-        </div>
-
-        <div class="home-two-col">
-          <div class="card home-panel">
-            <div class="card-head">
-              <h3>Top 10 States with Largest Unmonitored District Gap</h3>
-              <span class="hint">Unmonitored vs. Monitored Districts</span>
-            </div>
-            <div class="chart-box">
-              <canvas id="homeGapChart"></canvas>
-            </div>
-          </div>
-
-          <div class="card home-panel">
-            <div class="card-head">
-              <h3>National Water Quality &amp; Gap Breakdown</h3>
-              <span class="hint">2024 CPCB Measured &amp; AI-Estimated Coverage</span>
-            </div>
-            <div class="table-wrap">
-              <table class="data-table summary-table">
-                <thead>
-                  <tr>
-                    <th>Water Quality / Monitoring Tier</th>
-                    <th>WQI Range</th>
-                    <th class="num">Districts</th>
-                    <th class="num">Share (of 640)</th>
-                  </tr>
-                </thead>
-                <tbody id="homeBreakdownBody"></tbody>
-              </table>
-            </div>
           </div>
         </div>
       </section>
@@ -216,20 +184,12 @@
             </div>
           </div>
 
-          <div class="forecaster-two-col">
-            <div class="card">
-              <h3>Top 3 Structural Risk Drivers</h3>
-              <p class="hint">Primary demographic, geographic, and hydrological factors driving the AI risk forecast for this unmonitored district.</p>
-              <ul id="fcDriversList" class="drivers-list"></ul>
+          <div class="card">
+            <div class="card-head">
+              <h3>Nearest Reference CPCB Station</h3>
+              <span id="fcNearestDist" class="mini-badge">—</span>
             </div>
-
-            <div class="card">
-              <div class="card-head">
-                <h3>Nearest Reference CPCB Station</h3>
-                <span id="fcNearestDist" class="mini-badge">—</span>
-              </div>
-              <div id="fcNearestDetails" class="nearest-box"></div>
-            </div>
+            <div id="fcNearestDetails" class="nearest-box"></div>
           </div>
         </div>
 
@@ -270,6 +230,16 @@
               </table>
             </div>
           </div>
+        </div>
+
+        <!-- EXPLAINABLE AI (XAI) RISK DRIVERS — ALL 640 DISTRICTS -->
+        <div id="fcXaiCard" class="card">
+          <div class="card-head">
+            <h3>Explainable AI (XAI) &mdash; Key Structural Risk Drivers</h3>
+            <span class="hint">Top 3 feature drivers &amp; WQI impact values</span>
+          </div>
+          <ul id="fcDriversList" class="drivers-list"></ul>
+          <p id="fcXaiReason" class="hint"></p>
         </div>
       </section>
 

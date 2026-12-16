@@ -371,7 +371,7 @@ INDEX_HTML = '''<!DOCTYPE html>
 
   <div class="app-shell">
     <!-- LEFT COLLAPSIBLE NAVIGATION DRAWER -->
-    <aside id="navDrawer" class="nav-drawer" aria-label="Primary Navigation">
+    <aside id="navDrawer" class="nav-drawer collapsed" aria-label="Primary Navigation">
       <div class="drawer-section-label">CORE EQUITY &amp; AI MODULES</div>
       <nav class="drawer-nav">
         <button class="drawer-item active" data-view="view-home">
@@ -430,38 +430,6 @@ INDEX_HTML = '''<!DOCTYPE html>
           <div class="kpi-card">
             <span class="kpi-val">37</span>
             <span class="kpi-lbl">37 State Pollution Control Boards</span>
-          </div>
-        </div>
-
-        <div class="home-two-col">
-          <div class="card home-panel">
-            <div class="card-head">
-              <h3>Top 10 States with Largest Unmonitored District Gap</h3>
-              <span class="hint">Unmonitored vs. Monitored Districts</span>
-            </div>
-            <div class="chart-box">
-              <canvas id="homeGapChart"></canvas>
-            </div>
-          </div>
-
-          <div class="card home-panel">
-            <div class="card-head">
-              <h3>National Water Quality &amp; Gap Breakdown</h3>
-              <span class="hint">2024 CPCB Measured &amp; AI-Estimated Coverage</span>
-            </div>
-            <div class="table-wrap">
-              <table class="data-table summary-table">
-                <thead>
-                  <tr>
-                    <th>Water Quality / Monitoring Tier</th>
-                    <th>WQI Range</th>
-                    <th class="num">Districts</th>
-                    <th class="num">Share (of 640)</th>
-                  </tr>
-                </thead>
-                <tbody id="homeBreakdownBody"></tbody>
-              </table>
-            </div>
           </div>
         </div>
       </section>
@@ -561,20 +529,12 @@ INDEX_HTML = '''<!DOCTYPE html>
             </div>
           </div>
 
-          <div class="forecaster-two-col">
-            <div class="card">
-              <h3>Top 3 Structural Risk Drivers</h3>
-              <p class="hint">Primary demographic, geographic, and hydrological factors driving the AI risk forecast for this unmonitored district.</p>
-              <ul id="fcDriversList" class="drivers-list"></ul>
+          <div class="card">
+            <div class="card-head">
+              <h3>Nearest Reference CPCB Station</h3>
+              <span id="fcNearestDist" class="mini-badge">—</span>
             </div>
-
-            <div class="card">
-              <div class="card-head">
-                <h3>Nearest Reference CPCB Station</h3>
-                <span id="fcNearestDist" class="mini-badge">—</span>
-              </div>
-              <div id="fcNearestDetails" class="nearest-box"></div>
-            </div>
+            <div id="fcNearestDetails" class="nearest-box"></div>
           </div>
         </div>
 
@@ -615,6 +575,16 @@ INDEX_HTML = '''<!DOCTYPE html>
               </table>
             </div>
           </div>
+        </div>
+
+        <!-- EXPLAINABLE AI (XAI) RISK DRIVERS — ALL 640 DISTRICTS -->
+        <div id="fcXaiCard" class="card">
+          <div class="card-head">
+            <h3>Explainable AI (XAI) &mdash; Key Structural Risk Drivers</h3>
+            <span class="hint">Top 3 feature drivers &amp; WQI impact values</span>
+          </div>
+          <ul id="fcDriversList" class="drivers-list"></ul>
+          <p id="fcXaiReason" class="hint"></p>
         </div>
       </section>
 
@@ -1098,7 +1068,6 @@ let plannerTileLayer = null;
 let plannerExistingLayer = null;
 let plannerNewLayer = null;
 
-let homeGapChart = null;
 let paretoChart = null;
 
 const ESRI_DARK = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}";
@@ -1162,112 +1131,8 @@ function chartColors() {
 }
 
 /* =========================================================================
-   VIEW 1: HOME — NATIONAL GAP OVERVIEW
+   VIEW 1: HOME — NATIONAL GAP OVERVIEW (MINIMAL BUTTON-FREE)
    ========================================================================= */
-function renderHomeOverview() {
-  const byState = {};
-  districtsData.forEach(d => {
-    const st = d.Census_State_Name;
-    if (!byState[st]) byState[st] = { state: st, monitored: 0, unmonitored: 0 };
-    if (d.wqi_2024 !== null && d.wqi_2024 !== undefined) byState[st].monitored += 1;
-    else byState[st].unmonitored += 1;
-  });
-
-  const top10 = Object.values(byState)
-    .sort((a, b) => b.unmonitored - a.unmonitored || b.monitored - a.monitored)
-    .slice(0, 10);
-
-  const cc = chartColors();
-  const ctx = document.getElementById("homeGapChart").getContext("2d");
-  if (homeGapChart) homeGapChart.destroy();
-  homeGapChart = new Chart(ctx, {
-    type: "bar",
-    data: {
-      labels: top10.map(r => r.state),
-      datasets: [
-        {
-          label: "Unmonitored Gap Districts",
-          data: top10.map(r => r.unmonitored),
-          backgroundColor: "#f97316",
-          borderRadius: 3,
-        },
-        {
-          label: "Monitored Districts",
-          data: top10.map(r => r.monitored),
-          backgroundColor: "#22c55e",
-          borderRadius: 3,
-        },
-      ],
-    },
-    options: {
-      indexAxis: "y",
-      responsive: true,
-      maintainAspectRatio: false,
-      plugins: {
-        legend: { labels: { color: cc.text, boxWidth: 12 } },
-      },
-      scales: {
-        x: {
-          stacked: true,
-          ticks: { color: cc.text },
-          grid: { color: cc.grid },
-          title: { display: true, text: "Number of Districts", color: cc.text },
-        },
-        y: {
-          stacked: true,
-          ticks: { color: cc.text, font: { size: 11 } },
-          grid: { display: false },
-        },
-      },
-    },
-  });
-
-  const total = districtsData.length || 640;
-  let compliant = 0;
-  let moderate = 0;
-  let high = 0;
-  let critical = 0;
-  let unmonHighRisk = 0;
-
-  districtsData.forEach(d => {
-    const w = d.effective_wqi_2024;
-    if (w !== null && w !== undefined) {
-      if (w <= 50) compliant += 1;
-      else if (w <= 80) moderate += 1;
-      else if (w <= 120) high += 1;
-      else critical += 1;
-    }
-    if ((d.wqi_2024 === null || d.wqi_2024 === undefined) && d.pred_wqi_2024 !== null && d.pred_wqi_2024 > 80) {
-      unmonHighRisk += 1;
-    }
-  });
-
-  const pct = n => `${((n / total) * 100).toFixed(1)}%`;
-  const rows = [
-    { label: "Compliant", range: "≤ 50 WQI", count: compliant, color: "#22c55e", highlight: false },
-    { label: "Moderate", range: "51 – 80 WQI", count: moderate, color: "#eab308", highlight: false },
-    { label: "High", range: "81 – 120 WQI", count: high, color: "#f97316", highlight: false },
-    { label: "Critical", range: "> 120 WQI", count: critical, color: "#ef4444", highlight: false },
-    {
-      label: "Unmonitored High-Risk Forecast",
-      range: "> 80 AI WQI",
-      count: unmonHighRisk,
-      color: "#f97316",
-      highlight: true,
-    },
-  ];
-
-  document.getElementById("homeBreakdownBody").innerHTML = rows
-    .map(
-      r => `<tr class="${r.highlight ? "row-highlight" : ""}">
-        <td><span class="tier-dot" style="background:${r.color}"></span>${r.label}</td>
-        <td>${r.range}</td>
-        <td class="num">${r.count}</td>
-        <td class="num">${pct(r.count)}</td>
-      </tr>`
-    )
-    .join("");
-}
 
 /* =========================================================================
    VIEW 2: MONITORING EQUITY GAP & HOTSPOTS MAP
@@ -1445,6 +1310,16 @@ function renderForecasterDistrict(d) {
   const unmonPanel = document.getElementById("unmonitoredPanel");
   const monPanel = document.getElementById("monitoredPanel");
 
+  // Explainable AI (XAI) Key Structural Risk Drivers — rendered for ALL 640 districts
+  const rawDrivers = (d.top3_risk_drivers || "").split(";").map(s => s.trim()).filter(Boolean);
+  document.getElementById("fcDriversList").innerHTML = rawDrivers.length
+    ? rawDrivers
+        .slice(0, 3)
+        .map((drv, idx) => `<li><span><span class="driver-rank">#${idx + 1}</span>${drv}</span></li>`)
+        .join("")
+    : `<li><span>Driver breakdown unavailable for this district.</span></li>`;
+  document.getElementById("fcXaiReason").textContent = d.xai_reason_en || "";
+
   if (!isMon) {
     unmonPanel.classList.remove("hidden");
     monPanel.classList.add("hidden");
@@ -1459,14 +1334,6 @@ function renderForecasterDistrict(d) {
     document.getElementById("fcPredInterval").textContent = `${low90} – ${high90}`;
 
     document.getElementById("fcConfTier").textContent = cleanConfidenceLabel(d.aoa_reliability_tier);
-
-    const rawDrivers = (d.top3_risk_drivers || "").split(";").map(s => s.trim()).filter(Boolean);
-    document.getElementById("fcDriversList").innerHTML = rawDrivers.length
-      ? rawDrivers
-          .slice(0, 3)
-          .map((drv, idx) => `<li><span><span class="driver-rank">#${idx + 1}</span>${drv}</span></li>`)
-          .join("")
-      : `<li><span>Driver breakdown unavailable for this district.</span></li>`;
 
     const refSt = stationsData.find(s => s.station_code === d.nearest_station_code);
     document.getElementById("fcNearestDist").textContent =
@@ -1672,9 +1539,6 @@ async function init() {
   });
   auditSummary = aud;
 
-  // Render Home Overview
-  renderHomeOverview();
-
   // Initialize Gap & Hotspots Map (Dark Mode Default: Esri World_Dark_Gray_Base)
   hotspotsMap = L.map("hotspotsMap", { preferCanvas: true }).setView([22.5, 79.0], 5);
   hotspotsTileLayer = createBasemapLayer(isDark).addTo(hotspotsMap);
@@ -1732,7 +1596,6 @@ async function init() {
     document.body.classList.toggle("theme-light", !isDark);
     document.getElementById("themeToggle").textContent = isDark ? "Light" : "Dark";
     syncMapBasemaps();
-    renderHomeOverview();
     updatePlannerView();
   });
 
