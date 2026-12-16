@@ -3,340 +3,325 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AquaGuard AI — National Surface Water Intelligence</title>
+  <title>India SDG 6 Water Quality &amp; Monitoring Equity Gap Analyzer</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body class="theme-dark">
   <header class="topbar">
-    <div class="brand">
-      <span class="brand-dot"></span>
-      <div>
-        <h1>AquaGuard AI</h1>
-        <p>National Surface Water Intelligence &amp; Citizen Decision Platform</p>
+    <div class="brand-group">
+      <button id="drawerToggle" class="hamburger-btn" aria-label="Toggle Navigation" title="Navigation Menu">&#9776;</button>
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <div>
+          <h1>India SDG 6 Water Quality &amp; Monitoring Equity Gap Analyzer</h1>
+          <p>National Surface Water Monitoring Disparity, Spatial Risk Forecasting &amp; Network Optimization</p>
+        </div>
       </div>
     </div>
-    <nav class="topnav" aria-label="Primary Navigation">
-      <button class="nav-btn active" data-view="view-home">Home</button>
-      <button class="nav-btn" data-view="view-advisor">District &amp; Farmer Advisor</button>
-      <button class="nav-btn" data-view="view-hotspots">Hotspots &amp; Cleanup Map</button>
-      <button class="nav-btn" data-view="view-planner">Station Planner</button>
-      <button class="nav-btn" data-view="view-reporter">Citizen Reporter</button>
-    </nav>
     <div class="topbar-actions">
-      <div class="lang-switch" role="group" aria-label="Language">
-        <button class="lang-btn active" data-lang="en">English</button>
-        <button class="lang-btn" data-lang="kn">ಕನ್ನಡ</button>
-        <button class="lang-btn" data-lang="hi">हिन्दी</button>
-      </div>
-      <button id="themeToggle" class="btn-outline">Light</button>
+      <button id="themeToggle" class="btn-outline" aria-label="Toggle Dark / Light Theme">Light</button>
     </div>
   </header>
 
-  <main class="views-container">
-    <!-- VIEW 1: HOME -->
-    <section id="view-home" class="view active">
-      <div class="hero-card">
-        <div class="hero-text">
-          <h2>Actionable River &amp; Surface Water Intelligence for Every Indian District</h2>
-          <p>Instant water quality status, crop irrigation safety, household treatment guidance, and official State Pollution Control Board reporting across all 640 districts.</p>
-          <div class="hero-ctas">
-            <button id="ctaCheckDistrict" class="btn-primary">Check Your District</button>
-            <button id="ctaReportIssue" class="btn-outline">Report Water Issue</button>
-          </div>
-          <div class="watchlist-bar">
-            <span class="wl-label">My Watched Districts:</span>
-            <div id="watchlistChips" class="watchlist-chips"></div>
-          </div>
-        </div>
-        <div class="kpi-grid">
-          <div class="kpi-card"><span class="kpi-val">640</span><span class="kpi-lbl">Districts Covered</span></div>
-          <div class="kpi-card"><span class="kpi-val">1,402</span><span class="kpi-lbl">Active CPCB Stations</span></div>
-          <div class="kpi-card"><span class="kpi-val">272</span><span class="kpi-lbl">Unmonitored Districts Forecasted</span></div>
-          <div class="kpi-card"><span class="kpi-val">37</span><span class="kpi-lbl">State Pollution Boards Linked</span></div>
-        </div>
-      </div>
+  <div class="app-shell">
+    <!-- LEFT COLLAPSIBLE NAVIGATION DRAWER -->
+    <aside id="navDrawer" class="nav-drawer" aria-label="Primary Navigation">
+      <div class="drawer-section-label">CORE EQUITY &amp; AI MODULES</div>
+      <nav class="drawer-nav">
+        <button class="drawer-item active" data-view="view-home">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+          <span>Home — National Gap Overview</span>
+        </button>
+        <button class="drawer-item" data-view="view-gap-map">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polygon points="1 6 8 3 16 6 23 3 23 18 16 21 8 18 1 21 1 6"/><line x1="8" y1="3" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="21"/></svg>
+          <span>Monitoring Equity Gap Map</span>
+        </button>
+        <button class="drawer-item" data-view="view-forecaster">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 7 6 10.5 6 14a6 6 0 0 0 12 0c0-3.5-2-7-6-12z"/></svg>
+          <span>AI Unmonitored Risk Forecaster</span>
+        </button>
+        <button class="drawer-item" data-view="view-optimizer">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+          <span>Gap-Closure Station Optimizer</span>
+        </button>
+      </nav>
 
-      <div class="home-grid">
-        <div class="card map-card-home">
-          <div class="card-head">
-            <h3>National Water Quality Overview (2024)</h3>
-            <span class="hint">Click any district to inspect</span>
-          </div>
-          <div id="homeMap" class="map-box-home"></div>
-        </div>
-        <div class="launch-grid">
-          <div class="launch-card" data-goto="view-advisor">
-            <h3>District &amp; Farmer Advisor</h3>
-            <p>Location-only lookup with crop salinity grades, household safety, and voice companion in English, Kannada, and Hindi.</p>
-            <span class="launch-link">Open Advisor &rarr;</span>
-          </div>
-          <div class="launch-card" data-goto="view-hotspots">
-            <h3>Hotspots &amp; Cleanup Map</h3>
-            <p>Explore confirmed pollution clusters, localized river hotspots, 1,402 station source types, and regional cleanup simulations.</p>
-            <span class="launch-link">Explore Map &rarr;</span>
-          </div>
-          <div class="launch-card" data-goto="view-planner">
-            <h3>Smart Station Planner</h3>
-            <p>Optimize where to deploy 5 to 50 new monitoring stations balancing population exposure and underserved districts.</p>
-            <span class="launch-link">Plan Expansion &rarr;</span>
-          </div>
-          <div class="launch-card" data-goto="view-reporter">
-            <h3>Citizen Concern Reporter</h3>
-            <p>Log field pollution observations, compare against nearest CPCB lab records, and print an official SPCB complaint letter.</p>
-            <span class="launch-link">Report Issue &rarr;</span>
-          </div>
-        </div>
-      </div>
-    </section>
+      <div class="drawer-divider"></div>
+      <div class="drawer-section-label">SUPPORTING FIELD MODULES</div>
+      <div id="supportingModulesSlot" class="drawer-nav"></div>
+    </aside>
 
-    <!-- VIEW 2: DISTRICT & FARMER ADVISOR -->
-    <section id="view-advisor" class="view">
-      <div class="advisor-controls card">
-        <div class="control-row">
-          <div class="field-grp">
-            <label for="advState">State / UT</label>
-            <select id="advState"></select>
-          </div>
-          <div class="field-grp">
-            <label for="advDistrict">District</label>
-            <select id="advDistrict"></select>
-          </div>
-          <div class="advisor-btns">
-            <button id="saveWatchlistBtn" class="btn-outline">+ Save to Watchlist</button>
-            <button id="toggleCompareBtn" class="btn-outline">Compare With Another District</button>
-          </div>
-        </div>
-        <div id="compareControls" class="control-row hidden">
-          <div class="field-grp">
-            <label for="cmpState">Compare State / UT</label>
-            <select id="cmpState"></select>
-          </div>
-          <div class="field-grp">
-            <label for="cmpDistrict">Compare District</label>
-            <select id="cmpDistrict"></select>
-          </div>
-        </div>
-      </div>
-
-      <div id="advisorColumns" class="advisor-grid">
-        <div class="advisor-col" id="primaryCol">
-          <div class="card">
-            <div class="dist-header">
-              <div>
-                <h2 id="advTitle">Select a District</h2>
-                <p id="advSubtitle" class="hint">—</p>
-              </div>
-              <div class="wqi-badge" id="advWqiBadge">—</div>
+    <main class="views-container">
+      <!-- VIEW 1: HOME — NATIONAL GAP OVERVIEW (STRICTLY ZERO BUTTONS) -->
+      <section id="view-home" class="view active">
+        <div class="exec-header card">
+          <div class="exec-title-row">
+            <div>
+              <span class="gov-kicker">CENTRAL POLLUTION CONTROL BOARD (CPCB) &bull; NWMP 2024 NATIONAL ASSESSMENT</span>
+              <h2>National Surface Water Monitoring Coverage &amp; Equity Gap Summary</h2>
             </div>
-            <div class="badges-row" id="advBadges"></div>
-          </div>
-
-          <div class="card voice-card">
-            <div class="voice-header">
-              <h3>AI Voice &amp; Alert Companion</h3>
-              <div class="voice-btns">
-                <button id="speakBtn" class="btn-small">🔊 Speak</button>
-                <button id="micBtn" class="btn-small">🎤 Ask</button>
-                <button id="copyAlertBtn" class="btn-small">📋 Copy Citizen/Farmer Alert</button>
-              </div>
-            </div>
-            <p id="voiceNotice" class="hint hidden"></p>
-            <div class="quick-chips">
-              <button class="chip" data-q="crops">Safe for crops?</button>
-              <button class="chip" data-q="bathing">Safe for bathing?</button>
-              <button class="chip" data-q="treatment">What treatment is needed?</button>
-              <button class="chip" data-q="station">Nearest station?</button>
-            </div>
-            <div class="ask-row">
-              <input type="text" id="voiceInput" placeholder="Ask about crops, bathing, treatment, or nearest station..." />
-              <button id="askBtn" class="btn-small">Ask</button>
-            </div>
-            <p id="voiceAnswer" class="voice-answer">Select a district or click a quick question above.</p>
-          </div>
-
-          <div class="advisor-cards-2col">
-            <div class="card">
-              <h3>Water Quality Status</h3>
-              <p id="txtWaterSummary">—</p>
-            </div>
-            <div class="card">
-              <h3>Farmer Irrigation &amp; Crop Prescription</h3>
-              <p class="tier-pill" id="irrTier">—</p>
-              <p id="txtFarmerAdvice">—</p>
-            </div>
-            <div class="card">
-              <h3>Public Health &amp; Household Treatment</h3>
-              <p class="tier-pill" id="healthTier">—</p>
-              <p id="txtHealthAdvice">—</p>
-            </div>
-            <div class="card">
-              <h3>Top Risk Drivers &amp; Civic Action</h3>
-              <p id="txtXaiReason">—</p>
-            </div>
+            <span class="status-pill">Baseline Year: 2024 &bull; All-India District Coverage</span>
           </div>
         </div>
 
-        <div class="advisor-col hidden" id="compareCol">
-          <div class="card">
-            <div class="dist-header">
-              <div>
-                <h2 id="cmpTitle">Comparison District</h2>
-                <p id="cmpSubtitle" class="hint">—</p>
-              </div>
-              <div class="wqi-badge" id="cmpWqiBadge">—</div>
-            </div>
-            <div class="badges-row" id="cmpBadges"></div>
+        <div class="kpi-row-5">
+          <div class="kpi-card">
+            <span class="kpi-val">640</span>
+            <span class="kpi-lbl">640 Total Districts</span>
           </div>
-          <div class="card">
-            <h3>Water Quality Status</h3>
-            <p id="cmpWaterSummary">—</p>
+          <div class="kpi-card kpi-monitored">
+            <span class="kpi-val">368</span>
+            <span class="kpi-lbl">368 Monitored Districts (57.5%)</span>
           </div>
-          <div class="card">
-            <h3>Farmer Irrigation &amp; Crop Prescription</h3>
-            <p class="tier-pill" id="cmpIrrTier">—</p>
-            <p id="cmpFarmerAdvice">—</p>
+          <div class="kpi-card kpi-gap">
+            <span class="kpi-val">272</span>
+            <span class="kpi-lbl">272 Unmonitored Gap Districts (42.5% Blind Spot)</span>
           </div>
-          <div class="card">
-            <h3>Public Health &amp; Household Treatment</h3>
-            <p class="tier-pill" id="cmpHealthTier">—</p>
-            <p id="cmpHealthAdvice">—</p>
+          <div class="kpi-card">
+            <span class="kpi-val">1,402</span>
+            <span class="kpi-lbl">1,402 Active CPCB Stations</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-val">37</span>
+            <span class="kpi-lbl">37 State Pollution Control Boards</span>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- VIEW 3: HOTSPOTS & CLEANUP MAP -->
-    <section id="view-hotspots" class="view">
-      <div class="split-map-layout">
-        <aside class="side-controls">
-          <div class="card">
-            <h3>Map Layers</h3>
-            <div class="radio-group">
-              <label><input type="radio" name="hotspotLayer" value="wqi" checked /> 2024 Water Quality</label>
-              <label><input type="radio" name="hotspotLayer" value="lisa" /> Confirmed Pollution Hotspots</label>
-              <label><input type="radio" name="hotspotLayer" value="maup" /> Localized River Hotspots</label>
-              <label><input type="radio" name="hotspotLayer" value="corridors" /> High-Risk River Corridors</label>
+        <div class="home-two-col">
+          <div class="card home-panel">
+            <div class="card-head">
+              <h3>Top 10 States with Largest Unmonitored District Gap</h3>
+              <span class="hint">Unmonitored vs. Monitored Districts</span>
             </div>
-            <label class="checkbox-row"><input type="checkbox" id="toggleStations" /> 1,402 Station Source Types</label>
-          </div>
-
-          <div class="card">
-            <h3>Timeline Snapshot</h3>
-            <div class="timeline-btns">
-              <button class="tl-btn" data-yr="2019">2019</button>
-              <button class="tl-btn" data-yr="2022">2022</button>
-              <button class="tl-btn active" data-yr="2024">2024</button>
-              <button class="tl-btn" data-yr="ai">AI Forecast</button>
+            <div class="chart-box">
+              <canvas id="homeGapChart"></canvas>
             </div>
           </div>
 
-          <div class="card">
-            <h3>Regional Cleanup Simulator</h3>
-            <label for="shockSlider">Local Pollution Reduction: <strong id="shockLabel">0%</strong></label>
-            <input type="range" id="shockSlider" min="-30" max="0" step="10" value="0" />
-            <p class="hint">Estimates downstream &amp; neighboring water quality gains from local pollution reduction in the selected district.</p>
-            <p id="hotspotSelectedInfo" class="hint"></p>
-          </div>
-        </aside>
-        <div class="full-map-wrap">
-          <div id="hotspotsMap" class="full-map"></div>
-          <div class="map-legend" id="hotspotsLegend"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- VIEW 4: SMART STATION PLANNER -->
-    <section id="view-planner" class="view">
-      <div class="planner-layout">
-        <div class="planner-left">
-          <div class="card">
-            <h3>Expansion Parameters</h3>
-            <label for="budgetSlider">New Station Budget: <strong id="budgetVal">15</strong> stations</label>
-            <input type="range" id="budgetSlider" min="5" max="50" step="1" value="15" />
-            <label for="alphaSlider">Efficiency vs. Equity Priority: <strong id="alphaVal">0.50</strong></label>
-            <input type="range" id="alphaSlider" min="0" max="1" step="0.25" value="0.5" />
-            <p class="hint">0.00 prioritizes population exposure; 1.00 prioritizes underserved states &amp; low-data districts.</p>
-          </div>
-          <div class="card">
-            <h3>Coverage Gain (Optimized vs. Standard Ranking)</h3>
-            <canvas id="paretoChart" height="170"></canvas>
-          </div>
-          <div class="card">
-            <h3>Recommended Priority Districts</h3>
-            <div class="table-scroll">
-              <table class="data-table">
-                <thead><tr><th>#</th><th>District</th><th>State</th><th>Est. WQI</th><th>Confidence</th></tr></thead>
-                <tbody id="plannerTableBody"></tbody>
+          <div class="card home-panel">
+            <div class="card-head">
+              <h3>National Water Quality &amp; Gap Breakdown</h3>
+              <span class="hint">2024 CPCB Measured &amp; AI-Estimated Coverage</span>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table summary-table">
+                <thead>
+                  <tr>
+                    <th>Water Quality / Monitoring Tier</th>
+                    <th>WQI Range</th>
+                    <th class="num">Districts</th>
+                    <th class="num">Share (of 640)</th>
+                  </tr>
+                </thead>
+                <tbody id="homeBreakdownBody"></tbody>
               </table>
             </div>
           </div>
         </div>
-        <div class="full-map-wrap">
-          <div id="plannerMap" class="full-map"></div>
-          <div class="map-legend">
-            <strong>Monitoring Expansion Map</strong><br/>
-            🔵 Recommended New Station &nbsp;|&nbsp; ⚪ Existing CPCB Station
+      </section>
+
+      <!-- VIEW 2: MONITORING EQUITY GAP & HOTSPOTS MAP -->
+      <section id="view-gap-map" class="view">
+        <div class="split-map-layout">
+          <aside class="side-controls">
+            <div class="card">
+              <h3>Map Layers</h3>
+              <div class="radio-group">
+                <label><input type="radio" name="hotspotLayer" value="gap" checked /> Monitoring Equity Gap (368 Monitored vs. 272 Unmonitored Blind Spots)</label>
+                <label><input type="radio" name="hotspotLayer" value="wqi" /> 2024 Water Quality Index (WQI)</label>
+                <label><input type="radio" name="hotspotLayer" value="hotspots" /> Confirmed Pollution Hotspots</label>
+                <label><input type="radio" name="hotspotLayer" value="localized" /> Localized River Hotspots (134 Districts)</label>
+              </div>
+              <div class="layer-divider"></div>
+              <label class="checkbox-row"><input type="checkbox" id="toggleStations" /> 1,402 Station Pollution Source Types</label>
+            </div>
+
+            <div class="card">
+              <h3>Timeline Snapshot</h3>
+              <div class="timeline-btns">
+                <button class="tl-btn" data-yr="2019">2019</button>
+                <button class="tl-btn" data-yr="2022">2022</button>
+                <button class="tl-btn active" data-yr="2024">2024</button>
+                <button class="tl-btn" data-yr="ai">AI Forecast</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Regional Cleanup Impact Simulator</h3>
+              <label for="shockSlider">Local Pollution Reduction: <strong id="shockLabel">0%</strong></label>
+              <input type="range" id="shockSlider" min="-30" max="0" step="10" value="0" />
+              <p class="hint">Click any monitored district on the map, then adjust reduction (-10% to -30%) to estimate downstream &amp; neighboring WQI improvement.</p>
+              <div id="hotspotSelectedInfo" class="sim-readout">Click a district on the map to simulate regional cleanup impact.</div>
+            </div>
+          </aside>
+
+          <div class="full-map-wrap">
+            <div id="hotspotsMap" class="full-map"></div>
+            <div class="map-legend" id="hotspotsLegend"></div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- VIEW 5: CITIZEN CONCERN REPORTER -->
-    <section id="view-reporter" class="view">
-      <div class="reporter-layout">
-        <div class="card reporter-form">
-          <h3>Citizen Water Concern Reporter</h3>
-          <p class="hint">Click anywhere on the map or choose a district below to log an observation.</p>
+      <!-- VIEW 3: AI UNMONITORED RISK FORECASTER -->
+      <section id="view-forecaster" class="view">
+        <div class="card forecaster-controls">
           <div class="control-row">
             <div class="field-grp">
-              <label for="repState">State / UT</label>
-              <select id="repState"></select>
+              <label for="fcState">State / UT</label>
+              <select id="fcState"></select>
             </div>
             <div class="field-grp">
-              <label for="repDistrict">District</label>
-              <select id="repDistrict"></select>
+              <label for="fcDistrict">District</label>
+              <select id="fcDistrict"></select>
+            </div>
+            <div class="filter-toggle-grp" role="group" aria-label="District Coverage Filter">
+              <button id="filterAllBtn" class="filter-btn active" data-filter="all">All 640 Districts</button>
+              <button id="filterGapBtn" class="filter-btn" data-filter="unmonitored">272 Unmonitored Gap Districts Only</button>
             </div>
           </div>
-          <div class="coord-row">
-            <div class="field-grp"><label>Latitude</label><input type="number" step="0.0001" id="repLat" value="20.5937" /></div>
-            <div class="field-grp"><label>Longitude</label><input type="number" step="0.0001" id="repLon" value="78.9629" /></div>
-          </div>
-          <label for="repConcern">Observed Issue</label>
-          <select id="repConcern">
-            <option>Sewage Discharge</option>
-            <option>Chemical Foam/Odor</option>
-            <option>Fish Mortality</option>
-            <option>Discolored Water</option>
-          </select>
-          <label for="repObserver">Citizen Name</label>
-          <input type="text" id="repObserver" placeholder="Optional name" />
-          <label for="repNotes">Field Observation Notes</label>
-          <textarea id="repNotes" rows="3" placeholder="Describe discharge, odor, or landmark..."></textarea>
-          <button id="submitReportBtn" class="btn-primary full-width">Generate Case &amp; Compare with CPCB Lab</button>
         </div>
 
-        <div class="reporter-right">
-          <div class="card">
-            <h3>Click Map to Pin Location</h3>
-            <div id="reporterMap" class="reporter-map"></div>
-          </div>
-          <div id="reportPreviewCard" class="card hidden">
-            <h3>Official SPCB Case Comparison (<span id="repCaseId"></span>)</h3>
-            <div id="reportPreviewBody" class="compare-boxes"></div>
-            <div class="hero-ctas">
-              <button id="printComplaintBtn" class="btn-primary">Print / Save as PDF Official SPCB Complaint Letter</button>
-              <button id="downloadComplaintBtn" class="btn-outline">Download (.html)</button>
+        <div class="card dist-banner-card">
+          <div class="dist-header">
+            <div>
+              <h2 id="fcTitle">Select a District</h2>
+              <p id="fcSubtitle" class="hint">—</p>
+            </div>
+            <div class="wqi-pill-wrap">
+              <span id="fcModeBadge" class="mode-badge">—</span>
+              <div class="wqi-badge" id="fcWqiBadge">—</div>
             </div>
           </div>
-          <div class="card">
-            <h3>Recent Citizen Reports (Saved Locally)</h3>
-            <div id="reportHistory" class="history-list"></div>
+          <div class="badges-row" id="fcBadges"></div>
+        </div>
+
+        <!-- UNMONITORED GAP DISTRICT MODE -->
+        <div id="unmonitoredPanel" class="forecaster-mode-panel hidden">
+          <div class="kpi-row-3">
+            <div class="card metric-card">
+              <span class="metric-lbl">AI-Predicted 2024 WQI</span>
+              <span class="metric-val" id="fcPredWqi">—</span>
+              <span class="hint" id="fcPredTier">—</span>
+            </div>
+            <div class="card metric-card">
+              <span class="metric-lbl">90% Prediction Interval</span>
+              <span class="metric-val" id="fcPredInterval">—</span>
+              <span class="hint">Estimated uncertainty range around forecast</span>
+            </div>
+            <div class="card metric-card">
+              <span class="metric-lbl">Prediction Confidence Tier</span>
+              <span class="metric-val" id="fcConfTier">—</span>
+              <span class="hint">Based on similarity to monitored districts</span>
+            </div>
+          </div>
+
+          <div class="forecaster-two-col">
+            <div class="card">
+              <h3>Top 3 Structural Risk Drivers</h3>
+              <p class="hint">Primary demographic, geographic, and hydrological factors driving the AI risk forecast for this unmonitored district.</p>
+              <ul id="fcDriversList" class="drivers-list"></ul>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <h3>Nearest Reference CPCB Station</h3>
+                <span id="fcNearestDist" class="mini-badge">—</span>
+              </div>
+              <div id="fcNearestDetails" class="nearest-box"></div>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
-  </main>
+
+        <!-- MONITORED DISTRICT MODE -->
+        <div id="monitoredPanel" class="forecaster-mode-panel hidden">
+          <div class="forecaster-two-col">
+            <div class="card">
+              <div class="card-head">
+                <h3>Measured 2024 CPCB Water Quality Parameters</h3>
+                <span id="fcMeasuredTag" class="hint">—</span>
+              </div>
+              <div id="fcParamGrid" class="param-grid"></div>
+            </div>
+
+            <div class="card">
+              <h3>Dominant Pollution Source Profile</h3>
+              <div id="fcSourceProfile" class="source-profile-box"></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 id="fcStationsTitle">Active CPCB Monitoring Stations</h3>
+            <div class="table-scroll">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Code</th>
+                    <th>Station &amp; River</th>
+                    <th>WQI</th>
+                    <th>DO (mg/L)</th>
+                    <th>BOD (mg/L)</th>
+                    <th>pH</th>
+                    <th>EC (µmhos/cm)</th>
+                    <th>Source Profile</th>
+                  </tr>
+                </thead>
+                <tbody id="fcStationsBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 4: GAP-CLOSURE STATION OPTIMIZER -->
+      <section id="view-optimizer" class="view">
+        <div class="planner-layout">
+          <div class="planner-left">
+            <div class="card">
+              <h3>Expansion Parameters</h3>
+              <label for="budgetSlider">New Station Budget: <strong id="budgetVal">15</strong> stations</label>
+              <input type="range" id="budgetSlider" min="5" max="50" step="1" value="15" />
+              <label for="alphaSlider">Efficiency vs. Equity Priority: <strong id="alphaVal">0.50</strong></label>
+              <input type="range" id="alphaSlider" min="0" max="1" step="0.25" value="0.5" />
+              <p class="hint">0.00 prioritizes population exposure; 1.00 prioritizes underserved equity gap districts.</p>
+            </div>
+
+            <div class="card">
+              <h3>Coverage Gain (Optimized Network vs. Standard Ranking)</h3>
+              <canvas id="paretoChart" height="175"></canvas>
+            </div>
+
+            <div class="card">
+              <h3>Ranked Priority Unmonitored Districts</h3>
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>#</th>
+                      <th>District</th>
+                      <th>State</th>
+                      <th>Est. WQI</th>
+                      <th>Confidence</th>
+                    </tr>
+                  </thead>
+                  <tbody id="plannerTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="full-map-wrap">
+            <div id="plannerMap" class="full-map"></div>
+            <div class="map-legend">
+              <strong>Gap-Closure Network Map</strong><br/>
+              <span class="leg-dot leg-new"></span> Optimal New Station &nbsp;|&nbsp;
+              <span class="leg-dot leg-existing"></span> Existing CPCB Station (1,402)
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>

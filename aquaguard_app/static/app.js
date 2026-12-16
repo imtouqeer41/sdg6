@@ -1,23 +1,54 @@
-let districtsData = [], districtsByKey = {}, stationsData = [], milpSchedules = {}, sarLeontief = {}, auditSummary = {};
-let currentLang = "en", currentLayer = "wqi", currentTimeline = "2024", currentShock = 0;
-let selectedKey = null, compareKey = null, isDark = true, paretoChart = null, lastComplaintPayload = null;
-let homeMap, homeLayer, homeTile;
-let hotspotsMap, hotspotsLayer, hotspotsTile, stationLayer;
-let plannerMap, plannerTile, plannerExistingLayer, plannerNewLayer;
-let reporterMap, reporterTile, reporterPin;
+let districtsData = [];
+let districtsByKey = {};
+let stationsData = [];
+let milpSchedules = {};
+let sarLeontief = {};
+let auditSummary = {};
+
+let isDark = true;
+let currentLayer = "gap";
+let currentTimeline = "2024";
+let currentShock = 0;
+let selectedKey = null;
+let forecasterFilter = "all";
+
+let indiaBounds = null;
+let hotspotsMap = null;
+let hotspotsTileLayer = null;
+let hotspotsLayer = null;
+let stationLayer = null;
+
+let plannerMap = null;
+let plannerTileLayer = null;
+let plannerExistingLayer = null;
+let plannerNewLayer = null;
+
+let homeGapChart = null;
+let paretoChart = null;
 
 const ESRI_DARK = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}";
-const ESRI_LIGHT = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}";
-const OSM_FALLBACK = "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png";
+const ESRI_LIGHT = "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}";
 
-function keyOf(sc, dc) { return `${String(sc).padStart(2, "0")}_${String(dc).padStart(3, "0")}`; }
+function keyOf(sc, dc) {
+  return `${String(sc).padStart(2, "0")}_${String(dc).padStart(3, "0")}`;
+}
 
 function wqiColor(v) {
-  if (v === null || v === undefined || Number.isNaN(v)) return "#334155";
-  if (v <= 50) return "#22c55e";
-  if (v <= 80) return "#eab308";
-  if (v <= 120) return "#f97316";
+  if (v === null || v === undefined || Number.isNaN(Number(v))) return "#334155";
+  const n = Number(v);
+  if (n <= 50) return "#22c55e";
+  if (n <= 80) return "#eab308";
+  if (n <= 120) return "#f97316";
   return "#ef4444";
+}
+
+function wqiTierLabel(v) {
+  if (v === null || v === undefined || Number.isNaN(Number(v))) return "No Data";
+  const n = Number(v);
+  if (n <= 50) return "Compliant (≤ 50)";
+  if (n <= 80) return "Moderate Risk (51–80)";
+  if (n <= 120) return "High Risk (81–120)";
+  return "Critical Risk (> 120)";
 }
 
 function cleanConfidenceLabel(tier) {
@@ -27,15 +58,156 @@ function cleanConfidenceLabel(tier) {
   return "Low Confidence";
 }
 
-function makeTileLayer(mapObj) {
-  const tl = L.tileLayer(isDark ? ESRI_DARK : ESRI_LIGHT, { attribution: "Tiles &copy; Esri" }).addTo(mapObj);
-  tl.on("tileerror", () => { if (tl._url !== OSM_FALLBACK) tl.setUrl(OSM_FALLBACK); });
-  return tl;
+function createBasemapLayer(dark) {
+  return L.tileLayer(dark ? ESRI_DARK : ESRI_LIGHT, {
+    attribution: "Tiles &copy; Esri",
+    maxZoom: dark ? 9 : 12,
+  });
 }
 
+function syncMapBasemaps() {
+  if (hotspotsMap) {
+    if (hotspotsTileLayer) hotspotsTileLayer.remove();
+    hotspotsTileLayer = createBasemapLayer(isDark).addTo(hotspotsMap);
+    hotspotsTileLayer.bringToBack();
+    if (isDark && hotspotsMap.getZoom() > 9) hotspotsMap.setZoom(9);
+  }
+  if (plannerMap) {
+    if (plannerTileLayer) plannerTileLayer.remove();
+    plannerTileLayer = createBasemapLayer(isDark).addTo(plannerMap);
+    plannerTileLayer.bringToBack();
+    if (isDark && plannerMap.getZoom() > 9) plannerMap.setZoom(9);
+  }
+}
+
+function chartColors() {
+  return isDark
+    ? { text: "#93a4c3", grid: "rgba(147, 164, 195, 0.14)" }
+    : { text: "#475569", grid: "rgba(71, 85, 105, 0.14)" };
+}
+
+/* =========================================================================
+   VIEW 1: HOME — NATIONAL GAP OVERVIEW
+   ========================================================================= */
+function renderHomeOverview() {
+  const byState = {};
+  districtsData.forEach(d => {
+    const st = d.Census_State_Name;
+    if (!byState[st]) byState[st] = { state: st, monitored: 0, unmonitored: 0 };
+    if (d.wqi_2024 !== null && d.wqi_2024 !== undefined) byState[st].monitored += 1;
+    else byState[st].unmonitored += 1;
+  });
+
+  const top10 = Object.values(byState)
+    .sort((a, b) => b.unmonitored - a.unmonitored || b.monitored - a.monitored)
+    .slice(0, 10);
+
+  const cc = chartColors();
+  const ctx = document.getElementById("homeGapChart").getContext("2d");
+  if (homeGapChart) homeGapChart.destroy();
+  homeGapChart = new Chart(ctx, {
+    type: "bar",
+    data: {
+      labels: top10.map(r => r.state),
+      datasets: [
+        {
+          label: "Unmonitored Gap Districts",
+          data: top10.map(r => r.unmonitored),
+          backgroundColor: "#f97316",
+          borderRadius: 3,
+        },
+        {
+          label: "Monitored Districts",
+          data: top10.map(r => r.monitored),
+          backgroundColor: "#22c55e",
+          borderRadius: 3,
+        },
+      ],
+    },
+    options: {
+      indexAxis: "y",
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { labels: { color: cc.text, boxWidth: 12 } },
+      },
+      scales: {
+        x: {
+          stacked: true,
+          ticks: { color: cc.text },
+          grid: { color: cc.grid },
+          title: { display: true, text: "Number of Districts", color: cc.text },
+        },
+        y: {
+          stacked: true,
+          ticks: { color: cc.text, font: { size: 11 } },
+          grid: { display: false },
+        },
+      },
+    },
+  });
+
+  const total = districtsData.length || 640;
+  let compliant = 0;
+  let moderate = 0;
+  let high = 0;
+  let critical = 0;
+  let unmonHighRisk = 0;
+
+  districtsData.forEach(d => {
+    const w = d.effective_wqi_2024;
+    if (w !== null && w !== undefined) {
+      if (w <= 50) compliant += 1;
+      else if (w <= 80) moderate += 1;
+      else if (w <= 120) high += 1;
+      else critical += 1;
+    }
+    if ((d.wqi_2024 === null || d.wqi_2024 === undefined) && d.pred_wqi_2024 !== null && d.pred_wqi_2024 > 80) {
+      unmonHighRisk += 1;
+    }
+  });
+
+  const pct = n => `${((n / total) * 100).toFixed(1)}%`;
+  const rows = [
+    { label: "Compliant", range: "≤ 50 WQI", count: compliant, color: "#22c55e", highlight: false },
+    { label: "Moderate", range: "51 – 80 WQI", count: moderate, color: "#eab308", highlight: false },
+    { label: "High", range: "81 – 120 WQI", count: high, color: "#f97316", highlight: false },
+    { label: "Critical", range: "> 120 WQI", count: critical, color: "#ef4444", highlight: false },
+    {
+      label: "Unmonitored High-Risk Forecast",
+      range: "> 80 AI WQI",
+      count: unmonHighRisk,
+      color: "#f97316",
+      highlight: true,
+    },
+  ];
+
+  document.getElementById("homeBreakdownBody").innerHTML = rows
+    .map(
+      r => `<tr class="${r.highlight ? "row-highlight" : ""}">
+        <td><span class="tier-dot" style="background:${r.color}"></span>${r.label}</td>
+        <td>${r.range}</td>
+        <td class="num">${r.count}</td>
+        <td class="num">${pct(r.count)}</td>
+      </tr>`
+    )
+    .join("");
+}
+
+/* =========================================================================
+   VIEW 2: MONITORING EQUITY GAP & HOTSPOTS MAP
+   ========================================================================= */
 function getDisplayWqi(d) {
   if (!d) return null;
-  let base = currentTimeline === "2019" ? d.wqi_2019 : currentTimeline === "2022" ? d.wqi_2022 : currentTimeline === "ai" ? (d.pred_wqi_2024 ?? d.wqi_2024) : d.effective_wqi_2024;
+  let base =
+    currentTimeline === "2019"
+      ? d.wqi_2019
+      : currentTimeline === "2022"
+      ? d.wqi_2022
+      : currentTimeline === "ai"
+      ? d.pred_wqi_2024 ?? d.wqi_2024
+      : d.effective_wqi_2024;
+
   if (base !== null && base !== undefined && currentShock < 0 && selectedKey && sarLeontief.S_inv) {
     const idxMap = sarLeontief.indexMap;
     const srcIdx = idxMap[selectedKey];
@@ -54,148 +226,252 @@ function styleHotspotDistrict(feature) {
   const d = districtsByKey[k];
   let fill = "#334155";
   if (d) {
-    if (currentLayer === "wqi") fill = wqiColor(getDisplayWqi(d));
-    else if (currentLayer === "lisa") {
+    const isMon = d.wqi_2024 !== null && d.wqi_2024 !== undefined;
+    if (currentLayer === "gap") {
+      fill = isMon ? "#22c55e" : "#f97316";
+    } else if (currentLayer === "wqi") {
+      fill = wqiColor(getDisplayWqi(d));
+    } else if (currentLayer === "hotspots") {
       const c = d.lisa_fdr_cluster;
-      fill = c === "HH" ? "#ef4444" : c === "LL" ? "#22c55e" : c === "LH" ? "#38bdf8" : c === "HL" ? "#f59e0b" : c === "Island" ? "#a855f7" : c === "Not Significant" ? "#64748b" : "#1e293b";
-    } else if (currentLayer === "maup") {
-      fill = d.maup_masking_flag ? "#f97316" : (d.wqi_2024 !== null ? "#334155" : "#1e293b");
-    } else if (currentLayer === "corridors") {
-      fill = d.is_pollution_corridor_bottleneck ? "#ec4899" : wqiColor(d.effective_wqi_2024);
+      fill =
+        c === "HH"
+          ? "#ef4444"
+          : c === "LL"
+          ? "#22c55e"
+          : c === "LH"
+          ? "#38bdf8"
+          : c === "HL"
+          ? "#f59e0b"
+          : c === "Island"
+          ? "#a855f7"
+          : c === "Not Significant"
+          ? "#64748b"
+          : "#1e293b";
+    } else if (currentLayer === "localized") {
+      fill = d.maup_masking_flag ? "#f97316" : isMon ? "#334155" : "#1e293b";
     }
   }
-  return { fillColor: fill, weight: k === selectedKey ? 2.5 : 0.7, color: k === selectedKey ? "#ffffff" : "#475569", fillOpacity: 0.78 };
-}
-
-function switchView(viewId) {
-  document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
-  document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.view === viewId));
-  document.getElementById(viewId).classList.add("active");
-  setTimeout(() => {
-    [homeMap, hotspotsMap, plannerMap, reporterMap].forEach(m => { if (m) m.invalidateSize(); });
-  }, 60);
-}
-
-function renderWatchlist() {
-  const list = JSON.parse(localStorage.getItem("aquaguard_watchlist") || "[]");
-  const el = document.getElementById("watchlistChips");
-  if (!list.length) { el.innerHTML = `<span class="hint">None saved yet — save any district in the Advisor.</span>`; return; }
-  el.innerHTML = list.map(k => {
-    const d = districtsByKey[k];
-    return d ? `<button class="chip" data-wl="${k}">${d.Census_District_Name}</button>` : "";
-  }).join("");
-  el.querySelectorAll("[data-wl]").forEach(btn => btn.addEventListener("click", () => {
-    const [sc, dc] = btn.dataset.wl.split("_");
-    selectDistrict(sc, dc);
-    switchView("view-advisor");
-  }));
-}
-
-function populateDistrictSelect(stateSelId, distSelId, stateName, activeKey = null) {
-  const ds = districtsData.filter(d => d.Census_State_Name === stateName).sort((a, b) => a.Census_District_Name.localeCompare(b.Census_District_Name));
-  const sel = document.getElementById(distSelId);
-  sel.innerHTML = ds.map(d => `<option value="${keyOf(d.State_Code, d.District_Code)}">${d.Census_District_Name}</option>`).join("");
-  if (activeKey && ds.some(d => keyOf(d.State_Code, d.District_Code) === activeKey)) sel.value = activeKey;
-}
-
-function fillAdvisorCard(d, prefix) {
-  if (!d) return;
-  document.getElementById(`${prefix}Title`).textContent = d.Census_District_Name;
-  document.getElementById(`${prefix}Subtitle`).textContent = `${d.Census_State_Name} • ${d.spcb_acronym}`;
-  const wqiVal = d.effective_wqi_2024;
-  const badge = document.getElementById(`${prefix}WqiBadge`);
-  badge.textContent = wqiVal !== null && wqiVal !== undefined ? Number(wqiVal).toFixed(1) : "N/A";
-  badge.style.color = wqiColor(wqiVal);
-
-  const isMon = d.wqi_2024 !== null && d.wqi_2024 !== undefined;
-  const badges = [isMon ? "Measured CPCB" : `AI Estimate (${d.pred_low_90?.toFixed(0)}–${d.pred_high_90?.toFixed(0)})`];
-  if (!isMon) badges.push(cleanConfidenceLabel(d.aoa_reliability_tier));
-  if (d.maup_masking_flag) badges.push("Local Station Alert");
-  if (d.state_lower_confidence) badges.push("Sparse State Data");
-  if (d.is_pollution_corridor_bottleneck) badges.push("High-Risk River Corridor");
-  document.getElementById(`${prefix}Badges`).innerHTML = badges.map(b => `<span class="mini-badge">${b}</span>`).join("");
-
-  const lang = currentLang;
-  if (prefix === "adv") {
-    document.getElementById("txtWaterSummary").textContent = d[`water_summary_${lang}`] || d.water_summary_en;
-    document.getElementById("irrTier").textContent = d.irrigation_suitability_tier;
-    document.getElementById("txtFarmerAdvice").textContent = d[`farmer_advice_${lang}`] || d.farmer_advice_en;
-    document.getElementById("healthTier").textContent = d.health_risk_tier;
-    document.getElementById("txtHealthAdvice").textContent = d[`health_advice_${lang}`] || d.health_advice_en;
-    document.getElementById("txtXaiReason").textContent = d[`xai_reason_${lang}`] || d.xai_reason_en;
-  } else {
-    document.getElementById("cmpWaterSummary").textContent = d[`water_summary_${lang}`] || d.water_summary_en;
-    document.getElementById("cmpIrrTier").textContent = d.irrigation_suitability_tier;
-    document.getElementById("cmpFarmerAdvice").textContent = d[`farmer_advice_${lang}`] || d.farmer_advice_en;
-    document.getElementById("cmpHealthTier").textContent = d.health_risk_tier;
-    document.getElementById("cmpHealthAdvice").textContent = d[`health_advice_${lang}`] || d.health_advice_en;
-  }
-}
-
-function selectDistrict(sc, dc) {
-  selectedKey = keyOf(sc, dc);
-  const d = districtsByKey[selectedKey];
-  if (!d) return;
-  document.getElementById("advState").value = d.Census_State_Name;
-  populateDistrictSelect("advState", "advDistrict", d.Census_State_Name, selectedKey);
-  document.getElementById("repState").value = d.Census_State_Name;
-  populateDistrictSelect("repState", "repDistrict", d.Census_State_Name, selectedKey);
-  document.getElementById("repLat").value = Number(d.centroid_lat).toFixed(4);
-  document.getElementById("repLon").value = Number(d.centroid_lon).toFixed(4);
-  if (reporterPin) reporterPin.setLatLng([d.centroid_lat, d.centroid_lon]);
-  fillAdvisorCard(d, "adv");
-  if (hotspotsLayer) hotspotsLayer.setStyle(styleHotspotDistrict);
-  document.getElementById("hotspotSelectedInfo").textContent = `Selected for simulation: ${d.Census_District_Name} (${d.Census_State_Name})`;
-}
-
-function answerVoiceQuery(qText) {
-  const d = districtsByKey[selectedKey];
-  if (!d) return "";
-  const q = qText.toLowerCase();
-  let ans = d[`water_summary_${currentLang}`];
-  if (q.includes("crop") || q.includes("irrig")) ans = d[`farmer_advice_${currentLang}`];
-  else if (q.includes("bath") || q.includes("health") || q.includes("treat")) ans = d[`health_advice_${currentLang}`];
-  else if (q.includes("station") || q.includes("near")) ans = `Nearest active CPCB station: ${d.nearest_station_name} (${d.nearest_station_distance_km} km away on ${d.nearest_station_river}).`;
-  else if (q.includes("why") || q.includes("driver")) ans = d[`xai_reason_${currentLang}`];
-  document.getElementById("voiceAnswer").textContent = ans;
-  return ans;
-}
-
-function speakText(text) {
-  const notice = document.getElementById("voiceNotice");
-  if (!("speechSynthesis" in window)) {
-    notice.textContent = "Text-to-speech is not supported in this browser.";
-    notice.classList.remove("hidden");
-    return;
-  }
-  const langCode = currentLang === "kn" ? "kn-IN" : currentLang === "hi" ? "hi-IN" : "en-IN";
-  const voices = window.speechSynthesis.getVoices();
-  if (voices.length && !voices.some(v => v.lang.toLowerCase().startsWith(currentLang))) {
-    notice.textContent = `Regional voice pack (${langCode}) unavailable on this device; using default browser voice.`;
-    notice.classList.remove("hidden");
-  } else {
-    notice.classList.add("hidden");
-  }
-  window.speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = langCode;
-  window.speechSynthesis.speak(u);
+  return {
+    fillColor: fill,
+    weight: k === selectedKey ? 2.4 : 0.7,
+    color: k === selectedKey ? "#ffffff" : "#475569",
+    fillOpacity: 0.75,
+  };
 }
 
 function updateHotspotsLegend() {
   const leg = document.getElementById("hotspotsLegend");
-  if (currentLayer === "wqi" || currentLayer === "corridors") {
-    leg.innerHTML = `<strong>${currentLayer === "corridors" ? "River Corridors + WQI" : "WQI Scale"}</strong><br/>🟢 ≤50 Compliant | 🟡 51–80 Moderate | 🟠 81–120 High | 🔴 >120 Critical`;
-  } else if (currentLayer === "lisa") {
-    leg.innerHTML = `<strong>Confirmed Pollution Clusters</strong><br/>🔴 Hotspot (5) | 🟢 Clean Cluster (8) | 🔵 Transitional (2) | 🟣 Isolated (4)`;
+  if (currentLayer === "gap") {
+    leg.innerHTML =
+      "<strong>Monitoring Equity Gap (640 Districts)</strong><br/>🟢 368 Monitored Districts (57.5%)<br/>🟠 272 Unmonitored Blind-Spot Districts (42.5%)";
+  } else if (currentLayer === "wqi") {
+    leg.innerHTML =
+      "<strong>Water Quality Index (WQI)</strong><br/>🟢 ≤50 Compliant | 🟡 51–80 Moderate | 🟠 81–120 High | 🔴 >120 Critical";
+  } else if (currentLayer === "hotspots") {
+    leg.innerHTML =
+      "<strong>Confirmed Pollution Hotspots</strong><br/>🔴 High-Pollution Cluster (5) | 🟢 Clean Cluster (8) | 🔵 Transitional (2) | 🟣 Isolated (4)";
   } else {
-    leg.innerHTML = `<strong>Localized River Hotspots</strong><br/>🟠 District mean ≤100 but local station >120 or fails safety (134 districts)`;
+    leg.innerHTML =
+      "<strong>Localized River Hotspots</strong><br/>🟠 District average ≤100 but local station >120 or fails safety (134 districts)";
   }
 }
 
+function updateSimulatorReadout() {
+  const box = document.getElementById("hotspotSelectedInfo");
+  if (!selectedKey || !districtsByKey[selectedKey]) {
+    box.textContent = "Click a district on the map to simulate regional cleanup impact.";
+    return;
+  }
+  const d = districtsByKey[selectedKey];
+  const isMon = d.wqi_2024 !== null && d.wqi_2024 !== undefined;
+  const baseWqi = d.effective_wqi_2024;
+  if (currentShock === 0) {
+    box.innerHTML = `<strong>${d.Census_District_Name}</strong> (${d.Census_State_Name})<br/>Status: ${
+      isMon ? "Monitored District" : "Unmonitored Blind-Spot District"
+    } &bull; Baseline WQI: <strong>${baseWqi !== null ? Number(baseWqi).toFixed(1) : "N/A"}</strong>`;
+    return;
+  }
+  const simWqi = getDisplayWqi(d);
+  const delta = baseWqi !== null && simWqi !== null ? (simWqi - baseWqi).toFixed(1) : "0.0";
+  box.innerHTML = `<strong>${d.Census_District_Name}</strong> (${d.Census_State_Name})<br/>Local Reduction: <strong>${currentShock}%</strong><br/>Simulated WQI: <strong>${
+    simWqi !== null ? simWqi.toFixed(1) : "N/A"
+  }</strong> (${delta} WQI change, including neighboring spillover)`;
+}
+
+/* =========================================================================
+   VIEW 3: AI UNMONITORED RISK FORECASTER
+   ========================================================================= */
+function getFilteredDistricts() {
+  if (forecasterFilter === "unmonitored") {
+    return districtsData.filter(d => d.wqi_2024 === null || d.wqi_2024 === undefined);
+  }
+  return districtsData;
+}
+
+function populateForecasterStates(preferredState = null) {
+  const pool = getFilteredDistricts();
+  const states = [...new Set(pool.map(d => d.Census_State_Name))].sort();
+  const stateSel = document.getElementById("fcState");
+  stateSel.innerHTML = states.map(s => `<option value="${s}">${s}</option>`).join("");
+  if (preferredState && states.includes(preferredState)) {
+    stateSel.value = preferredState;
+  }
+  populateForecasterDistricts(stateSel.value, selectedKey);
+}
+
+function populateForecasterDistricts(stateName, preferredKey = null) {
+  const pool = getFilteredDistricts()
+    .filter(d => d.Census_State_Name === stateName)
+    .sort((a, b) => a.Census_District_Name.localeCompare(b.Census_District_Name));
+  const distSel = document.getElementById("fcDistrict");
+  distSel.innerHTML = pool
+    .map(d => {
+      const k = keyOf(d.State_Code, d.District_Code);
+      const tag = d.wqi_2024 === null || d.wqi_2024 === undefined ? " [Unmonitored Gap]" : "";
+      return `<option value="${k}">${d.Census_District_Name}${tag}</option>`;
+    })
+    .join("");
+  if (preferredKey && pool.some(d => keyOf(d.State_Code, d.District_Code) === preferredKey)) {
+    distSel.value = preferredKey;
+  }
+  const active = distSel.value;
+  if (active && districtsByKey[active]) {
+    renderForecasterDistrict(districtsByKey[active]);
+  }
+}
+
+function renderForecasterDistrict(d) {
+  if (!d) return;
+  const sc = String(d.State_Code).padStart(2, "0");
+  const dc = String(d.District_Code).padStart(3, "0");
+  const isMon = d.wqi_2024 !== null && d.wqi_2024 !== undefined;
+
+  document.getElementById("fcTitle").textContent = d.Census_District_Name;
+  document.getElementById("fcSubtitle").textContent = `${d.Census_State_Name} • ${d.spcb_acronym || "SPCB"}`;
+
+  const wqiVal = isMon ? d.wqi_2024 : d.pred_wqi_2024;
+  const wqiBadge = document.getElementById("fcWqiBadge");
+  wqiBadge.textContent = wqiVal !== null && wqiVal !== undefined ? Number(wqiVal).toFixed(1) : "N/A";
+  wqiBadge.style.color = wqiColor(wqiVal);
+
+  const modeBadge = document.getElementById("fcModeBadge");
+  modeBadge.textContent = isMon ? "Monitored District Mode" : "Unmonitored Gap District Mode";
+
+  const badges = [
+    isMon ? "Measured CPCB Station Data" : "AI Risk Forecast (No Local Station)",
+    isMon ? wqiTierLabel(d.wqi_2024) : cleanConfidenceLabel(d.aoa_reliability_tier),
+  ];
+  if (d.maup_masking_flag) badges.push("Localized River Hotspot");
+  if (d.is_pollution_corridor_bottleneck) badges.push("High-Risk River Corridor");
+  document.getElementById("fcBadges").innerHTML = badges
+    .map(b => `<span class="mini-badge">${b}</span>`)
+    .join("");
+
+  const unmonPanel = document.getElementById("unmonitoredPanel");
+  const monPanel = document.getElementById("monitoredPanel");
+
+  if (!isMon) {
+    unmonPanel.classList.remove("hidden");
+    monPanel.classList.add("hidden");
+
+    const pred = d.pred_wqi_2024 !== null && d.pred_wqi_2024 !== undefined ? Number(d.pred_wqi_2024).toFixed(1) : "N/A";
+    document.getElementById("fcPredWqi").textContent = pred;
+    document.getElementById("fcPredWqi").style.color = wqiColor(d.pred_wqi_2024);
+    document.getElementById("fcPredTier").textContent = wqiTierLabel(d.pred_wqi_2024);
+
+    const low90 = d.pred_low_90 !== null && d.pred_low_90 !== undefined ? Number(d.pred_low_90).toFixed(1) : "—";
+    const high90 = d.pred_high_90 !== null && d.pred_high_90 !== undefined ? Number(d.pred_high_90).toFixed(1) : "—";
+    document.getElementById("fcPredInterval").textContent = `${low90} – ${high90}`;
+
+    document.getElementById("fcConfTier").textContent = cleanConfidenceLabel(d.aoa_reliability_tier);
+
+    const rawDrivers = (d.top3_risk_drivers || "").split(";").map(s => s.trim()).filter(Boolean);
+    document.getElementById("fcDriversList").innerHTML = rawDrivers.length
+      ? rawDrivers
+          .slice(0, 3)
+          .map((drv, idx) => `<li><span><span class="driver-rank">#${idx + 1}</span>${drv}</span></li>`)
+          .join("")
+      : `<li><span>Driver breakdown unavailable for this district.</span></li>`;
+
+    const refSt = stationsData.find(s => s.station_code === d.nearest_station_code);
+    document.getElementById("fcNearestDist").textContent =
+      d.nearest_station_distance_km !== null && d.nearest_station_distance_km !== undefined
+        ? `${d.nearest_station_distance_km} km away`
+        : "Distance N/A";
+
+    if (refSt) {
+      document.getElementById("fcNearestDetails").innerHTML = `
+        <div><strong>${refSt.station_name}</strong> (${refSt.station_code})</div>
+        <div class="hint">River / Basin: ${refSt.river_name} &bull; ${refSt.state_name}</div>
+        <div><strong>Measured WQI:</strong> ${refSt.wqi_score} &nbsp;|&nbsp; <strong>Source Profile:</strong> ${refSt.pollution_archetype}</div>
+        <div><strong>Readings:</strong> DO ${refSt.do_mgl ?? "N/A"} mg/L &bull; BOD ${refSt.bod_mgl ?? "N/A"} mg/L &bull; pH ${refSt.ph ?? "N/A"} &bull; EC ${refSt.ec_umhos ?? "N/A"} µmhos/cm &bull; FC ${refSt.fc_mpn ?? "N/A"} MPN</div>
+      `;
+    } else {
+      document.getElementById("fcNearestDetails").innerHTML = `
+        <div><strong>${d.nearest_station_name || "Nearest CPCB Station"}</strong></div>
+        <div class="hint">River: ${d.nearest_station_river || "N/A"}</div>
+        <div>EC: ${d.nearest_station_ec ?? "N/A"} µmhos/cm &bull; pH: ${d.nearest_station_ph ?? "N/A"}</div>
+      `;
+    }
+  } else {
+    unmonPanel.classList.add("hidden");
+    monPanel.classList.remove("hidden");
+
+    const localSt = stationsData.filter(
+      s => String(s.State_Code).padStart(2, "0") === sc && String(s.District_Code).padStart(3, "0") === dc
+    );
+    document.getElementById("fcMeasuredTag").textContent = `Measured across ${localSt.length || d.active_stations_2024_v2 || 1} CPCB station(s)`;
+
+    const fmt = (v, u) =>
+      v !== null && v !== undefined && !Number.isNaN(Number(v))
+        ? `${Number(v).toFixed(2).replace(/\.00$/, "")} ${u}`.trim()
+        : "N/A";
+
+    const params = [
+      ["Dissolved Oxygen (DO)", fmt(d.do_2024, "mg/L")],
+      ["BOD", fmt(d.bod_2024, "mg/L")],
+      ["pH", fmt(d.ph_2024, "")],
+      ["Conductivity (EC)", fmt(d.ec_2024_mean ?? d.irrigation_ec_ref, "µmhos/cm")],
+      ["Nitrate", fmt(d.nitrate_2024_mean, "mg/L")],
+      ["Faecal Coliform", fmt(d.fc_2024, "MPN")],
+    ];
+    document.getElementById("fcParamGrid").innerHTML = params
+      .map(([lbl, val]) => `<div class="param-box"><span class="param-lbl">${lbl}</span><span class="param-val">${val}</span></div>`)
+      .join("");
+
+    document.getElementById("fcSourceProfile").innerHTML = `
+      <div><strong>Dominant Source Profile:</strong> ${d.dominant_pollution_archetype || "Mixed / Unclassified"}</div>
+      <div><strong>Primary Limiting Parameter:</strong> ${d.primary_bottleneck_2024 || "None"}</div>
+      <div><strong>Breached Parameters:</strong> ${d.breached_parameters || "Compliant with Class B"}</div>
+      <div class="hint">${d.water_summary_en || ""}</div>
+    `;
+
+    document.getElementById("fcStationsTitle").textContent = `Active CPCB Monitoring Stations in ${d.Census_District_Name} (${localSt.length})`;
+    document.getElementById("fcStationsBody").innerHTML = localSt.length
+      ? localSt
+          .map(
+            s => `<tr>
+              <td>${s.station_code}</td>
+              <td><strong>${s.station_name}</strong><br/><span class="hint">${s.river_name}</span></td>
+              <td>${s.wqi_score}</td>
+              <td>${s.do_mgl ?? "—"}</td>
+              <td>${s.bod_mgl ?? "—"}</td>
+              <td>${s.ph ?? "—"}</td>
+              <td>${s.ec_umhos ?? "—"}</td>
+              <td>${s.pollution_archetype}</td>
+            </tr>`
+          )
+          .join("")
+      : `<tr><td colspan="8" class="hint">No station-level breakdown available.</td></tr>`;
+  }
+}
+
+/* =========================================================================
+   VIEW 4: GAP-CLOSURE STATION OPTIMIZER
+   ========================================================================= */
 function snapBudget(val) {
   const allowed = [5, 10, 15, 25, 40, 50];
-  return allowed.reduce((a, b) => Math.abs(b - val) < Math.abs(a - val) ? b : a);
+  return allowed.reduce((a, b) => (Math.abs(b - val) < Math.abs(a - val) ? b : a));
 }
 
 function updatePlannerView() {
@@ -206,21 +482,39 @@ function updatePlannerView() {
   document.getElementById("alphaVal").textContent = alpha;
 
   const sched = milpSchedules[`alpha_${alpha}_K_${K}`];
-  plannerNewLayer.clearLayers();
-  if (sched) {
+  if (plannerNewLayer) plannerNewLayer.clearLayers();
+  if (sched && plannerNewLayer) {
     sched.selected_districts.forEach(s => {
       const d = districtsByKey[keyOf(s.State_Code, s.District_Code)];
       if (d) {
-        L.circleMarker([d.centroid_lat, d.centroid_lon], { radius: 7, color: "#ffffff", weight: 2, fillColor: "#38bdf8", fillOpacity: 0.95 })
-          .bindPopup(`<strong>Recommended New Station</strong><br/>${s.district_name}, ${s.state_name}<br/>Est. WQI: ${s.pred_wqi_2024}`).addTo(plannerNewLayer);
+        L.circleMarker([d.centroid_lat, d.centroid_lon], {
+          radius: 7,
+          color: "#ffffff",
+          weight: 2,
+          fillColor: "#0284c7",
+          fillOpacity: 0.95,
+        })
+          .bindPopup(
+            `<strong>Optimal New Station</strong><br/>${s.district_name}, ${s.state_name}<br/>AI-Predicted WQI: ${s.pred_wqi_2024}`
+          )
+          .addTo(plannerNewLayer);
       }
     });
-    document.getElementById("plannerTableBody").innerHTML = sched.selected_districts.map((s, i) =>
-      `<tr><td>${i + 1}</td><td>${s.district_name}</td><td>${s.state_name}</td><td>${s.pred_wqi_2024}</td><td>${cleanConfidenceLabel(s.aoa_reliability_tier)}</td></tr>`
-    ).join("");
+    document.getElementById("plannerTableBody").innerHTML = sched.selected_districts
+      .map(
+        (s, i) => `<tr>
+          <td>${i + 1}</td>
+          <td>${s.district_name}</td>
+          <td>${s.state_name}</td>
+          <td>${s.pred_wqi_2024}</td>
+          <td>${cleanConfidenceLabel(s.aoa_reliability_tier)}</td>
+        </tr>`
+      )
+      .join("");
   }
 
   const rows = (auditSummary.milp_pareto || []).filter(r => Number(r.alpha_equity).toFixed(2) === alpha);
+  const cc = chartColors();
   const ctx = document.getElementById("paretoChart").getContext("2d");
   if (paretoChart) paretoChart.destroy();
   paretoChart = new Chart(ctx, {
@@ -228,36 +522,56 @@ function updatePlannerView() {
     data: {
       labels: rows.map(r => `K=${r.budget_K}`),
       datasets: [
-        { label: "Optimized Network (%)", data: rows.map(r => r.milp_weighted_coverage_pct), borderColor: "#38bdf8", tension: 0.25 },
-        { label: "Standard Ranking (%)", data: rows.map(r => r.naive_weighted_coverage_pct), borderColor: "#ef4444", tension: 0.25 },
+        {
+          label: "Optimized Network (%)",
+          data: rows.map(r => r.milp_weighted_coverage_pct),
+          borderColor: "#38bdf8",
+          backgroundColor: "rgba(56, 189, 248, 0.15)",
+          tension: 0.25,
+        },
+        {
+          label: "Standard Ranking (%)",
+          data: rows.map(r => r.naive_weighted_coverage_pct),
+          borderColor: "#ef4444",
+          backgroundColor: "rgba(239, 68, 68, 0.12)",
+          tension: 0.25,
+        },
       ],
     },
-    options: { plugins: { legend: { labels: { color: "#93a4c3", boxWidth: 12 } } }, scales: { x: { ticks: { color: "#93a4c3" } }, y: { ticks: { color: "#93a4c3" }, min: 0, max: 100 } } }
+    options: {
+      plugins: { legend: { labels: { color: cc.text, boxWidth: 12 } } },
+      scales: {
+        x: { ticks: { color: cc.text }, grid: { color: cc.grid } },
+        y: { ticks: { color: cc.text }, grid: { color: cc.grid }, min: 0, max: 100 },
+      },
+    },
   });
 }
 
-function renderReportHistory() {
-  const hist = JSON.parse(localStorage.getItem("aquaguard_reports") || "[]");
-  const el = document.getElementById("reportHistory");
-  if (!hist.length) { el.innerHTML = `<span class="hint">No citizen reports filed in this browser yet.</span>`; return; }
-  el.innerHTML = hist.slice(0, 8).map(h => `<div><strong>${h.case_id}</strong> — ${h.concern} (${h.district}, ${h.state})</div>`).join("");
+/* =========================================================================
+   NAVIGATION & SELECTION
+   ========================================================================= */
+function switchView(viewId) {
+  document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+  document.querySelectorAll(".drawer-item").forEach(b => b.classList.toggle("active", b.dataset.view === viewId));
+  const target = document.getElementById(viewId);
+  if (target) target.classList.add("active");
+
+  setTimeout(() => {
+    if (viewId === "view-gap-map" && hotspotsMap) {
+      hotspotsMap.invalidateSize();
+      if (indiaBounds) hotspotsMap.fitBounds(indiaBounds, { padding: [20, 20], maxZoom: 5 });
+    } else if (viewId === "view-optimizer" && plannerMap) {
+      plannerMap.invalidateSize();
+      if (indiaBounds) plannerMap.fitBounds(indiaBounds, { padding: [20, 20], maxZoom: 5 });
+    }
+  }, 80);
 }
 
-function buildComplaintLetterHtml(p) {
-  const lab = p.cpcb_laboratory_reference, obs = p.citizen_field_observation, auth = p.spcb_authority;
-  return `<!DOCTYPE html><html><head><meta charset="utf-8"><title>${p.case_id} - Official SPCB Complaint</title>
-    <style>body{font-family:Georgia,serif;max-width:780px;margin:36px auto;color:#111827;line-height:1.55;padding:0 20px}h1{font-size:18px;text-transform:uppercase;border-bottom:2px solid #111827;padding-bottom:8px}h2{font-size:14px;margin-top:18px;border-bottom:1px solid #cbd5e1;padding-bottom:4px}table{width:100%;border-collapse:collapse;margin-top:8px;font-size:13px}th,td{border:1px solid #cbd5e1;padding:6px 8px;text-align:left}th{background:#f1f5f9}.tag{padding:2px 6px;font-size:11px;border:1px solid #94a3b8;border-radius:4px}@media print{body{margin:16px}}</style></head><body>
-    <h1>Official Citizen Water Quality Complaint Letter</h1>
-    <p><strong>Case ID:</strong> ${p.case_id} &nbsp;|&nbsp; <strong>Date (UTC):</strong> ${p.generated_utc}</p>
-    <p><strong>To:</strong><br/>The Member Secretary,<br/><strong>${auth.name} (${auth.acronym})</strong><br/>District: ${auth.district}, State/UT: ${auth.state}</p>
-    <p><strong>Subject:</strong> Urgent Field Report Regarding Observed Surface Water Pollution (${obs.observed_concern}) in ${auth.district}, ${auth.state}</p>
-    <h2>1. Citizen Field Observation <span class="tag">UNVERIFIED FIELD REPORT</span></h2>
-    <table><tr><th>Reported By</th><td>${obs.observer_name}</td></tr><tr><th>Coordinates</th><td>${obs.coordinates.lat}, ${obs.coordinates.lon}</td></tr><tr><th>Observed Issue</th><td>${obs.observed_concern}</td></tr><tr><th>Field Notes</th><td>${obs.field_notes}</td></tr></table>
-    <h2>2. Nearest CPCB NWMP 2024 Laboratory Record <span class="tag">VERIFIED LAB RECORD</span></h2>
-    <table><tr><th>Nearest Station</th><td>${lab.nearest_station_name} (${lab.nearest_station_code})</td></tr><tr><th>River / Distance</th><td>${lab.river_name} (${lab.distance_km} km away)</td></tr><tr><th>2024 Lab WQI</th><td>${lab.wqi_score} (${lab.pollution_archetype})</td></tr><tr><th>Key Parameters</th><td>DO: ${lab.do_mgl ?? "N/A"} mg/L | BOD: ${lab.bod_mgl ?? "N/A"} mg/L | pH: ${lab.ph ?? "N/A"} | FC: ${lab.fc_mpn ?? "N/A"} MPN/100mL</td></tr></table>
-    <h2>3. Requested Action</h2>
-    <p>I respectfully request ${auth.acronym} to inspect the reported ${obs.observed_concern.toLowerCase()} near (${obs.coordinates.lat}, ${obs.coordinates.lon}), collect water samples, and take action under the Water (Prevention and Control of Pollution) Act, 1974.</p>
-    <p style="margin-top:28px;">Sincerely,<br/><strong>${obs.observer_name}</strong></p></body></html>`;
+function selectDistrictOnMap(sc, dc) {
+  selectedKey = keyOf(sc, dc);
+  if (hotspotsLayer) hotspotsLayer.setStyle(styleHotspotDistrict);
+  updateSimulatorReadout();
 }
 
 async function init() {
@@ -271,232 +585,163 @@ async function init() {
   ]);
 
   districtsData = dists;
-  dists.forEach(d => { districtsByKey[keyOf(d.State_Code, d.District_Code)] = d; });
+  dists.forEach(d => {
+    districtsByKey[keyOf(d.State_Code, d.District_Code)] = d;
+  });
   stationsData = sts;
   milpSchedules = scheds;
   sarLeontief = sar;
   sarLeontief.indexMap = {};
-  sar.state_codes.forEach((sc, i) => { sarLeontief.indexMap[keyOf(sc, sar.district_codes[i])] = i; });
+  sar.state_codes.forEach((sc, i) => {
+    sarLeontief.indexMap[keyOf(sc, sar.district_codes[i])] = i;
+  });
   auditSummary = aud;
 
-  const states = [...new Set(dists.map(d => d.Census_State_Name))].sort();
-  ["advState", "cmpState", "repState"].forEach(id => {
-    document.getElementById(id).innerHTML = states.map(s => `<option value="${s}">${s}</option>`).join("");
-  });
+  // Render Home Overview
+  renderHomeOverview();
 
-  // Home Overview Map
-  homeMap = L.map("homeMap", { preferCanvas: true });
-  homeTile = makeTileLayer(homeMap);
-  homeLayer = L.geoJSON(gj, {
-    style: f => {
-      const d = districtsByKey[keyOf(f.properties.State_Code, f.properties.District_Code)];
-      return { fillColor: wqiColor(d?.effective_wqi_2024), weight: 0.6, color: "#475569", fillOpacity: 0.78 };
-    },
-    onEachFeature: (f, l) => l.on("click", () => { selectDistrict(f.properties.State_Code, f.properties.District_Code); switchView("view-advisor"); })
-  }).addTo(homeMap);
-  homeMap.fitBounds(homeLayer.getBounds(), { padding: [16, 16] });
-
-  // Hotspots & Cleanup Map
-  hotspotsMap = L.map("hotspotsMap", { preferCanvas: true });
-  hotspotsTile = makeTileLayer(hotspotsMap);
+  // Initialize Gap & Hotspots Map (Dark Mode Default: Esri World_Dark_Gray_Base)
+  hotspotsMap = L.map("hotspotsMap", { preferCanvas: true }).setView([22.5, 79.0], 5);
+  hotspotsTileLayer = createBasemapLayer(isDark).addTo(hotspotsMap);
   stationLayer = L.layerGroup().addTo(hotspotsMap);
   hotspotsLayer = L.geoJSON(gj, {
     style: styleHotspotDistrict,
-    onEachFeature: (f, l) => l.on("click", () => selectDistrict(f.properties.State_Code, f.properties.District_Code))
+    onEachFeature: (f, l) => {
+      const k = keyOf(f.properties.State_Code, f.properties.District_Code);
+      const d = districtsByKey[k];
+      if (d) {
+        const isMon = d.wqi_2024 !== null && d.wqi_2024 !== undefined;
+        const wqiTxt = isMon ? `Measured WQI: ${Number(d.wqi_2024).toFixed(1)}` : `AI Forecast WQI: ${Number(d.pred_wqi_2024).toFixed(1)}`;
+        l.bindTooltip(`<strong>${d.Census_District_Name}</strong> (${d.Census_State_Name})<br/>${isMon ? "Monitored" : "Unmonitored Blind Spot"} &bull; ${wqiTxt}`);
+      }
+      l.on("click", () => selectDistrictOnMap(f.properties.State_Code, f.properties.District_Code));
+    },
   }).addTo(hotspotsMap);
-  hotspotsMap.fitBounds(hotspotsLayer.getBounds(), { padding: [18, 18] });
+  indiaBounds = hotspotsLayer.getBounds();
+  hotspotsMap.fitBounds(indiaBounds, { padding: [20, 20], maxZoom: 5 });
 
-  // Planner Map
-  plannerMap = L.map("plannerMap", { preferCanvas: true });
-  plannerTile = makeTileLayer(plannerMap);
+  // Initialize Gap-Closure Station Optimizer Map
+  plannerMap = L.map("plannerMap", { preferCanvas: true }).setView([22.5, 79.0], 5);
+  plannerTileLayer = createBasemapLayer(isDark).addTo(plannerMap);
   plannerExistingLayer = L.layerGroup().addTo(plannerMap);
   plannerNewLayer = L.layerGroup().addTo(plannerMap);
-  L.geoJSON(gj, { style: { fillColor: "#1e293b", weight: 0.6, color: "#334155", fillOpacity: 0.45 } }).addTo(plannerMap);
-  sts.forEach(s => L.circleMarker([s.lat, s.lon], { radius: 2, color: "#94a3b8", fillOpacity: 0.5, weight: 0 }).addTo(plannerExistingLayer));
-  plannerMap.fitBounds(homeLayer.getBounds(), { padding: [16, 16] });
+  L.geoJSON(gj, { style: { fillColor: "#475569", weight: 0.6, color: "#64748b", fillOpacity: 0.18 } }).addTo(plannerMap);
+  sts.forEach(s =>
+    L.circleMarker([s.lat, s.lon], { radius: 2.5, color: "#94a3b8", fillOpacity: 0.65, weight: 0 }).addTo(plannerExistingLayer)
+  );
+  plannerMap.fitBounds(indiaBounds, { padding: [20, 20], maxZoom: 5 });
 
-  // Reporter Map
-  reporterMap = L.map("reporterMap", { preferCanvas: true }).setView([20.5937, 78.9629], 4);
-  reporterTile = makeTileLayer(reporterMap);
-  reporterPin = L.marker([20.5937, 78.9629]).addTo(reporterMap);
-  reporterMap.on("click", e => {
-    document.getElementById("repLat").value = e.latlng.lat.toFixed(4);
-    document.getElementById("repLon").value = e.latlng.lng.toFixed(4);
-    reporterPin.setLatLng(e.latlng);
+  // Default selections
+  const def = districtsByKey["29_555"] || dists[0];
+  selectedKey = keyOf(def.State_Code, def.District_Code);
+  populateForecasterStates(def.Census_State_Name);
+  updateHotspotsLegend();
+  updateSimulatorReadout();
+  updatePlannerView();
+
+  // Drawer & Navigation
+  document.getElementById("drawerToggle").addEventListener("click", () => {
+    document.getElementById("navDrawer").classList.toggle("collapsed");
+    setTimeout(() => {
+      if (hotspotsMap) hotspotsMap.invalidateSize();
+      if (plannerMap) plannerMap.invalidateSize();
+    }, 220);
+  });
+  document.querySelectorAll(".drawer-item").forEach(b => {
+    b.addEventListener("click", () => switchView(b.dataset.view));
   });
 
-  // Defaults
-  const def = districtsByKey["29_555"] || dists[0];
-  selectDistrict(def.State_Code, def.District_Code);
-  const cmpDef = dists[1] || dists[0];
-  compareKey = keyOf(cmpDef.State_Code, cmpDef.District_Code);
-  document.getElementById("cmpState").value = cmpDef.Census_State_Name;
-  populateDistrictSelect("cmpState", "cmpDistrict", cmpDef.Census_State_Name, compareKey);
-  fillAdvisorCard(cmpDef, "cmp");
-
-  renderWatchlist();
-  updateHotspotsLegend();
-  updatePlannerView();
-  renderReportHistory();
-
-  // Navigation & Theme & Language
-  document.querySelectorAll(".nav-btn").forEach(b => b.addEventListener("click", () => switchView(b.dataset.view)));
-  document.querySelectorAll(".launch-card").forEach(c => c.addEventListener("click", () => switchView(c.dataset.goto)));
-  document.getElementById("ctaCheckDistrict").addEventListener("click", () => switchView("view-advisor"));
-  document.getElementById("ctaReportIssue").addEventListener("click", () => switchView("view-reporter"));
-
-  document.querySelectorAll(".lang-btn").forEach(btn => btn.addEventListener("click", () => {
-    document.querySelectorAll(".lang-btn").forEach(b => b.classList.remove("active"));
-    btn.classList.add("active");
-    currentLang = btn.dataset.lang;
-    fillAdvisorCard(districtsByKey[selectedKey], "adv");
-    fillAdvisorCard(districtsByKey[compareKey], "cmp");
-  }));
-
+  // Theme Toggle (Synced CSS + Leaflet Basemaps + Charts)
   document.getElementById("themeToggle").addEventListener("click", () => {
     isDark = !isDark;
     document.body.classList.toggle("theme-light", !isDark);
     document.getElementById("themeToggle").textContent = isDark ? "Light" : "Dark";
-    const url = isDark ? ESRI_DARK : ESRI_LIGHT;
-    [homeTile, hotspotsTile, plannerTile, reporterTile].forEach(t => { if (t) t.setUrl(url); });
+    syncMapBasemaps();
+    renderHomeOverview();
+    updatePlannerView();
   });
 
-  // Advisor listeners
-  document.getElementById("advState").addEventListener("change", e => {
-    populateDistrictSelect("advState", "advDistrict", e.target.value);
-    const [sc, dc] = document.getElementById("advDistrict").value.split("_");
-    selectDistrict(sc, dc);
-  });
-  document.getElementById("advDistrict").addEventListener("change", e => {
-    const [sc, dc] = e.target.value.split("_");
-    selectDistrict(sc, dc);
-  });
-  document.getElementById("toggleCompareBtn").addEventListener("click", () => {
-    const show = document.getElementById("compareControls").classList.toggle("hidden");
-    document.getElementById("compareCol").classList.toggle("hidden", show);
-    document.getElementById("advisorColumns").classList.toggle("comparing", !show);
-  });
-  document.getElementById("cmpState").addEventListener("change", e => {
-    populateDistrictSelect("cmpState", "cmpDistrict", e.target.value);
-    compareKey = document.getElementById("cmpDistrict").value;
-    fillAdvisorCard(districtsByKey[compareKey], "cmp");
-  });
-  document.getElementById("cmpDistrict").addEventListener("change", e => {
-    compareKey = e.target.value;
-    fillAdvisorCard(districtsByKey[compareKey], "cmp");
-  });
-  document.getElementById("saveWatchlistBtn").addEventListener("click", () => {
-    if (!selectedKey) return;
-    const list = JSON.parse(localStorage.getItem("aquaguard_watchlist") || "[]");
-    if (!list.includes(selectedKey)) list.unshift(selectedKey);
-    localStorage.setItem("aquaguard_watchlist", JSON.stringify(list.slice(0, 8)));
-    renderWatchlist();
-  });
+  // View 2: Gap Map & Simulator Listeners
+  document.querySelectorAll("input[name='hotspotLayer']").forEach(r =>
+    r.addEventListener("change", e => {
+      currentLayer = e.target.value;
+      hotspotsLayer.setStyle(styleHotspotDistrict);
+      updateHotspotsLegend();
+    })
+  );
 
-  // Voice & Alert Companion
-  document.querySelectorAll(".chip").forEach(c => c.addEventListener("click", () => answerVoiceQuery(c.dataset.q)));
-  document.getElementById("askBtn").addEventListener("click", () => answerVoiceQuery(document.getElementById("voiceInput").value));
-  document.getElementById("speakBtn").addEventListener("click", () => speakText(document.getElementById("voiceAnswer").textContent));
-  document.getElementById("copyAlertBtn").addEventListener("click", async () => {
-    const d = districtsByKey[selectedKey];
-    if (!d) return;
-    const txt = `${d.Census_District_Name} (${d.Census_State_Name})\n${d[`water_summary_${currentLang}`]}\n${d[`farmer_advice_${currentLang}`]}\n${d[`health_advice_${currentLang}`]}`;
-    await navigator.clipboard?.writeText(txt);
-    document.getElementById("voiceAnswer").textContent = "Copied localized Citizen/Farmer Alert to clipboard.";
-  });
-  document.getElementById("micBtn").addEventListener("click", () => {
-    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-    if (!SR) { document.getElementById("voiceNotice").textContent = "Microphone input unsupported in this browser; please type your question."; document.getElementById("voiceNotice").classList.remove("hidden"); return; }
-    const rec = new SR();
-    rec.lang = currentLang === "kn" ? "kn-IN" : currentLang === "hi" ? "hi-IN" : "en-IN";
-    rec.onresult = ev => { const t = ev.results[0][0].transcript; document.getElementById("voiceInput").value = t; speakText(answerVoiceQuery(t)); };
-    rec.start();
-  });
+  document.querySelectorAll(".tl-btn").forEach(b =>
+    b.addEventListener("click", () => {
+      document.querySelectorAll(".tl-btn").forEach(x => x.classList.remove("active"));
+      b.classList.add("active");
+      currentTimeline = b.dataset.yr;
+      if (currentLayer === "gap") {
+        currentLayer = "wqi";
+        const wqiRadio = document.querySelector("input[name='hotspotLayer'][value='wqi']");
+        if (wqiRadio) wqiRadio.checked = true;
+        updateHotspotsLegend();
+      }
+      hotspotsLayer.setStyle(styleHotspotDistrict);
+      updateSimulatorReadout();
+    })
+  );
 
-  // Hotspots listeners
-  document.querySelectorAll("input[name='hotspotLayer']").forEach(r => r.addEventListener("change", e => {
-    currentLayer = e.target.value; hotspotsLayer.setStyle(styleHotspotDistrict); updateHotspotsLegend();
-  }));
-  document.querySelectorAll(".tl-btn").forEach(b => b.addEventListener("click", () => {
-    document.querySelectorAll(".tl-btn").forEach(x => x.classList.remove("active"));
-    b.classList.add("active"); currentTimeline = b.dataset.yr; hotspotsLayer.setStyle(styleHotspotDistrict);
-  }));
   document.getElementById("shockSlider").addEventListener("input", e => {
     currentShock = Number(e.target.value);
     document.getElementById("shockLabel").textContent = `${currentShock}%`;
     hotspotsLayer.setStyle(styleHotspotDistrict);
+    updateSimulatorReadout();
   });
+
   document.getElementById("toggleStations").addEventListener("change", e => {
     stationLayer.clearLayers();
     if (e.target.checked) {
       stationsData.forEach(s => {
-        const col = s.pollution_archetype === "Clean/Background" ? "#22c55e" : s.pollution_archetype === "Sewage-Dominated" ? "#f97316" : s.pollution_archetype === "Industrial/Saline-Dominated" ? "#a855f7" : "#ef4444";
-        L.circleMarker([s.lat, s.lon], { radius: 3.5, color: col, fillColor: col, fillOpacity: 0.85, weight: 1 })
-          .bindPopup(`<strong>${s.station_name}</strong> (${s.station_code})<br/>River: ${s.river_name}<br/>WQI: ${s.wqi_score} | ${s.pollution_archetype}`).addTo(stationLayer);
+        const col =
+          s.pollution_archetype === "Clean/Background"
+            ? "#22c55e"
+            : s.pollution_archetype === "Sewage-Dominated"
+            ? "#f97316"
+            : s.pollution_archetype === "Industrial/Saline-Dominated"
+            ? "#a855f7"
+            : "#ef4444";
+        L.circleMarker([s.lat, s.lon], {
+          radius: 3.5,
+          color: col,
+          fillColor: col,
+          fillOpacity: 0.85,
+          weight: 1,
+        })
+          .bindPopup(
+            `<strong>${s.station_name}</strong> (${s.station_code})<br/>River: ${s.river_name}<br/>WQI: ${s.wqi_score} | ${s.pollution_archetype}`
+          )
+          .addTo(stationLayer);
       });
     }
   });
 
-  // Planner listeners
-  ["budgetSlider", "alphaSlider"].forEach(id => document.getElementById(id).addEventListener("input", updatePlannerView));
-
-  // Reporter listeners
-  document.getElementById("repState").addEventListener("change", e => {
-    populateDistrictSelect("repState", "repDistrict", e.target.value);
-    const [sc, dc] = document.getElementById("repDistrict").value.split("_");
-    selectDistrict(sc, dc);
+  // View 3: AI Unmonitored Risk Forecaster Listeners
+  document.getElementById("fcState").addEventListener("change", e => {
+    populateForecasterDistricts(e.target.value);
   });
-  document.getElementById("repDistrict").addEventListener("change", e => {
-    const [sc, dc] = e.target.value.split("_");
-    selectDistrict(sc, dc);
+  document.getElementById("fcDistrict").addEventListener("change", e => {
+    const d = districtsByKey[e.target.value];
+    if (d) renderForecasterDistrict(d);
   });
+  document.querySelectorAll(".filter-btn").forEach(btn =>
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      forecasterFilter = btn.dataset.filter;
+      const curState = document.getElementById("fcState").value;
+      populateForecasterStates(curState);
+    })
+  );
 
-  document.getElementById("submitReportBtn").addEventListener("click", async () => {
-    const [sc, dc] = (document.getElementById("repDistrict").value || selectedKey || "00_000").split("_");
-    const res = await fetch("/api/complaint-report", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        lat: Number(document.getElementById("repLat").value),
-        lon: Number(document.getElementById("repLon").value),
-        state_code: sc, district_code: dc,
-        concern_type: document.getElementById("repConcern").value,
-        observer_name: document.getElementById("repObserver").value,
-        notes: document.getElementById("repNotes").value,
-      }),
-    });
-    const p = await res.json();
-    const rand4 = String(Math.floor(1000 + Math.random() * 9000));
-    p.case_id = `AQG-${p.spcb_authority.acronym}-2026-${rand4}`;
-    lastComplaintPayload = p;
-
-    document.getElementById("repCaseId").textContent = p.case_id;
-    document.getElementById("reportPreviewBody").innerHTML = `
-      <div class="cmp-box"><strong>Citizen Field Observation (Unverified)</strong><br/>Issue: ${p.citizen_field_observation.observed_concern}<br/>Coords: ${p.citizen_field_observation.coordinates.lat}, ${p.citizen_field_observation.coordinates.lon}<br/>Notes: ${p.citizen_field_observation.field_notes}</div>
-      <div class="cmp-box"><strong>Nearest CPCB Laboratory Record (${p.cpcb_laboratory_reference.distance_km} km)</strong><br/>Station: ${p.cpcb_laboratory_reference.nearest_station_name}<br/>WQI: ${p.cpcb_laboratory_reference.wqi_score} | BOD: ${p.cpcb_laboratory_reference.bod_mgl ?? "N/A"} mg/L | FC: ${p.cpcb_laboratory_reference.fc_mpn ?? "N/A"} MPN</div>`;
-    document.getElementById("reportPreviewCard").classList.remove("hidden");
-
-    const hist = JSON.parse(localStorage.getItem("aquaguard_reports") || "[]");
-    hist.unshift({ case_id: p.case_id, concern: p.citizen_field_observation.observed_concern, district: p.spcb_authority.district, state: p.spcb_authority.state });
-    localStorage.setItem("aquaguard_reports", JSON.stringify(hist.slice(0, 15)));
-    renderReportHistory();
-  });
-
-  document.getElementById("printComplaintBtn").addEventListener("click", () => {
-    if (!lastComplaintPayload) return;
-    const w = window.open("", "_blank", "width=860,height=900");
-    if (!w) { alert("Please allow pop-ups to print or save as PDF."); return; }
-    w.document.open(); w.document.write(buildComplaintLetterHtml(lastComplaintPayload)); w.document.close();
-    w.focus(); setTimeout(() => w.print(), 250);
-  });
-  document.getElementById("downloadComplaintBtn").addEventListener("click", () => {
-    if (!lastComplaintPayload) return;
-    const blob = new Blob([buildComplaintLetterHtml(lastComplaintPayload)], { type: "text/html" });
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = `${lastComplaintPayload.case_id}_SPCB_Complaint.html`;
-    a.click();
-  });
+  // View 4: Gap-Closure Station Optimizer Listeners
+  ["budgetSlider", "alphaSlider"].forEach(id =>
+    document.getElementById(id).addEventListener("input", updatePlannerView)
+  );
 }
 
 window.addEventListener("DOMContentLoaded", init);
